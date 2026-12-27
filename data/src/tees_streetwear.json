@@ -1,0 +1,2063 @@
+[
+  {
+    "id": "american-apparel-1301",
+    "brand": "American Apparel",
+    "style": "1301",
+    "name": "Heavyweight Cotton Unisex T-Shirt",
+    "aka": [
+      "AA1301",
+      "AL1301",
+      "1301W (old number)"
+    ],
+    "garment": "tee",
+    "fit": "relaxed",
+    "fabric": {
+      "content": "100% U.S. cotton",
+      "weight_oz": 6,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "18 singles (S&S). Ash Grey 99/1 cotton/polyester, Heather Grey 90/10 cotton/polyester, Heather Charcoal 50/50 cotton/polyester (S&S). S&S also prints 10 oz./L yd (CA). No gsm figure printed."
+    },
+    "construction": [
+      "wide, rib collar",
+      "taped neck and shoulders for comfort and durability",
+      "relaxed fit, seamless body (tubular, no side seams)",
+      "recycled tear away label"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Width (in)",
+        "method": "not stated on brand page; S&S labels the same numbers 'Chest Width (Laid Flat)'",
+        "values": [
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Length (in)",
+        "method": "not stated on brand page",
+        "values": [
+          26.5,
+          28.5,
+          30.5,
+          31.5,
+          32.5,
+          33.5,
+          34.5
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve center back (in)",
+        "method": "from center back (column is labelled 'Sleeve center back')",
+        "values": [
+          16.25,
+          17.75,
+          19.5,
+          20.75,
+          21.75,
+          23.5,
+          24.75
+        ]
+      }
+    ],
+    "tolerance": "Brand page prints none. S&S prints: Body Length +/- 1 (4XL +/- 1/2), Chest +/- 1.",
+    "sources": [
+      {
+        "url": "https://www.americanapparel.com/us/en/1301-heavyweight-cotton-unisex-t-shirt-en_us",
+        "shows": "brand size table (width, length, sleeve center back), features, fit, fabric weight"
+      },
+      {
+        "url": "https://www.ssactivewear.com/p/american_apparel/1301",
+        "shows": "distributor specs: same body length and chest width, tolerances, yarn (18 singles), heather blends"
+      },
+      {
+        "url": "https://www.blankstyle.com/files/measurements/22876/1301GD_productmeasurement.pdf",
+        "shows": "measuring method words for the garment-dyed sibling 1301GD"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Brand is now Gildan Activewear (americanapparel.com). COLLAR: no collar height is printed on the brand page or S&S; both only say 'wide rib collar'. The often-quoted 7/8 inch collar was NOT found on any page opened, so collar_height is left out. S&S body length and chest width match the brand exactly; S&S does not list sleeve length. Method words: the brand page gives none, but the distributor measurement sheet for the garment-dyed sibling 1301GD (same body) defines Body Length at Back as 'measured from high point shoulder to finished hem at back', Chest Width as 'measured across the chest one inch below armhole when laid flat', and Sleeve Length from Center Back as 'measure from Center Back neck to shoulder point to sleeve hem'. That 1301GD sheet lists S-3XL: length 26 1/2, 28 1/2, 30 1/2, 31 1/2, 32 1/2, 33 1/2; chest 18-28; sleeve CB 16, 17 3/4, 19 1/2, 20 3/4, 21 3/4, 23 1/2 (S sleeve 16 vs 16.25 on the 1301)."
+  },
+  {
+    "id": "american-apparel-2001",
+    "brand": "American Apparel",
+    "style": "2001",
+    "name": "Fine Jersey Unisex T-Shirt",
+    "aka": [
+      "AA2001",
+      "2001W (old number)"
+    ],
+    "garment": "tee",
+    "fit": "relaxed",
+    "fabric": {
+      "content": "100% combed ring-spun cotton",
+      "weight_oz": 4.5,
+      "weight_gsm": null,
+      "knit": "fine jersey",
+      "notes": "30 singles (S&S). Ash Grey and Heather Oatmeal 99/1 ring-spun cotton/polyester; Heather Grey 90/10 ring-spun cotton/polyester (S&S). S&S also prints 7 oz./L yd (CA). No gsm figure printed."
+    },
+    "construction": [
+      "classic width, rib collar",
+      "taped neck and shoulders for comfort and durability",
+      "relaxed fit, side seamed body",
+      "100% cotton thread on color White",
+      "recycled tear away label"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Width (in)",
+        "method": "not stated on brand page; S&S labels the same numbers 'Chest Width (Laid Flat)'",
+        "values": [
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Length (in)",
+        "method": "not stated on brand page",
+        "values": [
+          27.25,
+          28.25,
+          29.25,
+          30.25,
+          31.25,
+          32.25,
+          33.25,
+          34.25
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve center back (in)",
+        "method": "from center back (column is labelled 'Sleeve center back')",
+        "values": [
+          15.375,
+          16.625,
+          17.625,
+          18.625,
+          19.625,
+          20.625,
+          21.625,
+          22.625
+        ]
+      }
+    ],
+    "tolerance": "Brand page prints none. S&S prints: Body Length +/- 3/4, Chest +/- 1/2.",
+    "sources": [
+      {
+        "url": "https://www.americanapparel.com/us/en/2001-fine-jersey-unisex-t-shirt-en_us",
+        "shows": "brand size table, features, fit, fabric weight"
+      },
+      {
+        "url": "https://www.ssactivewear.com/p/american_apparel/2001",
+        "shows": "distributor specs, tolerances, yarn, heather blends"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "DISAGREEMENT: S&S lists Body Length 27 3/4, 28 3/4, 29 3/4, 30 3/4, 31 3/4, 32 3/4, 33 3/4, 34 2/4 (XS-4XL), which is 1/2 inch longer than the brand table recorded here (4XL 1/4 inch longer). Chest widths match. S&S gives no sleeve length. No collar height printed anywhere ('classic width, rib collar')."
+  },
+  {
+    "id": "los-angeles-apparel-1801gd",
+    "brand": "Los Angeles Apparel",
+    "style": "1801GD",
+    "name": "6.5oz Garment Dye Crew Neck T-Shirt",
+    "aka": [
+      "1801",
+      "The 1801",
+      "LAA 1801GD"
+    ],
+    "garment": "tee",
+    "fit": "relaxed (brand: 'spacious fit in the sleeves and torso')",
+    "fabric": {
+      "content": "100% USA cotton",
+      "weight_oz": 6.5,
+      "weight_gsm": 220,
+      "knit": "jersey",
+      "notes": "18/1 open-end cotton; 100% shrink-free garment dye cotton. Pigment dyed colors: Mushroom, Dark Silver, Vintage Black, Patchouli, Rose Quartz, Clove."
+    },
+    "construction": [
+      "high-ribbed collar (brand: 'provides a snug, comfortable fit that will not stretch out or lose its shape')",
+      "garment dyed after sewing, virtually shrink-free",
+      "unisex",
+      "knitted, cut, sewn and dyed in Los Angeles, Calif."
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length",
+        "method": "not stated",
+        "values": [
+          26.5,
+          27.5,
+          28.5,
+          29.5,
+          30.5,
+          31.5,
+          null,
+          null
+        ]
+      },
+      {
+        "key": "body_width",
+        "label_on_source": "Chest Width",
+        "method": "not stated",
+        "values": [
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          null,
+          null
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length",
+        "method": "not stated (the short values, 7 7/8 to 9 1/8, are not a center-back measure)",
+        "values": [
+          7.875,
+          8.125,
+          8.375,
+          8.625,
+          8.875,
+          9.125,
+          null,
+          null
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://losangelesapparel.net/products/the-1801-garment-dye",
+        "shows": "brand size chart (XS-2XL only), description, fabric bullets, sizes offered XS-4XL"
+      },
+      {
+        "url": "https://www.dtlaprint.com/products/los-angeles-apparel-s-s-garment-dye-crewneck-6-5oz-1801gd/",
+        "shows": "reseller size chart XS-4XL (numbers in notes)"
+      },
+      {
+        "url": "https://www.blankstyle.com/los-angeles-apparel-1801gd-ss-grmnt-dye-crew-neck-65oz",
+        "shows": "reseller 'Specs and Measurements' table XS-3XL (numbers in notes)"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Main values are the brand's own size chart, which only covers XS-2XL even though the page sells XS-4XL, so 3XL and 4XL are null. The brand page gives no measuring method, no tolerance and NO collar / neck rib height (only 'high-ribbed collar'); none of the reseller pages gives one either. Brand cm column as printed: length 67.5, 70, 72.5, 75, 75, 80; chest 43, 48.5, 53.5, 58.5, 63.5, 68.5; sleeve 20, 20.5, 21.5, 22, 22.5, 23 (XL length 75 cm looks like a typo on the brand page; inches used). RESELLER NUMBERS THAT DIFFER: (1) DTLA Print, XS-4XL: Body Length 25 3/4, 26 3/4, 27 3/4, 28 3/4, 29 3/4, 30 3/4, 31 3/4, 33 3/4; Chest 17, 19, 21, 23, 25, 27, 29, 31; Sleeve Length 8 1/2, 8 3/4, 9, 9 1/4, 9 1/2, 9 3/4, 10, 10 3/8. (2) Blankstyle, XS-3XL: Across Shoulder 17 1/8, 19, 21, 22 7/8, 24 3/4, 26 5/8, 28 5/8; Chest Width 17 1/8, 19, 21, 22 7/8, 24 3/4, 26 5/8, 28 1/2; Front Body Length 26 3/4, 27 3/4, 28 5/8, 29 1/2, 30 1/2, 31 3/8, 32 3/8; Sleeve Length 8 1/2, 8 3/4, 9, 9 1/4, 9 1/2, 9 3/4, 10 (its Across Shoulder column simply repeats the chest numbers, so treat it with caution). Both resellers show sleeves about 5/8 inch longer than the brand and DTLA shows the body 3/4 inch shorter. The Los Angeles Apparel wholesale site (losangelesapparel-imprintable.net) returned a server timeout (HTTP 524) on every try, and S&S requires a login for this style, so neither could be checked."
+  },
+  {
+    "id": "los-angeles-apparel-1203gd",
+    "brand": "Los Angeles Apparel",
+    "style": "1203GD",
+    "name": "Short Sleeve Binding Garment Dye T-Shirt",
+    "aka": [
+      "1203",
+      "LAA 1203GD",
+      "8.5oz binding tee"
+    ],
+    "garment": "tee",
+    "fit": "not stated",
+    "fabric": {
+      "content": "100% USA-grown cotton",
+      "weight_oz": 8.5,
+      "weight_gsm": 288,
+      "knit": "heavy jersey",
+      "notes": "12/1 open-end cotton; 100% shrink-free garment dye cotton. Brand calls it 'the heaviest tee available on the market'."
+    },
+    "construction": [
+      "binded neckband (bound neck, not a rib collar)",
+      "garment dyed, shrink-free",
+      "unisex",
+      "made in Los Angeles, Calif."
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length",
+        "method": "not stated",
+        "values": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          null
+        ]
+      },
+      {
+        "key": "body_width",
+        "label_on_source": "Chest Width",
+        "method": "not stated",
+        "values": [
+          16.625,
+          18.625,
+          20.625,
+          22.625,
+          24.625,
+          26.625,
+          null
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length",
+        "method": "not stated",
+        "values": [
+          7.875,
+          8.125,
+          8.375,
+          8.625,
+          8.875,
+          9.125,
+          null
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://losangelesapparel.net/products/1203gd-short-sleeve-binding-garment-dye-t-shirt",
+        "shows": "brand size chart XS-2XL, description, fabric bullets, sizes offered XS-3XL"
+      },
+      {
+        "url": "https://losangelesapparel.net/products/1203gd-unisex-short-sleeve-binding-garment-dye-t-shirt",
+        "shows": "second listing of the same style with the identical chart"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "CORRECTION TO THE REQUEST: the current 1203GD is NOT a 6.5 oz tee. The brand lists it as an 8.5 oz/yd2 (288 g/m2) 12/1 open-end 'Short Sleeve Binding Garment Dye T-Shirt' with a bound neckband. The wide/boxy sister style is 1201WGD (recorded separately). Chart covers XS-2XL; 3XL is sold but has no chart row (null). Brand cm column as printed: length 73.5, 76, 73.5, 76, 78.5, 81.5 (the XS and S cm values are clearly typos on the brand page; inches used); chest 42, 47.5, 52.5, 57.5, 62.5, 67.5; sleeve 20, 20.5, 21.5, 22, 22.5, 23. No measuring method, tolerance or neckband height printed."
+  },
+  {
+    "id": "los-angeles-apparel-1201wgd",
+    "brand": "Los Angeles Apparel",
+    "style": "1201WGD",
+    "name": "Short Sleeve Wide Garment Dye T-Shirt",
+    "aka": [
+      "1201W",
+      "LAA 1201WGD",
+      "8.5oz wide tee"
+    ],
+    "garment": "tee",
+    "fit": "wide / boxy (style name: 'Wide')",
+    "fabric": {
+      "content": "100% USA-grown cotton",
+      "weight_oz": 8.5,
+      "weight_gsm": 288,
+      "knit": "heavy jersey",
+      "notes": "12/1 open-end cotton; 100% shrink-free garment dye cotton."
+    },
+    "construction": [
+      "garment dyed, shrink-free",
+      "unisex",
+      "made in Los Angeles, Calif."
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length",
+        "method": "not stated",
+        "values": [
+          24.75,
+          25.75,
+          26.75,
+          27.75,
+          28.75,
+          29.75
+        ]
+      },
+      {
+        "key": "body_width",
+        "label_on_source": "Chest Width",
+        "method": "not stated",
+        "values": [
+          16.875,
+          18.875,
+          20.875,
+          22.875,
+          24.875,
+          26.875
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length",
+        "method": "not stated",
+        "values": [
+          8.125,
+          8.5,
+          8.625,
+          9,
+          9.125,
+          9.5
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://losangelesapparel.net/products/1201wgd-short-sleeve-binding-garment-dye-t-shirt",
+        "shows": "brand size chart XS-2XL, description, fabric bullets"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Extra style, added because the request asked for the boxier/heavy variant of the garment dye tee: this is the 'Wide' 8.5 oz body, about 2 inches shorter than the 1203GD. Chart prints XS-2XL; the page currently sells S-2XL only. Odd point as printed: chest widths (16 7/8 to 26 7/8) are no wider than the 1801GD's despite the 'Wide' name. Brand cm column: length 63, 65, 68, 70, 73, 76; chest 43, 48, 53, 58, 63, 68; sleeve 21, 22, 22, 23, 23, 24. No method, tolerance or collar height printed."
+  },
+  {
+    "id": "los-angeles-apparel-20001",
+    "brand": "Los Angeles Apparel",
+    "style": "20001",
+    "name": "Fine Jersey Crew Neck T-Shirt",
+    "aka": [
+      "LAA 20001",
+      "the old 2001 fit"
+    ],
+    "garment": "tee",
+    "fit": "not stated",
+    "fabric": {
+      "content": "100% combed ring-spun cotton",
+      "weight_oz": 4.3,
+      "weight_gsm": null,
+      "knit": "fine jersey",
+      "notes": "30/1 singles. Heather Grey: 90% ring-spun cotton / 10% polyester. No gsm figure printed."
+    },
+    "construction": [
+      "unisex",
+      "made in Los Angeles, Calif.",
+      "brand: fit designed in 1999 by founder Dov Charney and known as style 2001; renamed 20001"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length",
+        "method": "not stated",
+        "values": [
+          27.25,
+          28.25,
+          29.375,
+          30.5,
+          31.625,
+          32.75,
+          33.875,
+          null
+        ]
+      },
+      {
+        "key": "body_width",
+        "label_on_source": "Chest Width",
+        "method": "not stated",
+        "values": [
+          16.5,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          null
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length",
+        "method": "not stated",
+        "values": [
+          7.75,
+          8.125,
+          8.625,
+          8.875,
+          9.125,
+          9.375,
+          9.75,
+          null
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://losangelesapparel.net/products/copy-of-20001-fine-jersey-crew-neck-t-shirt",
+        "shows": "brand size chart XS-3XL, description, fabric bullets, sizes offered XS-4XL"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Chart covers XS-3XL; 4XL is sold but has no chart row (null). Brand cm column: length 69, 72, 74.5, 77.5, 80.5, 83, 86; chest 42, 45.5, 51, 56, 61, 66, 71; sleeve 19.5, 20.5, 22, 22.5, 23, 24, 25. No measuring method, tolerance, collar height or construction details printed."
+  },
+  {
+    "id": "los-angeles-apparel-1807gd",
+    "brand": "Los Angeles Apparel",
+    "style": "1807GD",
+    "name": "6.5oz Long Sleeve Garment Dye Crew Neck T-Shirt",
+    "aka": [
+      "1807",
+      "LAA 1807GD"
+    ],
+    "garment": "longsleeve",
+    "fit": "generous (brand: 'about 1 wider on the flat than a contemporary T-shirt')",
+    "fabric": {
+      "content": "100% USA cotton",
+      "weight_oz": 6.5,
+      "weight_gsm": 220,
+      "knit": "jersey",
+      "notes": "18/1 open-end cotton; 100% shrink-free garment dye cotton; washed with natural enzymes. Vintage Black is a pigment dye color."
+    },
+    "construction": [
+      "higher neckline",
+      "garment dyed, virtually shrink free",
+      "unisex",
+      "made in Los Angeles, Calif."
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length",
+        "method": "not stated",
+        "values": [
+          25.875,
+          26.875,
+          27.875,
+          28.875,
+          29.875,
+          30.875,
+          31.875
+        ]
+      },
+      {
+        "key": "body_width",
+        "label_on_source": "Chest Width",
+        "method": "not stated",
+        "values": [
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length",
+        "method": "not stated (values of about 24-25.5 in. are not a center-back measure)",
+        "values": [
+          23.875,
+          24.25,
+          24.5,
+          24.875,
+          25.125,
+          25.375,
+          25.5
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://losangelesapparel.net/products/long-sleeve-garment-dye-crew-neck-shirt",
+        "shows": "brand size chart XS-3XL, description, fabric bullets"
+      },
+      {
+        "url": "https://losangelesapparel.net/products/1807gd-unisex-6-5oz-long-sleeve-garment-dye-crew-neck-t-shirt",
+        "shows": "second listing with the identical chart"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Brand cm column: length 65.72, 68.26, 70.80, 73.34, 75.88, 78.42, 80.96; chest 43.18, 48.26, 53.34, 58.42, 63.5, 68.58, 73.66; sleeve 60.64, 61.59, 62.23, 63.18, 63.81, 64.45, 64.77. No measuring method, tolerance, collar height or cuff detail printed."
+  },
+  {
+    "id": "shaka-wear-shmhss",
+    "brand": "Shaka Wear",
+    "style": "SHMHSS",
+    "name": "7.5oz Max Heavyweight Short Sleeve",
+    "aka": [
+      "MHS (brand SKU prefix)",
+      "Max Heavyweight tee"
+    ],
+    "garment": "tee",
+    "fit": "boxy, slightly oversized on the chest and length, slight drop shoulder",
+    "fabric": {
+      "content": "100% USA cotton",
+      "weight_oz": 7.5,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "Brand prints '7.5 oz / 245 - 255 GSM' (a range, so weight_gsm is left null). 16 singles. Heather Grey 90% USA cotton / 10% polyester; Charcoal Grey 50% USA cotton / 50% polyester."
+    },
+    "construction": [
+      "3% Lycra rib collar (brand key feature; S&S says 2% Lycra neck rib)",
+      "1 inch stretch-proof neck collar with satin/woven label (S&S)",
+      "shoulder-to-shoulder neck tape and double-needle stitched neck (S&S)",
+      "forward-thrusted shoulder seam (S&S)",
+      "1 inch double-needle stitched sleeve and bottom hems (S&S)",
+      "quarter-turned to eliminate center crease (S&S)",
+      "heavy-duty knitting (S&S)",
+      "slightly oversized sleeves"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "L TALL",
+      "XL",
+      "XL TALL",
+      "2XL",
+      "2XL TALL",
+      "3XL",
+      "3XL TALL",
+      "4XL",
+      "4XL TALL",
+      "5XL",
+      "5XL TALL",
+      "7XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Chest",
+        "method": "Lay garment flat 1\" below the armhole flat measure the garment across the chest.",
+        "values": [
+          18,
+          20,
+          22,
+          22,
+          24,
+          24,
+          26,
+          26,
+          28,
+          28,
+          30,
+          30,
+          32,
+          32,
+          34
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "LENGTH",
+        "method": "Lay garment flat. Measure from HPS (highest point of shoulder).",
+        "values": [
+          29,
+          30,
+          31,
+          32,
+          31.5,
+          33,
+          33,
+          35,
+          35,
+          37,
+          37,
+          39,
+          39,
+          40,
+          41
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "SLEEVE",
+        "method": "Lay garment Flat. Measure from center back neck to outer edge of shoulder seam, then along the edge to sleeve end.",
+        "values": [
+          16.75,
+          18,
+          19.75,
+          19.75,
+          21,
+          21,
+          22.25,
+          22.25,
+          23.5,
+          23.5,
+          25.5,
+          24.5,
+          25.5,
+          25.5,
+          26.75
+        ]
+      },
+      {
+        "key": "collar_height",
+        "label_on_source": "1\" stretch-proof neck collar",
+        "method": "stated once in the S&S description, same for all sizes; not in the size chart",
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://www.shakawear.com/products/7-5-oz-max-heavyweight-short-sleeve",
+        "shows": "brand size chart with how-to-measure text (chart data is embedded in the page behind the SIZE CHART button), fabric, fit"
+      },
+      {
+        "url": "https://www.ssactivewear.com/p/shaka_wear/shmhss",
+        "shows": "distributor style code SHMHSS, construction bullets, body length and chest width"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Size labels tidied from the brand's 'LTALL / 4XL TAll / 5XL Tall'; order kept as printed. DOUBT: brand prints the regular 4XL sleeve as 25.5 while 4XL Tall is 24.5 and 5XL is 25.5; 4XL is probably a typo for 24.5, recorded as printed. S&S agrees on body length (29, 30, 31, 31 1/2, 33, 35, 37, 39, 41) and chest width for S-7XL and lists no sleeve. Collar height 1 inch comes from the S&S description only. Lycra percentage disagrees: brand 3%, S&S 2%."
+  },
+  {
+    "id": "shaka-wear-shgd",
+    "brand": "Shaka Wear",
+    "style": "SHGD",
+    "name": "7.5oz Max Heavyweight Garment Dye Short Sleeve",
+    "aka": [
+      "GDS (brand SKU prefix)",
+      "SHGDS",
+      "Garment Dye tee"
+    ],
+    "garment": "tee",
+    "fit": "slightly oversized on the chest and length",
+    "fabric": {
+      "content": "100% USA cotton",
+      "weight_oz": 7.5,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "Brand prints '7.5 oz / 255 - 260 GSM' (a range, so weight_gsm is left null). 16 singles. Pigment / reactive washed garment dye, 'shrink-free'."
+    },
+    "construction": [
+      "3.5% Lycra ribbing (S&S)",
+      "garment-dyed for a retro vintage look",
+      "densely knit for clean printing",
+      "shoulder-to-shoulder neck tape (S&S)",
+      "double-needle stitching throughout (S&S)",
+      "reinforced seams (S&S)",
+      "satin label (S&S)",
+      "slightly oversized sleeves"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Chest",
+        "method": "Lay garment flat 1\" below the armhole flat measure the garment across the chest.",
+        "values": [
+          17.5,
+          18.5,
+          20.5,
+          22.5,
+          24.5,
+          26.5,
+          28,
+          30,
+          32
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "LENGTH",
+        "method": "Lay garment flat. Measure from HPS (highest point of shoulder).",
+        "values": [
+          26.5,
+          29,
+          30,
+          31,
+          31.5,
+          33,
+          35,
+          37,
+          39
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "SLEEVE",
+        "method": "Lay garment Flat. Measure from center back neck to outer edge of shoulder seam, then along the edge to sleeve end.",
+        "values": [
+          16,
+          17,
+          18.25,
+          20,
+          21.25,
+          22.5,
+          23.5,
+          24.5,
+          25.5
+        ]
+      }
+    ],
+    "tolerance": "none printed; S&S note: 'Each garment is uniquely crafted and will vary in color, design, and spec.'",
+    "sources": [
+      {
+        "url": "https://www.shakawear.com/products/7-5oz-max-heavyweight-garment-dye-short-sleeve",
+        "shows": "brand size chart with how-to-measure text, fabric, fit"
+      },
+      {
+        "url": "https://www.ssactivewear.com/p/shaka_wear/shgd",
+        "shows": "distributor style code SHGD, construction bullets, identical body length / chest / sleeve numbers"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Style code: distributors (S&S) sell this as SHGD; the brand's own SKUs start GDS (for example GDS01XS). 'SHGDS' was not found as a live code. Brand and S&S numbers agree on every size. Note the jump from XS (26.5 long) to S (29 long) is as printed by both. No collar height printed."
+  },
+  {
+    "id": "shaka-wear-shmhls",
+    "brand": "Shaka Wear",
+    "style": "SHMHLS",
+    "name": "7.5oz Max Heavyweight Long Sleeve",
+    "aka": [
+      "MHL (brand SKU prefix)"
+    ],
+    "garment": "longsleeve",
+    "fit": "oversized / relaxed, slight drop shoulder",
+    "fabric": {
+      "content": "100% USA cotton",
+      "weight_oz": 7.5,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "Brand prints '7.5 oz / 245-255 GSM' (a range, so weight_gsm is left null). 16 singles. Heather Grey 90% USA cotton / 10% polyester; Charcoal Grey 50/50."
+    },
+    "construction": [
+      "2% Lycra neck rib (S&S)",
+      "1 inch stretch-proof neck collar with satin/woven label (S&S)",
+      "shoulder-to-shoulder neck tape and double-needle stitched neck (S&S)",
+      "forward-thrusted shoulder seam (S&S)",
+      "1 inch double-needle stitched sleeve and bottom hems (S&S)",
+      "quarter-turned to eliminate center crease (S&S)",
+      "heavy-duty knitting (S&S)"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "7XL",
+      "XL TALL",
+      "2XL TALL",
+      "3XL TALL",
+      "4XL TALL",
+      "5XL TALL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Chest",
+        "method": "Lay garment flat 1\" below the armhole flat measure the garment across the chest.",
+        "values": [
+          17.5,
+          18.75,
+          20.75,
+          22.75,
+          24.75,
+          26.5,
+          28,
+          30,
+          32,
+          34,
+          24,
+          26,
+          28,
+          30,
+          32
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "LENGTH",
+        "method": "Lay garment flat. Measure from HPS (highest point of shoulder).",
+        "values": [
+          26.5,
+          28,
+          29,
+          30,
+          30.5,
+          32,
+          34,
+          36,
+          38,
+          41,
+          33,
+          35,
+          37,
+          39,
+          40
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "SLEEVE",
+        "method": "Lay garment Flat. Measure from shoulder seam to sleeve end, then along the edge to sleeve end.",
+        "values": [
+          22,
+          22,
+          23,
+          24,
+          25,
+          26,
+          26.5,
+          27,
+          27.5,
+          28.5,
+          25.5,
+          26.5,
+          27,
+          27.5,
+          28
+        ]
+      },
+      {
+        "key": "collar_height",
+        "label_on_source": "1\" stretch-proof neck collar",
+        "method": "stated once in the S&S description, same for all sizes; not in the size chart",
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://www.shakawear.com/products/7-5oz-max-heavyweight-long-sleeve",
+        "shows": "brand size chart with how-to-measure text, fabric"
+      },
+      {
+        "url": "https://www.ssactivewear.com/p/shaka_wear/shmhls",
+        "shows": "distributor style code SHMHLS, construction bullets, S-7XL specs"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Sleeve here is from the shoulder seam (not center back), per the brand's how-to-measure text. DOUBT: brand prints XS and S sleeve both as 22. S&S (S-7XL) differs in places: Body Length 28, 29, 30, 30 1/2, 32, 34, 36, 38, 40 (7XL 40 vs brand 41); Chest Width printed as '18 3/7, 20 3/7, 22 3/7, 24 3/7, 26 1/2, 28, 30, 32, 34' (odd fractions as printed, brand has 18.75, 20.75, 22.75, 24.75); Sleeve Length 22, 23, 24, 25, 26, 26 1/2, 27, 27 1/2, 44 1/2 (the 7XL 44 1/2 is an obvious S&S error). Collar height 1 inch comes from the S&S description only."
+  },
+  {
+    "id": "pro-club-101",
+    "brand": "Pro Club",
+    "style": "101",
+    "name": "Men's Heavyweight Cotton Short Sleeve Crew Neck T-Shirt",
+    "aka": [
+      "PROCLUB 101",
+      "Heavyweight tee"
+    ],
+    "garment": "tee",
+    "fit": "relaxed (brand: 'the body falls straight from the chest and the sleeves end near the elbow')",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": 6.5,
+      "weight_gsm": 220,
+      "knit": "jersey",
+      "notes": "Charcoal 50% cotton / 50% polyester; Heather Gray 90% cotton / 10% polyester. Fabric made in the USA, assembled in Mexico."
+    },
+    "construction": [
+      "ribbed collar knit with Lycra holds its shape",
+      "double-needle sleeves and hem",
+      "cover-seamed neck with shoulder-to-shoulder tape",
+      "extra-thick 100% cotton jersey construction (wholesale site)",
+      "durable collar that stays round and lays flat (wholesale site)"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "7XL",
+      "10XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_length",
+        "label_on_source": "LENGTH (in)",
+        "method": "not stated",
+        "values": [
+          28,
+          29,
+          30,
+          31,
+          33,
+          35,
+          37,
+          39,
+          41,
+          44
+        ]
+      },
+      {
+        "key": "other",
+        "label_on_source": "LENGTH - TALL (in)",
+        "method": "not stated; length of the Tall version of each size (LT-5XLT)",
+        "values": [
+          null,
+          31,
+          32,
+          33,
+          35,
+          37,
+          39,
+          41,
+          null,
+          null
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://shopproclub.com/pro-club-men-s-heavyweight-cotton-short-sleeve-crew-neck-tee-shirt?color=snow-white",
+        "shows": "Pro Club retail site: Size Guide (chest circumference, length, tall length), fabric weight, fit, details"
+      },
+      {
+        "url": "https://www.proclubinc.com/mens/heavyweight/101snw-white.html",
+        "shows": "Pro Club wholesale site: style 101 description bullets"
+      },
+      {
+        "url": "https://www.proclubinc.com/company/size-chart.html",
+        "shows": "Pro Club wholesale sizing chart (body chest and waist only)"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "PARTIAL. Pro Club does not publish a flat chest width or a sleeve length for the 101. Its own Size Guide gives only length per size (recorded) plus a body 'CHEST - CIRCUMFERENCE (in)' fit range, which is a body measurement, not the garment: S 34-37, M 38-41, L 42-45, XL 46-49, 2XL 50-53, 3XL 54-56, 4XL 57-59, 5XL 60-63, 7XL 64-72, 10XL 73-80. The length column is not labelled with a method. Sizes also run in Tall: LT, XLT, 2XT, 3XT, 4XT, 5XT. No collar height printed. The wholesale site chart is body chest/waist only (Small 34-36 chest ... 10X Large 78-80), slightly different ranges from the retail guide. The 2026 e-catalog PDF (proclubinc.com/resources/2026-proclub.pdf) is image-only and was not read."
+  },
+  {
+    "id": "pro-club-102",
+    "brand": "Pro Club",
+    "style": "102",
+    "name": "Men's Comfort Cotton Short Sleeve T-Shirt",
+    "aka": [
+      "PROCLUB 102",
+      "Comfort tee"
+    ],
+    "garment": "tee",
+    "fit": "relaxed, loose through the body; standard crew collar",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": 5.8,
+      "weight_gsm": 197,
+      "knit": "jersey",
+      "notes": "Midweight, preshrunk. Charcoal 50% cotton / 50% polyester; Heather Gray 90% cotton / 10% polyester."
+    },
+    "construction": [
+      "double-needle hem",
+      "bound collar and armholes (retail site wording)",
+      "reinforced stitching",
+      "industry standard relaxed fit and neck (wholesale site)",
+      "double-needle coverseamed neck (wholesale site)",
+      "shoulder-to-shoulder tape (wholesale site)",
+      "double-needle sleeves and bottom hem (wholesale site)",
+      "preshrunk to minimize shrinkage"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "7XL"
+    ],
+    "measurements": [],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://shopproclub.com/pro-club-men-s-comfort-cotton-short-sleeve-t-shirt?color=graphite",
+        "shows": "Pro Club retail site: Size Guide (chest circumference only), fabric weight, fit, details"
+      },
+      {
+        "url": "https://www.proclubinc.com/mens/comfort/102blk-black.html",
+        "shows": "Pro Club wholesale site: style 102 description bullets"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "PARTIAL: NO garment measurements are published for the 102. The brand's Size Guide for this style has one column only, body 'CHEST - CIRCUMFERENCE (in)': S 34-37, M 38-41, L 42-45, XL 46-49, 2XL 50-53, 3XL 54-56, 4XL 57-59, 5XL 60-63, 7XL 64-72, 10XL 73-80 (the guide lists 10XL although the page sells S-7XL). No length, width or sleeve numbers exist on the brand pages, so measurements is empty on purpose."
+  },
+  {
+    "id": "as-colour-5001",
+    "brand": "AS Colour",
+    "style": "5001",
+    "name": "Staple Tee",
+    "aka": [
+      "Mens Staple Tee"
+    ],
+    "garment": "tee",
+    "fit": "regular",
+    "fabric": {
+      "content": "100% combed cotton",
+      "weight_oz": 5.3,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "Mid weight, 28-singles. Heathers 15% viscose. Bone, Natural and Ecru are UPF 10+."
+    },
+    "construction": [
+      "neck ribbing",
+      "side seamed",
+      "shoulder to shoulder tape",
+      "double needle hems",
+      "preshrunk to minimise shrinkage"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Body Width (inches)",
+        "method": "per the size guide diagram: straight across the body from underarm point to underarm point, laid flat",
+        "values": [
+          17,
+          18.5,
+          20.5,
+          22.25,
+          24,
+          25.25,
+          26.75,
+          29.5,
+          31.5
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length (inches)",
+        "method": "per the size guide diagram: from the high point of the shoulder at the neck seam straight down to the bottom hem",
+        "values": [
+          26.75,
+          28,
+          29.5,
+          31,
+          32.25,
+          33,
+          33.5,
+          34.25,
+          35
+        ]
+      }
+    ],
+    "tolerance": "Please note measurements can vary within 1 inch, this is within our tolerance.",
+    "sources": [
+      {
+        "url": "https://www.ascolour.com/staple-tee-5001",
+        "shows": "fit, fabric, construction"
+      },
+      {
+        "url": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SIZE_GUIDES/5001_SIZE_GUIDE_1C.jpg",
+        "shows": "size guide image (width, length, tolerance) linked from the product page"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "STYLE NUMBER CHECK: the request said '5026 Staple Tee', but on ascolour.com the Staple Tee is style 5001 and style 5026 is the Classic Tee. Both are recorded. Size labels on the source are XSM / SML / MED / LRG / XLG. The US site prints inches and ounces only (no cm or gsm on the pages opened). No sleeve length, shoulder width or neck rib height is published."
+  },
+  {
+    "id": "as-colour-5026",
+    "brand": "AS Colour",
+    "style": "5026",
+    "name": "Classic Tee",
+    "aka": [
+      "Mens Classic Tee"
+    ],
+    "garment": "tee",
+    "fit": "regular",
+    "fabric": {
+      "content": "100% combed cotton",
+      "weight_oz": 6.5,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "Heavy weight, 22-singles. Athletic Heather 85% cotton / 15% viscose; White Heather 60% cotton / 40% polyester."
+    },
+    "construction": [
+      "neck ribbing",
+      "side seamed",
+      "shoulder to shoulder tape",
+      "double needle hems",
+      "preshrunk to minimise shrinkage",
+      "tear-out AS Colour label"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Body Width (inches)",
+        "method": "per the size guide diagram: straight across the body from underarm point to underarm point, laid flat",
+        "values": [
+          18.5,
+          20.5,
+          22.25,
+          24,
+          25.25,
+          26.75,
+          29.25,
+          31
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length (inches)",
+        "method": "per the size guide diagram: from the high point of the shoulder at the neck seam straight down to the bottom hem",
+        "values": [
+          27.5,
+          29,
+          30.25,
+          32,
+          33.75,
+          34.25,
+          34.75,
+          35
+        ]
+      }
+    ],
+    "tolerance": "Please note measurements can vary within 1 inch, this is within our tolerance.",
+    "sources": [
+      {
+        "url": "https://www.ascolour.com/classic-tee-5026",
+        "shows": "fit, fabric, construction"
+      },
+      {
+        "url": "https://store-hsi95a83fz.mybigcommerce.com/product_images/uploaded_images/SIZE_GUIDES/5026_SIZE_GUIDE.jpg",
+        "shows": "size guide image (width, length, tolerance) linked from the product page"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Style 5026 is the Classic Tee (6.5 oz), not the Staple Tee (5001, 5.3 oz). Size labels on the source are XSM / SML / MED / LRG / XLG. The US site prints inches and ounces only (no cm or gsm on the pages opened). No sleeve length, shoulder width or neck rib height is published."
+  },
+  {
+    "id": "as-colour-5080",
+    "brand": "AS Colour",
+    "style": "5080",
+    "name": "Heavy Tee",
+    "aka": [
+      "Mens Heavy Tee"
+    ],
+    "garment": "tee",
+    "fit": "relaxed, boxy with dropped shoulders (brand: 'consider sizing down for a more regular fit')",
+    "fabric": {
+      "content": "100% carded cotton",
+      "weight_oz": 8.2,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "Heavy weight, 26-doubles. Marles 15% viscose."
+    },
+    "construction": [
+      "wide neck ribbing",
+      "dropped shoulders",
+      "side seamed",
+      "shoulder to shoulder tape",
+      "double needle hems",
+      "preshrunk to minimise shrinkage"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Body Width (inches)",
+        "method": "per the size guide diagram: straight across the body from underarm point to underarm point, laid flat",
+        "values": [
+          20,
+          21.5,
+          23.25,
+          24.75,
+          26.25,
+          28,
+          29.5,
+          31
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length (inches)",
+        "method": "per the size guide diagram: from the high point of the shoulder at the neck seam straight down to the bottom hem",
+        "values": [
+          28.25,
+          29.5,
+          31,
+          32.25,
+          33.75,
+          34.5,
+          34.75,
+          35
+        ]
+      }
+    ],
+    "tolerance": "Please note measurements can vary within 1 inch, this is within our tolerance.",
+    "sources": [
+      {
+        "url": "https://www.ascolour.com/heavy-tee-5080",
+        "shows": "fit, fabric, construction"
+      },
+      {
+        "url": "https://store-hsi95a83fz.mybigcommerce.com/product_images/uploaded_images/SIZE_GUIDES/5080_SIZE_GUIDE.jpg",
+        "shows": "size guide image (width, length, tolerance) linked from the product page"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "'Wide neck ribbing' is stated but no rib height number is printed. Size labels on the source are XSM / SML / MED / LRG / XLG. The US site prints inches and ounces only (no cm or gsm on the pages opened). No sleeve length, shoulder width or neck rib height is published."
+  },
+  {
+    "id": "as-colour-5082",
+    "brand": "AS Colour",
+    "style": "5082",
+    "name": "Heavy Faded Tee",
+    "aka": [
+      "Mens Heavy Faded Tee"
+    ],
+    "garment": "tee",
+    "fit": "relaxed, boxy with dropped shoulders (brand: 'consider sizing down for a more regular fit')",
+    "fabric": {
+      "content": "100% carded cotton",
+      "weight_oz": 7.1,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "Heavy weight, 16-singles, garment dyed."
+    },
+    "construction": [
+      "dropped shoulders",
+      "wide neck ribbing with twin stitching",
+      "side seamed",
+      "shoulder to shoulder tape",
+      "double needle hems",
+      "garment dyed",
+      "preshrunk to minimise shrinkage",
+      "tear-out AS Colour label"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Body Width (inches)",
+        "method": "per the size guide diagram: straight across the body from underarm point to underarm point, laid flat",
+        "values": [
+          18.5,
+          20,
+          21.5,
+          23.25,
+          24.75,
+          26.25,
+          28
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length (inches)",
+        "method": "per the size guide diagram: from the high point of the shoulder at the neck seam straight down to the bottom hem",
+        "values": [
+          26.75,
+          27.75,
+          29,
+          30.5,
+          31.75,
+          33.25,
+          34
+        ]
+      }
+    ],
+    "tolerance": "Please note measurements can vary within 1 inch, this is within our tolerance.",
+    "sources": [
+      {
+        "url": "https://ascolour.com/mens-heavy-faded-tee-5082/",
+        "shows": "fit, fabric, construction"
+      },
+      {
+        "url": "https://store-hsi95a83fz.mybigcommerce.com/product_images/uploaded_images/SIZE_GUIDES/5082_SIZE_GUIDE_1B.jpg",
+        "shows": "size guide image (width, length, tolerance) linked from the product page"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Same block as the 5080 Heavy Tee but 7.1 oz and garment dyed; body lengths are about 1/2 inch shorter per size than the 5080 as printed. Size labels on the source are XSM / SML / MED / LRG / XLG. The US site prints inches and ounces only (no cm or gsm on the pages opened). No sleeve length, shoulder width or neck rib height is published."
+  },
+  {
+    "id": "goodfellow-every-wear-ss-tee",
+    "brand": "Goodfellow & Co (Target)",
+    "style": "Every Wear Short Sleeve T-Shirt",
+    "name": "Men's Every Wear Short Sleeve T-Shirt",
+    "aka": [
+      "Target A-54247271",
+      "DPCI 043-07-0042 (one variant)"
+    ],
+    "garment": "tee",
+    "fit": "standard fit",
+    "fabric": {
+      "content": "60% cotton, 40% recycled polyester (variant shown; changes by color)",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "Target prints 'Fabric Weight Type: Lightweight Fabric' and no oz or gsm. The Material line changes with the color/size variant selected; a separate listing exists for the '100% Cotton' version (A-95251826)."
+    },
+    "construction": [
+      "round neckline",
+      "short sleeve pullover, basic sleeve",
+      "length: at hip",
+      "hem style: rolled hem (as printed by Target)",
+      "no pocket"
+    ],
+    "units": "in",
+    "sizes": [],
+    "measurements": [],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://www.target.com/p/men-s-every-wear-short-sleeve-t-shirt-goodfellow-co/-/A-54247271",
+        "shows": "product specifications (material, fit, length, hem)"
+      },
+      {
+        "url": "https://digitalcontent.target.com/itemcontent/sizecharts/htmlfragments/men-clothing/all-in-motion-goodfellow-original-use/mens-clothing.html",
+        "shows": "the Size Guide Target loads on that page: men's BODY measurements only"
+      }
+    ],
+    "confidence": "retailer",
+    "notes": "PARTIAL: Target publishes NO garment measurements for this tee. Its Size Guide is a shared men's BODY chart (All in Motion / Goodfellow & Co / Original Use). Body chest (in), regular height: XS 34-35, S 36-37, M 38-40, L 42-44, XL 46-48, XXL 50-52, XXXL 54-56; Big sizes 2XL 50-52, 3XL 54-56, 4XL 58-60, 5XL 62-64; Tall sizes M Tall to 5XL Tall use the same chest ranges. The chart also gives body waist, hip, neck and (for long sleeves) body sleeve length. Sizes and measurements are left empty on purpose so no body number is mistaken for a garment spec."
+  },
+  {
+    "id": "original-favorites-midweight-supima-tee",
+    "brand": "Original Favorites",
+    "style": "Midweight Supima Tee",
+    "name": "American Grown Supima 100% Cotton 6oz T-Shirt (Midweight Supima Tee)",
+    "aka": [
+      "OF Supima tee",
+      "6 oz Supima tee"
+    ],
+    "garment": "tee",
+    "fit": "not stated",
+    "fabric": {
+      "content": "100% American grown Supima cotton (extra long staple)",
+      "weight_oz": 6,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "Page also prints 'Garment weight: 8 oz' (weight of the finished shirt, not the fabric). Oeko-Tex 100 certified. Pre-shrunk. Handmade in Peru."
+    },
+    "construction": [
+      "double needle stitched neck rib",
+      "tear away neck labels for customization",
+      "pre-shrunk and treated to ensure minimal shrinkage",
+      "handmade in Peru, Fair Trade Certified facility"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_length",
+        "label_on_source": "Body",
+        "method": "not stated",
+        "values": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      },
+      {
+        "key": "body_width",
+        "label_on_source": "Chest",
+        "method": "not stated",
+        "values": [
+          18,
+          19.5,
+          20.5,
+          21.5,
+          23,
+          24.5,
+          26
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve",
+        "method": "not stated",
+        "values": [
+          11,
+          12.25,
+          14,
+          15,
+          17,
+          18.25,
+          19.5
+        ]
+      }
+    ],
+    "tolerance": "Size chart measurements are approximate & allow for +/- 1\" variation",
+    "sources": [
+      {
+        "url": "https://originalfavorites.com/pages/sizecharts",
+        "shows": "brand size charts page, 'Midweight Supima Tee' table (Body, Chest, Sleeve)"
+      },
+      {
+        "url": "https://originalfavorites.com/products/american-grown-supima-100-cotton-6oz-t-shirt-white",
+        "shows": "fabric, details bullets, tolerance line, sizes offered"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Chosen for slot 15 (Rue Porter was not looked up because this brand publishes a real garment chart). The chart gives no measuring method words; the diagrams are images. DOUBT: the Sleeve column grows 8.5 inches from XS to 3XL (11 to 19.5), far more than a shoulder-seam sleeve normally grades, so it may be measured from center back or another point; recorded exactly as printed with method 'not stated'. No collar height printed."
+  },
+  {
+    "id": "gildan-5400",
+    "brand": "Gildan",
+    "style": "5400",
+    "name": "Heavy Cotton Adult Long Sleeve T-Shirt",
+    "aka": [
+      "G540",
+      "G5400"
+    ],
+    "garment": "longsleeve",
+    "fit": "classic",
+    "fabric": {
+      "content": "100% U.S. cotton",
+      "weight_oz": 5.3,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "20 singles (S&S). Ash Grey 99/1 cotton/polyester; Sport Grey 90/10; Dark Heather, Graphite Heather, Safety Green and Safety Orange 50/50 (S&S). S&S also prints 8.8 oz./L yd (CA). No gsm figure printed."
+    },
+    "construction": [
+      "classic width, rib collar",
+      "taped neck and shoulders for comfort and durability",
+      "rib cuffs",
+      "classic fit, seamless body (tubular, no side seams)",
+      "recycled tear-away label"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Width (in)",
+        "method": "not stated on brand page; S&S labels the same numbers 'Chest Width (Laid Flat)'",
+        "values": [
+          18,
+          20,
+          22,
+          24,
+          26,
+          28
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Length (in)",
+        "method": "not stated on brand page",
+        "values": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve center back (in)",
+        "method": "from center back (column is labelled 'Sleeve center back')",
+        "values": [
+          32.5,
+          34,
+          35.5,
+          37,
+          38.5,
+          38.5
+        ]
+      }
+    ],
+    "tolerance": "Brand page prints none. S&S prints: Body Length +/- 1/2, Chest +/- 1, Sleeve +/- 1.",
+    "sources": [
+      {
+        "url": "https://www.gildan.com/us/en/5400-adult-long-sleeve-t-shirt-en_us/",
+        "shows": "brand size table, features, fabric weight"
+      },
+      {
+        "url": "https://www.ssactivewear.com/p/gildan/5400",
+        "shows": "distributor specs, tolerances, yarn, heather blends"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "DISAGREEMENT: S&S lists 'Sleeve Length (From Center Back)' as 33 1/2, 35, 36 1/2, 38, 39 1/2, 39 1/2, exactly 1 inch longer than the brand table recorded here on every size. Body length and chest width match. No collar or cuff height printed."
+  },
+  {
+    "id": "gildan-2400",
+    "brand": "Gildan",
+    "style": "2400",
+    "name": "Ultra Cotton Adult Long Sleeve T-Shirt",
+    "aka": [
+      "G240",
+      "G2400"
+    ],
+    "garment": "longsleeve",
+    "fit": "classic",
+    "fabric": {
+      "content": "100% U.S. cotton",
+      "weight_oz": 6,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "18 singles (S&S). Ash Grey 99/1 cotton/polyester; Sport Grey 90/10; Dark Heather and Safety colors 50/50 (S&S). S&S also prints 10.1 oz./L yd (CA). No gsm figure printed."
+    },
+    "construction": [
+      "classic width, rib collar",
+      "taped neck and shoulders for comfort and durability",
+      "rib cuffs",
+      "classic fit, seamless body (tubular, no side seams)",
+      "recycled tear-away label"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Width (in)",
+        "method": "not stated on brand page; S&S labels the same numbers 'Chest Width (Laid Flat)'",
+        "values": [
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Length (in)",
+        "method": "not stated on brand page",
+        "values": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve center back (in)",
+        "method": "from center back (column is labelled 'Sleeve center back')",
+        "values": [
+          33.5,
+          35,
+          36.5,
+          38,
+          39.5,
+          38.5,
+          39,
+          40.5
+        ]
+      }
+    ],
+    "tolerance": "Brand page prints none. S&S prints: Body Length +/- 1/2, Chest +/- 1, Sleeve +/- 1.",
+    "sources": [
+      {
+        "url": "https://www.gildan.com/us/en/2400-adult-long-sleeve-t-shirt-en_us/",
+        "shows": "brand size table, features, fit, fabric weight"
+      },
+      {
+        "url": "https://www.ssactivewear.com/p/gildan/2400",
+        "shows": "distributor specs, tolerances, yarn, heather blends"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "DOUBT / DISAGREEMENT: the brand table prints sleeve center back 3XL 38.5 and 4XL 39, both shorter than 2XL 39.5, which looks like a brand-site error. S&S lists 'Sleeve Length (From Center Back)' as 33 1/2, 35, 36 1/2, 38, 39 1/2, 39 1/2, 40, 40 1/2 (same as the brand for S-2XL and 5XL; 3XL and 4XL are 1 inch longer). Brand values recorded as printed. Body length and chest width match. No collar or cuff height printed."
+  },
+  {
+    "id": "comfort-colors-6014",
+    "brand": "Comfort Colors",
+    "style": "6014",
+    "name": "Heavyweight Adult Long Sleeve T-Shirt",
+    "aka": [
+      "C6014",
+      "CC6014"
+    ],
+    "garment": "longsleeve",
+    "fit": "relaxed",
+    "fabric": {
+      "content": "100% ring spun U.S. cotton",
+      "weight_oz": 6.1,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "20 singles (S&S). Garment dyed; most colors pigment dye, some reactive/direct dye. Cotton threads. S&S also prints 10 oz/L yd (CA). No gsm figure printed."
+    },
+    "construction": [
+      "topstitched, classic width collar",
+      "twill taped neck and shoulders for comfort and durability",
+      "rib cuffs",
+      "relaxed fit, seamless body (tubular, no side seams)",
+      "signature twill label and shoulder to shoulder twill tape",
+      "garment dyed for a lived-in feel and almost no shrinkage at home"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Width (in)",
+        "method": "not stated on brand page; S&S labels the same numbers 'Chest Width (Laid Flat)'",
+        "values": [
+          18.25,
+          20.25,
+          22,
+          24,
+          26,
+          27.75
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Length (in)",
+        "method": "not stated on brand page",
+        "values": [
+          26.625,
+          28,
+          29.375,
+          30.75,
+          31.625,
+          32.5
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve center back (in)",
+        "method": "from center back (column is labelled 'Sleeve center back')",
+        "values": [
+          31.875,
+          33.75,
+          35.625,
+          37.25,
+          38.75,
+          39.75
+        ]
+      }
+    ],
+    "tolerance": "Brand page prints none. S&S prints: Body Length +/- 1 1/4, Chest +/- 1, Sleeve +/- 1 1/4.",
+    "sources": [
+      {
+        "url": "https://www.comfortcolors.com/us/en/6014-heavyweight-adult-long-sleeve-t-shirt-en_us/",
+        "shows": "brand size table, features, fit, fabric weight"
+      },
+      {
+        "url": "https://www.ssactivewear.com/p/comfort_colors/6014",
+        "shows": "distributor specs, tolerances, yarn, dye notes"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "S&S matches the brand on every number except size L sleeve, which S&S prints as 36 7/8 (brand 35.625; the S&S figure looks like a typo since M is 33 3/4 and XL 37 1/4). No collar or cuff height printed."
+  },
+  {
+    "id": "bella-canvas-3501",
+    "brand": "BELLA+CANVAS",
+    "style": "3501",
+    "name": "Unisex Jersey Long Sleeve Tee",
+    "aka": [
+      "BC3501",
+      "3501 (100% Airlume cotton); 3501CVC and 3513 are the blend versions"
+    ],
+    "garment": "longsleeve",
+    "fit": "retail fit",
+    "fabric": {
+      "content": "100% Airlume combed and ring-spun cotton",
+      "weight_oz": 4.2,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "32 singles. Ash is 99% Airlume combed and ring-spun cotton / 1% polyester. Pre-shrunk (S&S). S&S also prints 7 oz./L yd (CA). No gsm figure printed."
+    },
+    "construction": [
+      "side-seamed",
+      "retail fit",
+      "ribbed cuffs (S&S: 2 inch ribbed cuffs)",
+      "coverstitched collar (S&S)",
+      "tear-away label",
+      "pre-shrunk (S&S)"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length at Back",
+        "method": "Measured from high point shoulder to finished hem at back.",
+        "values": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "key": "body_width",
+        "label_on_source": "Chest",
+        "method": "Measured across the chest one inch below armhole when laid flat.",
+        "values": [
+          16.5,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length",
+        "method": "not stated (S&S only; values of 25-28.5 in. are not a center-back measure)",
+        "values": [
+          25,
+          25.625,
+          26.25,
+          26.875,
+          27.5,
+          28.125,
+          28.5,
+          28.5
+        ]
+      },
+      {
+        "key": "cuff_height",
+        "label_on_source": "2\" ribbed cuffs",
+        "method": "stated once in the S&S description, same for all sizes; not in the size chart",
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "tolerance": "Brand page prints none. S&S prints: Body Length Tolerance 1/2, Chest Tolerance 1/2.",
+    "sources": [
+      {
+        "url": "https://www.bellacanvas.com/products/3501",
+        "shows": "brand size chart (Body Length at Back, Chest), features, fabrication"
+      },
+      {
+        "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_BC3501.pdf",
+        "shows": "Spec Sheet linked from the brand page: same numbers plus the measuring method sentences"
+      },
+      {
+        "url": "https://www.ssactivewear.com/p/bella/3501",
+        "shows": "distributor specs: same body length and chest, plus sleeve length, tolerances, 2 inch cuffs"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Body length and chest are the brand's own; S&S matches them exactly. Sleeve length and the 2 inch cuff are from S&S only (the brand chart and spec sheet do not list a sleeve), so treat those two rows as distributor data. No collar height printed."
+  }
+]

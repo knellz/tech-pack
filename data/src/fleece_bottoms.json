@@ -1,0 +1,2865 @@
+[
+ {
+  "id": "gildan-18500",
+  "brand": "Gildan",
+  "style": "18500",
+  "name": "Heavy Blend Adult Hooded Sweatshirt",
+  "aka": [
+   "G185",
+   "G18500"
+  ],
+  "garment": "hoodie",
+  "fit": "classic",
+  "fabric": {
+   "content": "50% US cotton / 50% polyester",
+   "weight_oz": 8,
+   "weight_gsm": null,
+   "knit": "fleece",
+   "notes": "Brand page prints '8 oz/yd2' and 'Fiber content varies by color' (heather colors show 60% polyester / 40% US cotton). ShirtSpace: '8 oz./yd2 (US) 13.5 oz./L yd (CA), 50/50 cotton/polyester, 20 singles'; Heather Dark Green, Heather Dark Maroon, Heather Dark Navy, Heather Deep Royal and Heather Scarlet Red are 60/40 polyester/cotton. Gildan EU page lists 280 g/m2 for the EU version (from a search result, not opened)."
+  },
+  "construction": [
+   "Heavy Blend collection made with finer yarns and MVS Air spinning technology (less pilling, smoother print surface)",
+   "double-lined hood with color-matched drawcord",
+   "pouch pocket",
+   "1x1 rib with spandex for enhanced stretch and recovery",
+   "seamless body (tubular, no side seams)",
+   "tear-away label (transitioning to black recycled tear-away label)",
+   "double-needle stitching at waistband and cuffs (SanMar spec sheet)"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_width",
+    "label_on_source": "Width (in)",
+    "method": "Brand page does not say. SanMar spec sheet for this style: 'Measured across the chest one inch below armhole when laid flat.'",
+    "values": [
+     18,
+     20,
+     22,
+     24,
+     26,
+     28,
+     30,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "body_length",
+    "label_on_source": "Length (in)",
+    "method": "Brand page does not say. SanMar spec sheet for this style: 'Measured from high point shoulder to finished hem at back.'",
+    "values": [
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "Sleeve center back (in)",
+    "method": "Brand: 'Sleeve center back'. SanMar sheet: 'Start at center of neck and measure down shoulder, down sleeve to hem.'",
+    "values": [
+     32.5,
+     33.5,
+     34.5,
+     35.5,
+     36.5,
+     37.5,
+     38.5,
+     39.5,
+     40.5
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.gildan.com/us/en/18500-adult-hooded-sweatshirt-en_us",
+    "shows": "Product Features and Sizing tabs"
+   },
+   {
+    "url": "https://www.shirtspace.com/gildan-g185-heavy-blend-hooded-sweatshirt",
+    "shows": "distributor chart and fabric (different numbers, see notes)"
+   },
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_18500.pdf",
+    "shows": "SanMar spec sheet PDF: measuring method and distributor numbers"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "DISAGREEMENT: ShirtSpace prints S-5XL Body Width 20, 22, 24, 26, 28, 30, 32, 34 (same), Body Length 26, 27, 28, 29, 30, 31, 32, 33 (1 in shorter than brand) and Sleeve Length 33, 34, 35, 36, 37, 38, 39, 40 (0.5 in shorter than brand), XS blank. Brand numbers recorded. SanMar sheet XS-5XL: Body Length at Back 26-34 and Chest 18-34 (same as brand), Sleeve Length 32.5, 33, 34, 35, 36, 37, 38, 39, 40 (0.5 in shorter than brand from S up). SanMar also lists 'double-needle stitching at waistband and cuffs'."
+ },
+ {
+  "id": "gildan-18600",
+  "brand": "Gildan",
+  "style": "18600",
+  "name": "Heavy Blend Adult Full Zip Hooded Sweatshirt",
+  "aka": [
+   "G186",
+   "G18600"
+  ],
+  "garment": "ziphoodie",
+  "fit": "classic",
+  "fabric": {
+   "content": "50% US cotton / 50% polyester",
+   "weight_oz": 8,
+   "weight_gsm": null,
+   "knit": "fleece",
+   "notes": "ShirtSpace: '8 oz./yd2 (US) 13.3 oz./L yd (CA), 50/50 cotton/polyester, 20 singles'."
+  },
+  "construction": [
+   "Heavy Blend collection made with finer yarns and MVS Air spinning technology (less pilling, smoother print surface)",
+   "unlined hood with color-matched drawcord",
+   "metal zipper",
+   "overlapped fabric across zipper allows full front printing",
+   "pouch pockets",
+   "1x1 rib with spandex for enhanced stretch and recovery",
+   "seamless body (tubular, no side seams)",
+   "tear-away label",
+   "double-needle stitching at waistband and cuffs (SanMar spec sheet)"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_width",
+    "label_on_source": "Width (in)",
+    "method": "Brand page does not say. SanMar spec sheet for this style: 'Measured across the chest one inch below armhole when laid flat.'",
+    "values": [
+     19.25,
+     21.25,
+     23.25,
+     25.25,
+     27.25,
+     29.25,
+     31.25,
+     32.25
+    ]
+   },
+   {
+    "key": "body_length",
+    "label_on_source": "Length (in)",
+    "method": "Brand page does not say. SanMar spec sheet for this style: 'Measured from high point shoulder to finished hem at back.'",
+    "values": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "Sleeve center back (in)",
+    "method": "Brand: 'Sleeve center back'. SanMar sheet: 'Start at center of neck and measure down shoulder, down sleeve to hem.'",
+    "values": [
+     33.5,
+     34.5,
+     35.5,
+     36.5,
+     37.5,
+     38.5,
+     39.5,
+     40.5
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.gildan.com/us/en/18600-adult-full-zip-hooded-sweatshirt-en_us",
+    "shows": "Product Features and Sizing tabs"
+   },
+   {
+    "url": "https://www.shirtspace.com/gildan/sweatshirts/1224-gildan-g186-unisex-heavy-blend-full-zip-hooded-sweatshirt",
+    "shows": "distributor chart (different numbers, see notes)"
+   },
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_18600.pdf",
+    "shows": "SanMar spec sheet PDF: measuring method and distributor numbers"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "DOUBT: brand page prints 5XL width 32.25 (only 1 in over 4XL where every other step is 2 in); ShirtSpace prints 33.25 for 5XL. ShirtSpace S-5XL: Body Width 19.25, 21.25, 23.25, 25.25, 27.25, 29.25, 21.75 (sic), 33.25; Full Body Length 26-33; Sleeve Length 33-40. Brand numbers recorded as printed. SanMar sheet S-5XL: Body Length at Back 26-33 (1 in shorter than brand), Chest 19.25, 21.25, 23.25, 25.25, 27.25, 29.25, 31.75, 33.5, Sleeve Length 33-40. So the three sources disagree on 4XL/5XL chest (brand 31.25/32.25, SanMar 31.75/33.5, ShirtSpace 21.75 sic/33.25)."
+ },
+ {
+  "id": "gildan-18000",
+  "brand": "Gildan",
+  "style": "18000",
+  "name": "Heavy Blend Adult Crewneck Sweatshirt",
+  "aka": [
+   "G180",
+   "G18000"
+  ],
+  "garment": "crewneck",
+  "fit": "classic",
+  "fabric": {
+   "content": "50% US cotton / 50% polyester",
+   "weight_oz": 8,
+   "weight_gsm": null,
+   "knit": "fleece",
+   "notes": "Brand page prints '8 oz/yd2' and 'Fiber content varies by color' (the default heather color shows 60% polyester / 40% US cotton). 50/50 for solids is from the ShirtSpace page."
+  },
+  "construction": [
+   "Heavy Blend collection made with finer yarns and MVS Air spinning technology (less pilling, smoother print surface)",
+   "1x1 rib with spandex for enhanced stretch and recovery",
+   "seamless body (tubular, no side seams)",
+   "tear-away label",
+   "double-needle stitching at waistband and cuffs (SanMar spec sheet)"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_width",
+    "label_on_source": "Width (in)",
+    "method": "Brand page does not say. SanMar spec sheet for this style: 'Measured across the chest one inch below armhole when laid flat.'",
+    "values": [
+     18,
+     20,
+     22,
+     24,
+     26,
+     28,
+     30,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "body_length",
+    "label_on_source": "Length (in)",
+    "method": "Brand page does not say. SanMar spec sheet for this style: 'Measured from high point shoulder to finished hem at back.'",
+    "values": [
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "Sleeve center back (in)",
+    "method": "Brand: 'Sleeve center back'. SanMar sheet: 'Measure from Center Back neck to shoulder point to sleeve hem.'",
+    "values": [
+     32.5,
+     33.5,
+     34.5,
+     35.5,
+     36.5,
+     37.5,
+     38.5,
+     39.5,
+     40.5
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.gildan.com/us/en/18000-adult-crewneck-sweatshirt-en_us",
+    "shows": "Product Features and Sizing tabs"
+   },
+   {
+    "url": "https://www.shirtspace.com/gildan/sweatshirts/1213-gildan-g180-unisex-heavy-blend-crewneck-sweatshirt",
+    "shows": "distributor chart and fabric"
+   },
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_18000.pdf",
+    "shows": "SanMar spec sheet PDF: measuring method and distributor numbers"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "DISAGREEMENT: ShirtSpace prints S-5XL Body Width 20-34 (same), Full Body Length 26, 27, 28, 29, 30, 31, 32, 33 (1 in shorter than brand) and Sleeve Length 33, 34, 35, 36, 37, 38, 39, 40 (0.5 in shorter), XS blank. Brand numbers recorded. SanMar sheet XS-5XL: Body Length at Back 26, 26, 27, 28, 29, 30, 31, 32, 33; Chest 18-34 (same); Sleeve Length from Center Back 32.5, 33, 34, 35, 36, 37, 38, 39, 40."
+ },
+ {
+  "id": "gildan-18200",
+  "brand": "Gildan",
+  "style": "18200",
+  "name": "Heavy Blend Adult Sweatpants",
+  "aka": [
+   "G182",
+   "G18200"
+  ],
+  "garment": "pants",
+  "fit": "classic",
+  "fabric": {
+   "content": "50% US cotton / 50% polyester",
+   "weight_oz": 8,
+   "weight_gsm": null,
+   "knit": "fleece",
+   "notes": ""
+  },
+  "construction": [
+   "Heavy Blend collection made with finer yarns and MVS Air spinning technology (less pilling, smoother print surface)",
+   "covered elastic waistband with drawcord",
+   "elasticized cuffs",
+   "seamless sides (no side seams) for easier printability",
+   "tear-away label"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "inseam",
+    "label_on_source": "Inseam (in)",
+    "method": "Brand page does not say. SanMar spec sheet: 'Measured from crotch seam to hem.'",
+    "values": [
+     29,
+     29.5,
+     30,
+     30.5,
+     30.5,
+     30.75
+    ]
+   },
+   {
+    "key": "waist_relaxed",
+    "label_on_source": "Waistband Relaxed (in)",
+    "method": "Brand: 'Waistband Relaxed'. SanMar spec sheet: 'Measured point to point across the waistband when laid flat.' (flat half measure)",
+    "values": [
+     14,
+     15,
+     16,
+     17,
+     19,
+     21
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.gildan.com/us/en/18200-adult-sweatpants-en_us",
+    "shows": "Product Features and Sizing tabs"
+   },
+   {
+    "url": "https://www.shirtspace.com/gildan/pants/1216-gildan-g182-heavy-blend-sweatpant",
+    "shows": "distributor chart"
+   },
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_18200.pdf",
+    "shows": "SanMar spec sheet PDF: measuring method and distributor numbers"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "DISAGREEMENT: ShirtSpace prints S-2XL Inseam Length 29, 29.5, 30, 30.5, 31 and Waist Width 13, 14, 15, 16, 18 (1 in narrower than the brand's Waistband Relaxed; 2XL inseam 31 vs brand 30.5). ShirtSpace also lists 'double-needle bottom hem'. Brand numbers recorded. No outseam, hip, rise, thigh or leg opening published. SanMar sheet S-3XL: Inseam 29, 29.5, 30, 30.5, 31, 31; Waist 13, 14, 15, 16, 18, 20; it also says 'Your order could contain a combination of pants with and without a side seam' and lists a double-needle bottom hem."
+ },
+ {
+  "id": "gildan-18400",
+  "brand": "Gildan",
+  "style": "18400",
+  "name": "Heavy Blend Adult Open Bottom Sweatpants",
+  "aka": [
+   "G184",
+   "G18400"
+  ],
+  "garment": "pants",
+  "fit": "classic",
+  "fabric": {
+   "content": "50% US cotton / 50% polyester",
+   "weight_oz": 8,
+   "weight_gsm": null,
+   "knit": "fleece",
+   "notes": ""
+  },
+  "construction": [
+   "Heavy Blend collection made with finer yarns and MVS Air spinning technology (less pilling, smoother print surface)",
+   "covered elastic waistband with drawcord",
+   "slightly tapered leg with open bottom",
+   "differential rise for better fit",
+   "side seamed",
+   "tear-away label"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "inseam",
+    "label_on_source": "Inseam (in)",
+    "method": "Brand page does not say. SanMar spec sheet: 'Measured from crotch seam to hem.'",
+    "values": [
+     32,
+     32.5,
+     33,
+     33.5,
+     34,
+     34.5
+    ]
+   },
+   {
+    "key": "waist_relaxed",
+    "label_on_source": "Waistband Relaxed (in)",
+    "method": "Brand: 'Waistband Relaxed'. SanMar spec sheet: 'Measured point to point across the waistband when laid flat.' (flat half measure)",
+    "values": [
+     13,
+     14,
+     15,
+     16,
+     18,
+     20
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.gildan.com/us/en/18400-adult-open-bottom-sweatpants-en_us",
+    "shows": "Product Features and Sizing tabs"
+   },
+   {
+    "url": "https://www.shirtspace.com/gildan/pants/1218-gildan-g184-unisex-heavy-blend-open-bottom-sweatpants",
+    "shows": "distributor chart"
+   },
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_18400.pdf",
+    "shows": "SanMar spec sheet PDF: measuring method and distributor numbers"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "ShirtSpace matches the brand for S-3XL and also lists 4XL (inseam 34.5, waist width 22) and 5XL (waist width 24), sizes the brand page does not offer. No outseam, hip, rise, thigh or leg opening published. SanMar sheet matches the brand exactly (S-3XL) and adds 'double-needle bottom hem'."
+ },
+ {
+  "id": "independent-ind4000",
+  "brand": "Independent Trading Co.",
+  "style": "IND4000",
+  "name": "10oz. Heavyweight Pullover Hoodie",
+  "aka": [
+   "IND4000 Heavyweight Hooded Pullover"
+  ],
+  "garment": "hoodie",
+  "fit": "generous",
+  "fabric": {
+   "content": "70% cotton / 30% polyester (solid colors & houndstooth), 100% cotton 32 singles face yarn",
+   "weight_oz": 10,
+   "weight_gsm": 330,
+   "knit": "3-end fleece, ring spun cotton",
+   "notes": "Heather colors (Charcoal Heather, Gunmetal Heather, Grey Heather, Ash Heather): 52% cotton/48% polyester. Deadwood Tree Camo: 70/30. All other camo: 75% cotton/25% polyester. Safety Yellow/Orange: 52/48 overall with 65% polyester/35% cotton face yarns. Page prints weight as '10 oz (330 gm)'."
+  },
+  "construction": [
+   "fleece lined hood",
+   "split stitch double needle sewing on all seams",
+   "twill neck tape",
+   "tear away neck label",
+   "1x1 ribbing at cuffs and waistband",
+   "nickel eyelets",
+   "100% cotton round braided drawcord (solids); 100% cotton flat drawcord (camo)",
+   "heavy gauge round drawcord (description text)"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_length",
+    "label_on_source": "BODY LENGTH FROM HPS",
+    "method": "from HPS (high point shoulder)",
+    "values": [
+     27.5,
+     28.5,
+     29.5,
+     30.5,
+     31.5,
+     32.5,
+     33.5,
+     34,
+     34.5
+    ]
+   },
+   {
+    "key": "body_width",
+    "label_on_source": "CHEST WIDTH 1\" BELOW ARMHOLE",
+    "method": "1 inch below armhole",
+    "values": [
+     20.5,
+     21,
+     23,
+     24.5,
+     26.5,
+     27.5,
+     28.5,
+     30,
+     31.5
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "SLEEVE LENGTH FROM CENTER BACK TO HEM",
+    "method": "from center back to hem",
+    "values": [
+     34.5,
+     35.5,
+     36.5,
+     37.5,
+     38.5,
+     39.5,
+     40.5,
+     41,
+     41.5
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.independenttradingco.com/products/10oz-heavyweight-pullover-hood",
+    "shows": "fabric, construction details, size list"
+   },
+   {
+    "url": "https://www.independenttradingco.com/cdn/shop/files/ind4000c.jpg?v=1656372362&width=1200",
+    "shows": "brand size chart image (opened from the product page 'View Size Chart')"
+   },
+   {
+    "url": "https://www.shirtspace.com/independent-trading-co/sweatshirts/16116-independent-trading-co-ind4000-mens-pullover-hoody",
+    "shows": "distributor chart XS-3XL, same numbers"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "Size chart is an image on the brand site, read by eye. ShirtSpace chart matches for XS-3XL."
+ },
+ {
+  "id": "independent-ss4500",
+  "brand": "Independent Trading Co.",
+  "style": "SS4500",
+  "name": "8.5oz. Midweight Pullover Hoodie",
+  "aka": [
+   "SS4500 Midweight Hooded Pullover",
+   "Standard Supply SS4500"
+  ],
+  "garment": "hoodie",
+  "fit": "standard",
+  "fabric": {
+   "content": "80% cotton / 20% polyester (solid colors & camo), 100% cotton 32 singles face yarn",
+   "weight_oz": 8.5,
+   "weight_gsm": 280,
+   "knit": "3-end fleece, ring spun cotton",
+   "notes": "Gunmetal Heather & Grey Heather: 75/25. Ash Heather: 60/40. All other heather colors: 55/45. Safety colors: 55/45. Page prints weight as '8.5 oz (280 gm)'."
+  },
+  "construction": [
+   "jersey lined hood",
+   "split stitch double needle sewing on all seams",
+   "twill neck tape",
+   "tear away neck label",
+   "1x1 ribbing at cuffs & waistband",
+   "metal eyelets"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_length",
+    "label_on_source": "BODY LENGTH FROM HPS",
+    "method": "from HPS (high point shoulder)",
+    "values": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     34.5
+    ]
+   },
+   {
+    "key": "body_width",
+    "label_on_source": "CHEST WIDTH 1\" BELOW ARMHOLE",
+    "method": "1 inch below armhole",
+    "values": [
+     19,
+     20,
+     22,
+     24,
+     26,
+     27,
+     28,
+     29.5,
+     31
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "SLEEVE LENGTH FROM CENTER BACK INC CUFF RIB",
+    "method": "from center back, including cuff rib",
+    "values": [
+     33.5,
+     34.5,
+     35.5,
+     36.5,
+     37.5,
+     38.5,
+     39.5,
+     40,
+     40.5
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.independenttradingco.com/products/8-5oz-midweight-pullover-hood",
+    "shows": "fabric, construction details, size list"
+   },
+   {
+    "url": "https://www.independenttradingco.com/cdn/shop/files/ss4500p.jpg?v=1656628472&width=1200",
+    "shows": "brand size chart image"
+   },
+   {
+    "url": "https://www.shirtspace.com/independent-trading-co/sweatshirts/15997-independent-trading-co-ss4500-mens-midweight-pullover-hoody",
+    "shows": "distributor chart"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "Size chart is an image on the brand site, read by eye. ShirtSpace S-3XL: Body Length 28-33, Chest Width 20, 22, 24, 26, 27, 28 (same as brand), Sleeve Length 34.5, 35.5, 36.5, 37.5, 38.5, 39.56 (3XL differs from brand 39.5)."
+ },
+ {
+  "id": "independent-ind5000p",
+  "brand": "Independent Trading Co.",
+  "style": "IND5000P",
+  "name": "LEGEND 13.5oz/450gm Heavyweight Cross-Grain Hood",
+  "aka": [
+   "Legend Premium Heavyweight Cross-Grain Hooded Sweatshirt"
+  ],
+  "garment": "hoodie",
+  "fit": null,
+  "fabric": {
+   "content": "70% cotton / 30% polyester (solid colors & Grey Heather), 100% cotton 21 singles face yarn",
+   "weight_oz": 13.5,
+   "weight_gsm": 450,
+   "knit": "fleece",
+   "notes": "Charcoal Heather: 60% cotton/40% polyester with cotton/polyester blend face yarn. Rib: 520gm 100% cotton 1x1. ShirtSpace lists '70/30 ring-spun cotton/polyester fleece ... 20 singles' (brand page says 21 singles)."
+  },
+  "construction": [
+   "double fleece lined hood",
+   "tear away woven neck label",
+   "antique silver eyelets",
+   "heavy duty 100% cotton shoestring drawcord with antique silver tips",
+   "double ribbing side panels for stretch",
+   "reverse coverstitch sewing on all seams",
+   "body and hood panels sewn cross-grain to limit shrinkage and shortening after wash",
+   "520gm 100% cotton 1x1 ribbing at cuff and waistband"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_length",
+    "label_on_source": "BODY LENGTH FROM HPS",
+    "method": "from HPS (high point shoulder)",
+    "values": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ]
+   },
+   {
+    "key": "body_width",
+    "label_on_source": "CHEST WIDTH 1\" BELOW ARMHOLE",
+    "method": "1 inch below armhole",
+    "values": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27.5,
+     29
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "SLEEVE LENGTH FROM CENTER BACK INC CUFF RIB",
+    "method": "from center back, including cuff rib",
+    "values": [
+     35.25,
+     36.25,
+     37.25,
+     38.25,
+     39.25,
+     40.25,
+     41.25
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.independenttradingco.com/products/legend-13-5oz-450gm-heavyweight-cross-grain-hood",
+    "shows": "fabric, construction details, size list"
+   },
+   {
+    "url": "https://www.independenttradingco.com/cdn/shop/files/ind5000pc.jpg?v=1656523295&width=1200",
+    "shows": "brand size chart image"
+   },
+   {
+    "url": "https://www.shirtspace.com/independent-trading-co/sweaters-cardigans/17010-independent-trading-co-ind5000p-unisex-legend-premium-heavyweight-cross-grain-hooded-sweatshirt",
+    "shows": "distributor chart (different numbers, see notes)"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "DISAGREEMENT: ShirtSpace prints different numbers for this style: Sleeve Length (From Center Back) XS-2XL 36.25, 37.25, 38.25, 39.25, 40.25, 41.5 and Body Length XS-2XL 28, 29, 30, 31, 32, 33 (one size up from the brand chart; no chest row). Brand chart recorded. Fit is not stated on the brand page."
+ },
+ {
+  "id": "independent-ind3000",
+  "brand": "Independent Trading Co.",
+  "style": "IND3000",
+  "name": "10oz. Heavyweight Crew",
+  "aka": [
+   "IND3000 Heavyweight Crewneck"
+  ],
+  "garment": "crewneck",
+  "fit": "generous",
+  "fabric": {
+   "content": "70% cotton / 30% polyester (solid colors), 100% cotton 32 singles face yarn",
+   "weight_oz": 10,
+   "weight_gsm": 330,
+   "knit": "3-end fleece, ring spun cotton",
+   "notes": "Grey Heather: 52% cotton/48% polyester. Deadwood Tree Camo: 70/30 with 100% cotton 32 singles face yarn."
+  },
+  "construction": [
+   "split stitch double needle sewing on all seams",
+   "twill neck tape",
+   "tear away neck label",
+   "1x1 ribbing at cuffs and waistband"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL",
+   "4XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_length",
+    "label_on_source": "BODY LENGTH FROM HPS",
+    "method": "from HPS (high point shoulder)",
+    "values": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ]
+   },
+   {
+    "key": "body_width",
+    "label_on_source": "CHEST WIDTH 1\" BELOW ARMHOLE",
+    "method": "1 inch below armhole",
+    "values": [
+     20.5,
+     21,
+     23,
+     24.5,
+     26.5,
+     27.5,
+     28.5,
+     29.5
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "SLEEVE LENGTH FROM CENTER BACK TO HEM",
+    "method": "from center back to hem",
+    "values": [
+     34.5,
+     35.5,
+     36.5,
+     37.5,
+     38.5,
+     39.5,
+     40.5,
+     41
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.independenttradingco.com/products/10oz-heavyweight-crew",
+    "shows": "fabric, construction details, size list"
+   },
+   {
+    "url": "https://www.independenttradingco.com/cdn/shop/files/ind3000c.jpg?v=1726262375&width=1200",
+    "shows": "brand size chart image"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "Chart image lists XS-4XL; the product page size picker showed XS-3XL only."
+ },
+ {
+  "id": "independent-ind20pnt",
+  "brand": "Independent Trading Co.",
+  "style": "IND20PNT",
+  "name": "8.5oz. Midweight Pant",
+  "aka": [
+   "IND20PNT Midweight Fleece Pant"
+  ],
+  "garment": "pants",
+  "fit": "relaxed",
+  "fabric": {
+   "content": "80% cotton / 20% polyester (solid colors & camo), 100% cotton face yarn",
+   "weight_oz": 8.5,
+   "weight_gsm": 280,
+   "knit": "fleece, ring spun cotton",
+   "notes": "Grey Heather: 52% cotton/48% polyester."
+  },
+  "construction": [
+   "elastic waistband with shoestring drawcord",
+   "1x1 ribbing at ankle cuffs",
+   "sewn eyelets",
+   "sewn fly detail",
+   "back pocket",
+   "jersey lined hand pockets"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "measurements": [
+   {
+    "key": "waist_relaxed",
+    "label_on_source": "WAIST (low end of printed range 26-28, 28-31, 31-33, 33-35, 35-38, 38-42)",
+    "method": "printed as a range (low-high) on the brand chart; the chart does not say whether it is the garment waist relaxed-to-stretched or the body waist it fits",
+    "values": [
+     26,
+     28,
+     31,
+     33,
+     35,
+     38
+    ]
+   },
+   {
+    "key": "waist_stretched",
+    "label_on_source": "WAIST (high end of printed range)",
+    "method": "printed as a range (low-high) on the brand chart; the chart does not say whether it is the garment waist relaxed-to-stretched or the body waist it fits",
+    "values": [
+     28,
+     31,
+     33,
+     35,
+     38,
+     42
+    ]
+   },
+   {
+    "key": "inseam",
+    "label_on_source": "INSEAM",
+    "method": "not stated",
+    "values": [
+     28,
+     29.5,
+     30,
+     30,
+     30.5,
+     30.5
+    ]
+   },
+   {
+    "key": "outseam",
+    "label_on_source": "OUTSEAM",
+    "method": "not stated",
+    "values": [
+     38,
+     40,
+     41,
+     41.5,
+     42.5,
+     43
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.independenttradingco.com/products/8-5oz-midweight-pant",
+    "shows": "fabric, construction details, size list"
+   },
+   {
+    "url": "https://www.independenttradingco.com/cdn/shop/files/ind20pntc.jpg?v=1656459811&width=1200",
+    "shows": "brand size chart image"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "Waist is printed as one range per size (e.g. XS 26-28); it was split into low/high here. The chart does not say if that is relaxed-stretched or a body waist range. No hip, rise, thigh or leg opening published."
+ },
+ {
+  "id": "independent-ind20srt",
+  "brand": "Independent Trading Co.",
+  "style": "IND20SRT",
+  "name": "8.5oz. Midweight Short",
+  "aka": [
+   "IND20SRT Midweight Fleece Short"
+  ],
+  "garment": "shorts",
+  "fit": "relaxed with tapered knee opening",
+  "fabric": {
+   "content": "80% cotton / 20% polyester (solid colors & camo), 100% cotton face yarn, 32 singles face yarn",
+   "weight_oz": 8.5,
+   "weight_gsm": 280,
+   "knit": "fleece, ring spun cotton",
+   "notes": "Grey Heather: 52% cotton/48% polyester."
+  },
+  "construction": [
+   "elastic waistband with shoestring drawcord",
+   "sewn eyelets",
+   "sewn fly detail",
+   "back pocket",
+   "jersey lined hand pockets"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "measurements": [
+   {
+    "key": "waist_relaxed",
+    "label_on_source": "WAIST (low end of printed range 26-28, 28-31, 31-33, 33-35, 35-38, 38-42)",
+    "method": "printed as a range (low-high) on the brand chart; the chart does not say whether it is the garment waist relaxed-to-stretched or the body waist it fits",
+    "values": [
+     26,
+     28,
+     31,
+     33,
+     35,
+     38
+    ]
+   },
+   {
+    "key": "waist_stretched",
+    "label_on_source": "WAIST (high end of printed range)",
+    "method": "printed as a range (low-high) on the brand chart; the chart does not say whether it is the garment waist relaxed-to-stretched or the body waist it fits",
+    "values": [
+     28,
+     31,
+     33,
+     35,
+     38,
+     42
+    ]
+   },
+   {
+    "key": "inseam",
+    "label_on_source": "INSEAM",
+    "method": "not stated",
+    "values": [
+     9,
+     9,
+     9,
+     9,
+     9,
+     9
+    ]
+   },
+   {
+    "key": "outseam",
+    "label_on_source": "OUTSEAM",
+    "method": "not stated",
+    "values": [
+     19.5,
+     20,
+     20.5,
+     21,
+     21.5,
+     22
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.independenttradingco.com/products/8-5oz-midweight-short",
+    "shows": "fabric, construction details, size list"
+   },
+   {
+    "url": "https://www.independenttradingco.com/cdn/shop/files/ind20srtc.jpg?v=1656459979&width=1200",
+    "shows": "brand size chart image"
+   },
+   {
+    "url": "https://www.shirtspace.com/independent-trading-co/shorts/17001-independent-trading-co-ind20srt-mens-midweight-fleece-shorts",
+    "shows": "distributor chart (Inseam, Waist Extended)"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "Waist is printed as one range per size; split into low/high here. No hip, rise, thigh or leg opening published. ShirtSpace prints XS-XL Inseam 9 and 'Waist Extended' 20, 21, 22, 23, 24 (flat, stretched)."
+ },
+ {
+  "id": "champion-s700",
+  "brand": "Champion",
+  "style": "S700",
+  "name": "Powerblend Pullover Hoodie",
+  "aka": [
+   "S700 Adult 9 oz. Powerblend Pullover Hood"
+  ],
+  "garment": "hoodie",
+  "fit": null,
+  "fabric": {
+   "content": "50% U.S. grown cotton / 50% polyester",
+   "weight_oz": 9,
+   "weight_gsm": null,
+   "knit": "fleece",
+   "notes": "Light Steel: 50/40/10 cotton/poly/black poly. Silver Grey: 50/48/2 cotton/poly/black poly."
+  },
+  "construction": [
+   "Double Dry technology wicks moisture",
+   "two-ply hood with dyed-to-match drawcords",
+   "1x1 rib knit sleeve cuffs and hem",
+   "front pouch pocket",
+   "embroidered Champion 'C' logo at left cuff",
+   "woven back neck label"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_length",
+    "label_on_source": "Body Length at Back",
+    "method": "Measured from high point shoulder to finished hem at back.",
+    "values": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   },
+   {
+    "key": "body_width",
+    "label_on_source": "Chest",
+    "method": "Measured across the chest one inch below armhole when laid flat.",
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28,
+     30
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "Set in Sleeve Length",
+    "method": "As printed: 'Measure from shoulder seam to sleeve hem.' (see notes: values read like a center-back sleeve)",
+    "values": [
+     36,
+     36.75,
+     37.5,
+     38.25,
+     39,
+     39.375
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_S700.pdf",
+    "shows": "SanMar spec sheet PDF: features, product measurements, measuring method"
+   },
+   {
+    "url": "https://www.shirtspace.com/champion/sweatshirts/1562-champion-s700-powerblend-pullover-hoodie",
+    "shows": "distributor chart with the same numbers"
+   }
+  ],
+  "confidence": "distributor",
+  "notes": "Champion's own B2B site (championteamwear.com) was down for maintenance, so numbers are from SanMar's spec sheet and ShirtSpace, which agree. DOUBT: the spec sheet labels the sleeve 'Set in Sleeve Length ... from shoulder seam', but 36-39.375 in is far too long for a shoulder-seam sleeve; it is almost certainly from center back. Fit not stated."
+ },
+ {
+  "id": "champion-s101",
+  "brand": "Champion",
+  "style": "S101",
+  "name": "Reverse Weave Hooded Sweatshirt",
+  "aka": [
+   "S1051",
+   "Reverse Weave Pullover Hoodie"
+  ],
+  "garment": "hoodie",
+  "fit": null,
+  "fabric": {
+   "content": "82% U.S. grown cotton / 18% polyester",
+   "weight_oz": 12,
+   "weight_gsm": null,
+   "knit": "Reverse Weave fleece (cross-grain cut)",
+   "notes": "Oxford Grey 77/23; Ash 82/18; Charcoal Heather 66/34 (SanMar). ShirtSpace S1051: '12 oz./yd2 (US), 20 oz./L yd (CA), 82/18 cotton/polyester, 14 singles'; Charcoal Heather 67/33, Oxford Grey 77/23, Silver Grey 81/19."
+  },
+  "construction": [
+   "Reverse Weave cross-grain cut resists shrinkage",
+   "two-ply hood with dyed-to-match drawcords",
+   "1x1 rib knit side panels, sleeve cuffs and hem",
+   "front pouch pocket",
+   "embroidered Champion 'C' logo at left cuff",
+   "woven back neck label",
+   "ShirtSpace S1051: 1x1 ribbed at underarm, sides and bottom band; 3 3/4 inch wide 1x1 ribbed knit cuffs"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_length",
+    "label_on_source": "Body Length at Back",
+    "method": "Measured from high point shoulder to finished hem at back.",
+    "values": [
+     27.5,
+     28.5,
+     29.5,
+     30.5,
+     31.5,
+     32.5
+    ]
+   },
+   {
+    "key": "body_width",
+    "label_on_source": "Chest",
+    "method": "Measured across the chest one inch below armhole when laid flat.",
+    "values": [
+     21.75,
+     23.75,
+     25.75,
+     27.75,
+     29.75,
+     31.75
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "Sleeve Length from Center Back",
+    "method": "Measure from Center Back neck to shoulder point to sleeve hem.",
+    "values": [
+     37,
+     37.75,
+     38.5,
+     39.25,
+     40,
+     40.75
+    ]
+   },
+   {
+    "key": "cuff_height",
+    "label_on_source": "3 3/4 inch wide 1x1 ribbed knit cuffs (ShirtSpace S1051 feature bullet)",
+    "method": "feature bullet on ShirtSpace S1051 page, same for all sizes",
+    "values": [
+     3.75,
+     3.75,
+     3.75,
+     3.75,
+     3.75,
+     3.75
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_S101.pdf",
+    "shows": "SanMar spec sheet PDF: features, product measurements, measuring method"
+   },
+   {
+    "url": "https://www.shirtspace.com/champion/sweatshirts/1554-champion-s1051-unisex-reverse-weave-hooded-sweatshirt",
+    "shows": "distributor chart for S1051 (different numbers, see notes), cuff width"
+   }
+  ],
+  "confidence": "distributor",
+  "notes": "DISAGREEMENT between distributors: ShirtSpace (style code S1051) prints S-3XL Body Width 22.75, 24.75, 26.75, 28.75, 30.75, 32.75; Full Body Length 27, 28, 29, 30, 31, 32; Sleeve Length 36.5, 37.75, 39, 40.25, 41.5, 42.75 (method not stated). SanMar S101 numbers recorded because the sheet states its measuring method. S101 and S1051 may be different production versions of the Reverse Weave hoodie; check against a real garment. Champion's own B2B site was down. Fit not stated."
+ },
+ {
+  "id": "champion-s600",
+  "brand": "Champion",
+  "style": "S600",
+  "name": "Powerblend Crewneck Sweatshirt",
+  "aka": [
+   "S6000 (SanMar code)",
+   "Adult 9 oz. Powerblend Crew"
+  ],
+  "garment": "crewneck",
+  "fit": null,
+  "fabric": {
+   "content": "50% cotton / 50% polyester",
+   "weight_oz": 9,
+   "weight_gsm": null,
+   "knit": "fleece",
+   "notes": "SanMar S6000: '9-ounce, 50/50 U.S. grown cotton/poly'; Light Steel 50/40/10, Silver Grey 50/48/2 cotton/poly/black poly. ShirtSpace S600: '9 oz./yd2 (US), 15 oz./L yd (CA), 50/25/25 cotton/polyester/recycled polyester, 20 singles'."
+  },
+  "construction": [
+   "Double Dry technology wicks moisture",
+   "1x1 rib knit sleeve cuffs and hem (ShirtSpace: 1x1 rib with spandex at waistband and cuffs)",
+   "durable cover stitching throughout (ShirtSpace)",
+   "set-in sleeves (ShirtSpace)",
+   "embroidered Champion 'C' logo at left cuff / left sleeve",
+   "woven back neck label"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_length",
+    "label_on_source": "Body Length at Back",
+    "method": "Measured from high point shoulder to finished hem at back.",
+    "values": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   },
+   {
+    "key": "body_width",
+    "label_on_source": "Chest",
+    "method": "Measured across the chest one inch below armhole when laid flat.",
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28,
+     30
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "Set in Sleeve Length (SanMar) / Sleeve Length (ShirtSpace)",
+    "method": "SanMar prints: 'Measure from shoulder seam to sleeve hem.' (see notes: values read like a center-back sleeve)",
+    "values": [
+     36,
+     36.75,
+     37.5,
+     38.25,
+     39,
+     39.375
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.shirtspace.com/champion/sweatshirts/1561-champion-s600-unisex-powerblend-crewneck-sweatshirt",
+    "shows": "distributor chart and features"
+   },
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_S6000.pdf",
+    "shows": "SanMar spec sheet PDF (their code S6000): features, measurements, measuring method"
+   }
+  ],
+  "confidence": "distributor",
+  "notes": "DOUBT: SanMar's sheet prints the M sleeve as '36 2/4' (a typo; ShirtSpace prints 36.75 and SanMar's own S700 sheet prints 36 3/4), so 36.75 is recorded from ShirtSpace. ShirtSpace prints 3XL sleeve 39.38, SanMar 39 3/8. Same sleeve-label doubt as S700 (labelled from shoulder seam, numbers read as center back). Champion's own B2B site was down. Fit not stated."
+ },
+ {
+  "id": "champion-rw10",
+  "brand": "Champion",
+  "style": "RW10",
+  "name": "Reverse Weave Sweatpants with Pockets",
+  "aka": [
+   "CNRW10",
+   "Reverse Weave 12 oz Fleece Pant"
+  ],
+  "garment": "pants",
+  "fit": null,
+  "fabric": {
+   "content": "82% cotton / 18% polyester",
+   "weight_oz": 12,
+   "weight_gsm": null,
+   "knit": "Reverse Weave fleece",
+   "notes": "Blankstyle: '12 oz./yd2 (US), 20 oz./Lyd (CA), 82/18 cotton/polyester; Oxford Grey is 77/23'; a second bullet block lists Silver Gray 80/20."
+  },
+  "construction": [
+   "self-fabric waistband",
+   "cotton drawcord",
+   "low shrinkage (Reverse Weave)",
+   "side pockets",
+   "encased elastic cuffed leg hems",
+   "'C' logo on left hip"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "inseam",
+    "label_on_source": "Inseam",
+    "method": "not stated",
+    "values": [
+     30,
+     30,
+     30,
+     30.5,
+     30.5,
+     31
+    ]
+   },
+   {
+    "key": "waist_stretched",
+    "label_on_source": "Waist Extended",
+    "method": "not stated (flat width, extended)",
+    "values": [
+     19,
+     21,
+     22.5,
+     24,
+     26,
+     28
+    ]
+   },
+   {
+    "key": "waist_relaxed",
+    "label_on_source": "Waist Relaxed",
+    "method": "not stated (flat width, relaxed)",
+    "values": [
+     13.5,
+     15,
+     16.25,
+     17.75,
+     19,
+     20.25
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.blankstyle.com/champion-rw10-reverse-weave-sweatpants-pockets",
+    "shows": "'Specs and Measurements' table and features"
+   }
+  ],
+  "confidence": "distributor",
+  "notes": "Only source opened with a chart was Blankstyle (S&S Activewear blocked the fetch, SanMar and ShirtSpace do not list RW10, Champion B2B site was down). The page lists sizes out of order (2XL, 3XL, XL, L, M, S); re-ordered here. No outseam, hip, rise, thigh or leg opening published."
+ },
+ {
+  "id": "champion-rw25",
+  "brand": "Champion",
+  "style": "RW25",
+  "name": "Reverse Weave Jogger",
+  "aka": [],
+  "garment": "pants",
+  "fit": null,
+  "fabric": {
+   "content": "82% cotton / 18% polyester",
+   "weight_oz": 12,
+   "weight_gsm": null,
+   "knit": "Reverse Weave fleece (cross-grain cut)",
+   "notes": "Oxford Grey 77/23; Charcoal Heather 66/34."
+  },
+  "construction": [
+   "Reverse Weave cross-grain cut resists shrinkage",
+   "rib knit waistband, cuffs and gusset",
+   "dyed-to-match cotton drawcords",
+   "side pockets",
+   "right-side back patch pocket",
+   "embroidered Champion 'C' logo at left hip",
+   "woven label"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "inseam",
+    "label_on_source": "Inseam",
+    "method": "Measured from crotch seam to hem.",
+    "values": [
+     30.5,
+     30.5,
+     30.5,
+     31,
+     31,
+     31.5
+    ]
+   },
+   {
+    "key": "waist_relaxed",
+    "label_on_source": "Waist",
+    "method": "Measured point to point across the waistband when laid flat.",
+    "values": [
+     13.5,
+     15,
+     16.5,
+     18,
+     19.5,
+     21
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_RW25.pdf",
+    "shows": "SanMar spec sheet PDF: features, product measurements, measuring method"
+   },
+   {
+    "url": "https://www.shirtspace.com/champion/pants/9150-champion-rw25-reverse-weave-jogger",
+    "shows": "features (no chart on this page)"
+   }
+  ],
+  "confidence": "distributor",
+  "notes": "Extra style (jogger companion to RW10). Waist is a flat half measure. No outseam, hip, rise, thigh or leg opening published."
+ },
+ {
+  "id": "champion-p930",
+  "brand": "Champion",
+  "style": "P930",
+  "name": "Powerblend Fleece Jogger",
+  "aka": [],
+  "garment": "pants",
+  "fit": "relaxed",
+  "fabric": {
+   "content": "50% U.S. cotton / 25% recycled polyester / 25% polyester",
+   "weight_oz": 9,
+   "weight_gsm": null,
+   "knit": "fleece",
+   "notes": "ShirtSpace: '9 oz./yd2 (US), 15 oz./L yd (CA)' and 'Classic fit'."
+  },
+  "construction": [
+   "double coverstitching throughout",
+   "covered elastic waistband with dyed-to-match cotton interior drawcord (ShirtSpace: dyed-to-match twill drawcord)",
+   "side seam pockets with bar tacks",
+   "1x1 rib knit with spandex bottom cuffs (ShirtSpace: 2x1 rib with spandex)",
+   "embroidered Champion 'C' logo at left hip",
+   "woven label"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "measurements": [
+   {
+    "key": "inseam",
+    "label_on_source": "Inseam",
+    "method": "Measured from crotch seam to hem.",
+    "values": [
+     31,
+     31,
+     31,
+     31.5,
+     31.5
+    ]
+   },
+   {
+    "key": "waist_relaxed",
+    "label_on_source": "Waist",
+    "method": "Measured point to point across the waistband when laid flat.",
+    "values": [
+     13.5,
+     15,
+     16.25,
+     17.75,
+     19
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_P930.pdf",
+    "shows": "SanMar spec sheet PDF: features, product measurements, measuring method"
+   },
+   {
+    "url": "https://www.shirtspace.com/champion/pants/19814-champion-p930-unisex-powerblend-fleece-joggers",
+    "shows": "features (no chart on this page)"
+   }
+  ],
+  "confidence": "distributor",
+  "notes": "Stand-in for P950 Powerblend joggers: no page with a P950 chart was found (not on SanMar or ShirtSpace); P930 is the Powerblend jogger those distributors list now. SanMar says 'Relaxed fit', ShirtSpace says 'Classic fit'."
+ },
+ {
+  "id": "champion-8187",
+  "brand": "Champion",
+  "style": "8187",
+  "name": "Cotton Gym Short",
+  "aka": [
+   "Adult Cotton Gym Short"
+  ],
+  "garment": "shorts",
+  "fit": "relaxed (SanMar) / full athletic fit (ShirtSpace)",
+  "fabric": {
+   "content": "100% U.S.-grown cotton",
+   "weight_oz": 6,
+   "weight_gsm": null,
+   "knit": "jersey",
+   "notes": "ShirtSpace: '6 oz./yd2 (US), 10 oz./L yd (CA), 100% cotton, 18 singles'; Oxford Grey 90/10 cotton/polyester; Silver Grey 99/1."
+  },
+  "construction": [
+   "multi-needle stitched waistband with interior drawcord",
+   "Champion 'C' logo at left hip",
+   "6-inch inseam",
+   "double-needle hem",
+   "woven label",
+   "no pockets mentioned"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "inseam",
+    "label_on_source": "Inseam",
+    "method": "Measured from crotch seam to hem.",
+    "values": [
+     6.125,
+     6.125,
+     6.125,
+     6.125,
+     6.125,
+     6.125
+    ]
+   },
+   {
+    "key": "waist_relaxed",
+    "label_on_source": "Waist",
+    "method": "Measured point to point across the waistband when laid flat.",
+    "values": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "key": "other",
+    "label_on_source": "Body Width (ShirtSpace chart)",
+    "method": "not stated; ShirtSpace label, likely the hip/seat width laid flat",
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28,
+     30
+    ]
+   },
+   {
+    "key": "other",
+    "label_on_source": "Body Length (ShirtSpace chart)",
+    "method": "not stated; ShirtSpace label, likely the outseam / side length",
+    "values": [
+     17.75,
+     18.25,
+     18.75,
+     19.25,
+     19.75,
+     20.25
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_8187.pdf",
+    "shows": "SanMar spec sheet PDF: features, inseam and waist, measuring method"
+   },
+   {
+    "url": "https://www.shirtspace.com/champion/shorts/2400-champion-8187-unisex-cotton-gym-shorts",
+    "shows": "distributor chart with Body Width, Body Length, Inseam, Waist Width"
+   }
+  ],
+  "confidence": "distributor",
+  "notes": "Chosen as the Champion cotton gym short with a published chart. Style 8180 (C8180, Cotton Jersey 9 inch Shorts with Pockets, 6 oz 100% cotton) was opened on ShirtSpace but that page has no size chart. ShirtSpace prints Inseam Length 6 (S-L only) vs SanMar 6 1/8; waist widths agree."
+ },
+ {
+  "id": "bella-canvas-3719",
+  "brand": "Bella+Canvas",
+  "style": "3719",
+  "name": "Unisex Sponge Fleece Pullover Hoodie",
+  "aka": [
+   "BC3719",
+   "3719 Unisex Fleece Pullover Hoodie"
+  ],
+  "garment": "hoodie",
+  "fit": "retail fit (relaxed, loose; unisex sizing)",
+  "fabric": {
+   "content": "52% Airlume combed and ring-spun cotton / 48% polyester (solid colors)",
+   "weight_oz": 8,
+   "weight_gsm": null,
+   "knit": "sponge fleece, 32 singles",
+   "notes": "Athletic Heather 90/10; Heather Navy 60/40; Black Heather 85/15. SanMar sheet adds DTG colors: 70/30 with 100% cotton face."
+  },
+  "construction": [
+   "white cord drawstring",
+   "kangaroo pocket",
+   "ribbed cuffs and waistband",
+   "side-seamed",
+   "tear-away label (SanMar spec sheet)"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_width",
+    "label_on_source": "Chest Circumference (brand page) / Chest (SanMar sheet)",
+    "method": "SanMar sheet: 'Measured across the chest one inch below armhole when laid flat.' The brand page labels the same numbers 'Chest Circumference' but they are flat widths.",
+    "values": [
+     18,
+     19.5,
+     21.5,
+     23.5,
+     25.5,
+     27.5,
+     29.5
+    ]
+   },
+   {
+    "key": "body_length",
+    "label_on_source": "Body Length at Back",
+    "method": "SanMar sheet: 'Measured from high point shoulder to finished hem at back.'",
+    "values": [
+     25.5,
+     26.375,
+     27.5,
+     28.625,
+     29.75,
+     30.875,
+     32
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.bellacanvas.com/products/3719",
+    "shows": "brand size chart table, features, fabrications"
+   },
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_BC3719.pdf",
+    "shows": "spec sheet PDF linked from the brand page: same numbers plus measuring method"
+   },
+   {
+    "url": "https://www.shirtspace.com/bella-canvas/sweatshirts/1959-bella-canvas-3719-unisex-sponge-fleece-hoodie",
+    "shows": "distributor chart"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "No sleeve length is published by the brand or on the spec sheet. ShirtSpace prints XS-2XL Body Width 17.75, 19.25, 21.25, 23.25, 25.25, 27.25 (0.25 in under the brand) and Full Body Length 25.5, 26.38, 27.5, 28.63, 29.75, 30.88 (same)."
+ },
+ {
+  "id": "los-angeles-apparel-hf09gd",
+  "brand": "Los Angeles Apparel",
+  "style": "HF09GD",
+  "name": "HF09 - Heavy Fleece Hoodie (Garment Dye)",
+  "aka": [
+   "HF09",
+   "HF-09",
+   "HF09GD - Garment Dye 14oz. Heavy Fleece Hooded Pullover Sweatshirt"
+  ],
+  "garment": "hoodie",
+  "fit": "loose",
+  "fabric": {
+   "content": "100% cotton (Ash is 98% cotton / 2% polyester)",
+   "weight_oz": 14,
+   "weight_gsm": null,
+   "knit": "heavy fleece",
+   "notes": "Brand retail page only says 'premium 14oz heavyweight fleece'. Fiber content is from the Blankstyle distributor page for HF09: '14 oz., 100% cotton (Ash is 98% cotton/2% polyester)'. gsm not published."
+  },
+  "construction": [
+   "kangaroo front pocket",
+   "ribbed cuffs and hem",
+   "garment dyed after sewing (stitching and ribbing take the dye)",
+   "made in Los Angeles, California",
+   "double lined hood (Blankstyle)",
+   "set-in sleeves, dropped shoulders (Blankstyle)",
+   "ribbed cuffs and waistband (Blankstyle)"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_length",
+    "label_on_source": "Front Body Length",
+    "method": "front body length (start point not stated)",
+    "values": [
+     25.875,
+     26.875,
+     27.875,
+     28.875,
+     29.875,
+     30.875,
+     31.875
+    ]
+   },
+   {
+    "key": "body_width",
+    "label_on_source": "Chest Width",
+    "method": "not stated",
+    "values": [
+     19.5,
+     21.5,
+     23.5,
+     25.5,
+     27.5,
+     29.5,
+     31.5
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "Sleeve Length",
+    "method": "not stated",
+    "values": [
+     22.75,
+     23.25,
+     23.75,
+     24.25,
+     24.75,
+     25.25,
+     25.75
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://losangelesapparel.net/products/hf09-heavy-fleece-hoodie-garment-dye",
+    "shows": "size chart table (in and cm), features"
+   },
+   {
+    "url": "https://www.blankstyle.com/los-angeles-apparel-hf09heavy-weight-hooded-pullover-sweatshirt-hf09lo-1",
+    "shows": "distributor page: fiber content and construction (no size chart)"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "Chart prints inches (fractions) and cm side by side; inches recorded. The cm column on this chart (length 66, 69, 72, 75, 78, 81, 84; chest 50, 55, 60, 65, 70, 75, 80; sleeve 58, 60, 61, 62, 63, 64, 65) does not convert exactly from the inch column, so one of the two is rounded or off; treat with care. The Piece Dye HF09 has a different chart (separate entry). Hood, cuff and rib sizes are not published."
+ },
+ {
+  "id": "los-angeles-apparel-hf09",
+  "brand": "Los Angeles Apparel",
+  "style": "HF09",
+  "name": "HF09 - Heavy Fleece Hoodie (Piece Dye)",
+  "aka": [
+   "HF-09",
+   "14oz. Heavy Fleece Hooded Pullover Sweatshirt"
+  ],
+  "garment": "hoodie",
+  "fit": "loose",
+  "fabric": {
+   "content": "100% cotton (Ash is 98% cotton / 2% polyester)",
+   "weight_oz": 14,
+   "weight_gsm": null,
+   "knit": "heavy fleece",
+   "notes": "Brand retail page only says 'premium 14oz heavyweight fleece'. Fiber content is from the Blankstyle distributor page for HF09: '14 oz., 100% cotton (Ash is 98% cotton/2% polyester)'. gsm not published."
+  },
+  "construction": [
+   "kangaroo front pocket",
+   "ribbed cuffs and hem",
+   "piece dyed",
+   "made in Los Angeles, California",
+   "double lined hood (Blankstyle)",
+   "set-in sleeves, dropped shoulders (Blankstyle)",
+   "ribbed cuffs and waistband (Blankstyle)"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_length",
+    "label_on_source": "Body Length",
+    "method": "not stated",
+    "values": [
+     25.5,
+     26.5,
+     27.75,
+     28.875,
+     30,
+     31.125,
+     32.25
+    ]
+   },
+   {
+    "key": "body_width",
+    "label_on_source": "Chest Width",
+    "method": "not stated",
+    "values": [
+     18.125,
+     20.125,
+     22.125,
+     24.125,
+     26.125,
+     28.125,
+     30.125
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "Sleeve Length",
+    "method": "not stated",
+    "values": [
+     23,
+     23.5,
+     23.875,
+     24.375,
+     25,
+     25.5,
+     26
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://losangelesapparel.net/products/hf09-heavy-fleece-hoodie-piece-dye",
+    "shows": "size chart table (in and cm), features"
+   },
+   {
+    "url": "https://www.blankstyle.com/los-angeles-apparel-hf09heavy-weight-hooded-pullover-sweatshirt-hf09lo-1",
+    "shows": "distributor page: fiber content and construction (no size chart)"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "Chart prints inches (fractions) and cm side by side; inches recorded. cm as printed: length 64.7, 67.3, 70.4, 73.3, 76.2, 79, 81.9; chest 46, 51.1, 56.2, 61.3, 66.3, 71.4, 76.5; sleeve 58.4, 59.7, 60.6, 61.9, 63.5, 64.7, 66. Garment Dye version has its own chart (separate entry)."
+ },
+ {
+  "id": "los-angeles-apparel-hf07",
+  "brand": "Los Angeles Apparel",
+  "style": "HF07",
+  "name": "HF07 - Heavy Fleece Crewneck Sweatshirt",
+  "aka": [
+   "HF-07",
+   "HF07GD - 14oz. Garment Dye Heavy Fleece Pullover Crewneck Sweatshirt"
+  ],
+  "garment": "crewneck",
+  "fit": "loose",
+  "fabric": {
+   "content": null,
+   "weight_oz": 14,
+   "weight_gsm": null,
+   "knit": "heavy fleece",
+   "notes": "The retail product page only says 'premium 14oz heavyweight fleece'; fiber content and gsm are not printed on the page opened. Knitted, cut, sewn and dyed in Los Angeles. (Blankstyle lists the HF09 hoodie in the same 14 oz heavy fleece as 100% cotton; not confirmed for this style.)"
+  },
+  "construction": [
+   "ribbed cuffs and hem",
+   "available garment dyed or piece dyed",
+   "made in Los Angeles, California"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_length",
+    "label_on_source": "Body Length",
+    "method": "not stated",
+    "values": [
+     25.75,
+     26.875,
+     28,
+     29.125,
+     30.25,
+     31.375,
+     null
+    ]
+   },
+   {
+    "key": "body_width",
+    "label_on_source": "Chest Width",
+    "method": "not stated",
+    "values": [
+     18,
+     20,
+     22,
+     24,
+     26,
+     28,
+     null
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "Sleeve Length",
+    "method": "not stated",
+    "values": [
+     23.25,
+     23.75,
+     24.25,
+     24.75,
+     25.25,
+     25.75,
+     null
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://losangelesapparel.net/products/hf07-heavy-fleece-crewneck-sweater-garment-dye",
+    "shows": "size chart table, features"
+   },
+   {
+    "url": "https://losangelesapparel.net/products/hf07-heavy-fleece-crewneck-sweater-piece-dye",
+    "shows": "same chart on the piece dye page"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "Chart prints inches (fractions) and cm side by side; inches recorded. 3XL is sold but the chart stops at 2XL (3XL left null). Garment Dye and Piece Dye pages show the same chart. The chart's cm for M chest reads 61 cm, which looks like a typo on the page (22 in is recorded)."
+ },
+ {
+  "id": "los-angeles-apparel-hf04",
+  "brand": "Los Angeles Apparel",
+  "style": "HF04",
+  "name": "HF04 - Heavy Fleece Sweatpants",
+  "aka": [
+   "HF-04",
+   "14oz. Heavy Fleece Pants"
+  ],
+  "garment": "pants",
+  "fit": "relaxed",
+  "fabric": {
+   "content": null,
+   "weight_oz": 14,
+   "weight_gsm": null,
+   "knit": "heavy fleece",
+   "notes": "The retail product page only says 'premium 14oz heavyweight fleece'; fiber content and gsm are not printed on the page opened. Knitted, cut, sewn and dyed in Los Angeles. (Blankstyle lists the HF09 hoodie in the same 14 oz heavy fleece as 100% cotton; not confirmed for this style.)"
+  },
+  "construction": [
+   "side pockets",
+   "single back pocket",
+   "elastic waistband and ankle hem",
+   "available garment dyed or piece dyed",
+   "made in Los Angeles, California"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "waist_relaxed",
+    "label_on_source": "Waist Width",
+    "method": "not stated (label says 'Waist Width' but the values 26-38 read like a full waist, not a flat half measure; relaxed vs stretched not stated)",
+    "values": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38
+    ]
+   },
+   {
+    "key": "inseam",
+    "label_on_source": "Inseam Length",
+    "method": "not stated",
+    "values": [
+     28.875,
+     29.375,
+     29.875,
+     30.5,
+     31,
+     31.5,
+     32
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://losangelesapparel.net/products/hf04-heavy-fleece-sweatpants-piece-dye",
+    "shows": "size chart XS-3XL, features"
+   },
+   {
+    "url": "https://losangelesapparel.net/products/hf04-heavy-fleece-sweatpants-garment-dye",
+    "shows": "same chart XS-2XL"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "Only waist and inseam are published; no outseam, hip, rise, thigh or leg opening. 3XL row appears on the Piece Dye page only. Page advises ordering one size up for a roomier fit."
+ },
+ {
+  "id": "los-angeles-apparel-hf02",
+  "brand": "Los Angeles Apparel",
+  "style": "HF02",
+  "name": "HF02 - Heavy Fleece Sweat Short",
+  "aka": [
+   "HF-02",
+   "HF02GD - Garment Dye 14oz. Heavy Fleece Mid-Length Short"
+  ],
+  "garment": "shorts",
+  "fit": "relaxed",
+  "fabric": {
+   "content": null,
+   "weight_oz": 14,
+   "weight_gsm": null,
+   "knit": "heavy fleece",
+   "notes": "The retail product page only says 'premium 14oz heavyweight fleece'; fiber content and gsm are not printed on the page opened. Knitted, cut, sewn and dyed in Los Angeles. (Blankstyle lists the HF09 hoodie in the same 14 oz heavy fleece as 100% cotton; not confirmed for this style.)"
+  },
+  "construction": [
+   "side pockets",
+   "single back pocket",
+   "elastic waistband and drawstring",
+   "available garment dyed, piece dyed or pigment dyed",
+   "made in Los Angeles, California"
+  ],
+  "units": "in",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "measurements": [
+   {
+    "key": "waist_relaxed",
+    "label_on_source": "Waist",
+    "method": "not stated (relaxed vs stretched not stated)",
+    "values": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36
+    ]
+   },
+   {
+    "key": "inseam",
+    "label_on_source": "Inseam",
+    "method": "not stated",
+    "values": [
+     6.125,
+     6.5,
+     6.625,
+     6.875,
+     7.125,
+     7.375
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://losangelesapparel.net/products/hf02-heavy-fleece-sweat-short-garment-dye",
+    "shows": "size chart table, features"
+   },
+   {
+    "url": "https://losangelesapparel.net/products/hf-02-heavy-fleece-sweat-short-piece-dye",
+    "shows": "same chart"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "HF02 is the mid-length heavy fleece short (HF314 is the shorter one, HF42GD/HF-442 the extra wide). Only waist and inseam are published."
+ },
+ {
+  "id": "shaka-wear-max-heavy-fleece-gd-hoodie",
+  "brand": "Shaka Wear",
+  "style": "13.5oz Max Heavy Fleece Garment Dye Hoodie",
+  "name": "13.5oz Max Heavy Fleece Garment Dye Hoodie",
+  "aka": [
+   "SHGDH (distributor code, see notes)",
+   "SHGMH (see notes)"
+  ],
+  "garment": "hoodie",
+  "fit": "slightly oversized (regular width and length)",
+  "fabric": {
+   "content": "100% cotton",
+   "weight_oz": 13.5,
+   "weight_gsm": null,
+   "knit": "heavyweight garment dye fleece",
+   "notes": "Page prints '13.5 oz/yd'. 'Shrink free'. Garment dyed, each garment varies in color."
+  },
+  "construction": [
+   "single pattern no string hood (no drawstrings)",
+   "heavy cuffs",
+   "tight knit ribbing",
+   "garment dye"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_width",
+    "label_on_source": "Chest",
+    "method": "Lay garment flat; 1 inch below the armhole, flat measure the garment across the chest",
+    "values": [
+     21,
+     23,
+     25,
+     27,
+     28,
+     30
+    ]
+   },
+   {
+    "key": "body_length",
+    "label_on_source": "LENGTH",
+    "method": "Lay garment flat; measure from HPS (highest point of shoulder)",
+    "values": [
+     27,
+     28,
+     29,
+     30,
+     30.5,
+     31
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "SLEEVE",
+    "method": "As printed in the size guide: 'Lay garment flat. Measure from center back neck to outer edge of shoulder seam, then along the edge to sleeve end.'",
+    "values": [
+     24.5,
+     25,
+     25.5,
+     26,
+     26.5,
+     27
+    ]
+   }
+  ],
+  "tolerance": "Measurements may vary slightly due to production.",
+  "sources": [
+   {
+    "url": "https://www.shakawear.com/products/13-5oz-max-heavy-fleece-garment-dye-hoodie",
+    "shows": "size chart (Size Chart button), measuring method, fabric, details"
+   },
+   {
+    "url": "https://www.apparelbus.com/product/shaka-wear-shgdh-mens-los-angeles-garment-dyed-hooded-sweatshirt",
+    "shows": "distributor page for style code SHGDH: 13.5 oz./yd2, 100% cotton, pigment-reactive dyed, no drawstrings, one-piece hood, heavy ribbing, shrink free (no size chart read)"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "Style code is NOT printed on the brand page. Distributor ApparelBus lists SHGDH 'Los Angeles Garment Dyed Hooded Sweatshirt' with the same feature list (13.5 oz, 100% cotton, no drawstrings, one-piece hood, heavy ribbing, shrink free); a Printify listing seen only in search results calls the 'Max Heavy Fleece Garment-Dyed Hooded Sweatshirt' SHGMH. The task's example code SHHFP was not found on any page. Treat the code as unconfirmed. DOUBT: the size guide wording says sleeve is measured from center back neck, but 24.5-27 in is short for a center-back sleeve on a 21-30 in chest; it may really be from the shoulder seam. Confirm on a real garment."
+ },
+ {
+  "id": "shaka-wear-essential-super-heavyweight-hoodie",
+  "brand": "Shaka Wear",
+  "style": "Essential Super Heavyweight Hoodie",
+  "name": "Essential Super Heavyweight Hoodie",
+  "aka": [],
+  "garment": "hoodie",
+  "fit": null,
+  "fabric": {
+   "content": "60% cotton / 40% polyester",
+   "weight_oz": null,
+   "weight_gsm": 450,
+   "knit": "fleece",
+   "notes": "Page prints '450 gsm' and '60% cotton 40% Poly'."
+  },
+  "construction": [
+   "logo patch (Shaka Wear woven label) on pocket"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_width",
+    "label_on_source": "Chest",
+    "method": "Lay garment flat; 1 inch below the armhole, flat measure the garment across the chest",
+    "values": [
+     21,
+     23,
+     25,
+     27,
+     28
+    ]
+   },
+   {
+    "key": "body_length",
+    "label_on_source": "LENGTH",
+    "method": "Lay garment flat; measure from HPS (highest point of shoulder)",
+    "values": [
+     27,
+     28,
+     29,
+     29.5,
+     30
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "SLEEVE",
+    "method": "As printed in the size guide: 'Lay garment flat. Measure from center back neck to outer edge of shoulder seam, then along the edge to sleeve end.'",
+    "values": [
+     24.5,
+     25,
+     25.5,
+     26,
+     26.5
+    ]
+   }
+  ],
+  "tolerance": "Measurements may vary slightly due to production.",
+  "sources": [
+   {
+    "url": "https://www.shakawear.com/products/essential-super-heavyweight-hoodie",
+    "shows": "size chart, measuring method, fabric"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "Second Shaka Wear pullover hoodie, added because the exact wholesale style could not be pinned down. Same sleeve-method doubt as the Max Heavy Fleece hoodie. Style code not printed on the page."
+ },
+ {
+  "id": "as-colour-5102",
+  "brand": "AS Colour",
+  "style": "5102",
+  "name": "Stencil Hood",
+  "aka": [
+   "Mens Stencil Hood"
+  ],
+  "garment": "hoodie",
+  "fit": "regular",
+  "fabric": {
+   "content": "80% cotton / 20% recycled polyester",
+   "weight_oz": 10.3,
+   "weight_gsm": null,
+   "knit": "anti-pill CVC fleece",
+   "notes": "US page prints 'Mid-heavy weight, 10.3 oz'; gsm not printed on the US page. Preshrunk to minimise shrinkage."
+  },
+  "construction": [
+   "pullover hood",
+   "inset sleeves",
+   "kangaroo pocket",
+   "lined hood",
+   "tonal shoestring drawcord",
+   "sleeve cuff ribbing",
+   "preshrunk to minimise shrinkage"
+  ],
+  "units": "in",
+  "sizes": [
+   "XSM",
+   "SML",
+   "MED",
+   "LRG",
+   "XLG",
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_width",
+    "label_on_source": "Body Width (inches)",
+    "method": "not stated",
+    "values": [
+     19.25,
+     20.5,
+     21.75,
+     22.75,
+     24,
+     25.25,
+     26.25,
+     27.5,
+     28.75
+    ]
+   },
+   {
+    "key": "body_length",
+    "label_on_source": "Body Length (inches)",
+    "method": "not stated",
+    "values": [
+     27.25,
+     28.25,
+     29.25,
+     30.25,
+     31.25,
+     32.25,
+     33.25,
+     33.75,
+     34
+    ]
+   }
+  ],
+  "tolerance": "Please note measurements can vary within 1 inch, this is within our tolerance.",
+  "sources": [
+   {
+    "url": "https://ascolour.com/stencil-hood-5102/",
+    "shows": "fabric, fit, construction"
+   },
+   {
+    "url": "https://store-hsi95a83fz.mybigcommerce.com/product_images/uploaded_images/SIZE_GUIDES/5102_SIZE_GUIDE_1.jpg",
+    "shows": "brand size guide image linked from the product page"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "Size guide is an image, read by eye. AS Colour publishes only body width and body length; no sleeve length."
+ },
+ {
+  "id": "comfort-colors-1567",
+  "brand": "Comfort Colors",
+  "style": "1567",
+  "name": "Adult Hooded Sweatshirt (garment-dyed)",
+  "aka": [
+   "CC1567",
+   "C1567"
+  ],
+  "garment": "hoodie",
+  "fit": "relaxed",
+  "fabric": {
+   "content": "80% ring spun US cotton / 20% polyester",
+   "weight_oz": 9.5,
+   "weight_gsm": null,
+   "knit": "fleece, 100% ring spun cotton face",
+   "notes": "Garment dyed. ShirtSpace: '9.5 oz./yd2 (US), 15.9 oz/L yd (CA), 80/20 ring-spun cotton/polyester, 30 singles; three-end cotton face fleece made with 100% cotton threads'."
+  },
+  "construction": [
+   "garment dyed (almost no shrinkage at home)",
+   "jersey lined hood with color matched flat drawcord",
+   "back neck patch for easy customization",
+   "rolled forward shoulder",
+   "pouch pocket",
+   "side seamed body",
+   "1x1 rib collar, cuffs and waistband",
+   "signature twill label and back neck twill tape"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_width",
+    "label_on_source": "Width (in)",
+    "method": "Brand page does not say. SanMar spec sheet for this style: 'Measured across the chest one inch below armhole when laid flat.'",
+    "values": [
+     21,
+     23,
+     25,
+     26.5,
+     28,
+     29.5
+    ]
+   },
+   {
+    "key": "body_length",
+    "label_on_source": "Length (in)",
+    "method": "Brand page does not say. SanMar spec sheet for this style: 'Measured from high point shoulder to finished hem at back.'",
+    "values": [
+     27.5,
+     28.5,
+     29.5,
+     30.5,
+     31.5,
+     32.5
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "Sleeve center back (in)",
+    "method": "from center back",
+    "values": [
+     31.5,
+     33.5,
+     35.25,
+     36.75,
+     38.25,
+     39.25
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.comfortcolors.com/us/en/1567-adult-hooded-sweatshirt-en_us",
+    "shows": "Product Features and Sizing tabs"
+   },
+   {
+    "url": "https://www.shirtspace.com/comfort-colors/sweatshirts/1815-comfort-colors-1567-unisex-garment-dyed-hooded-sweatshirt",
+    "shows": "distributor chart (different numbers, see notes)"
+   },
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_1567.pdf",
+    "shows": "SanMar spec sheet PDF: measuring method and distributor numbers"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "DISAGREEMENT: ShirtSpace S-3XL prints Body Width 22, 23.5, 25, 26.35, 28, 29.5; Body Length 26.75, 27.5, 28.25, 29, 29.75, 30.5; Full Body Length 27.5, 28.5, 29.5, 30.5, 31.5, 32.5; Sleeve Length 23, 23.5, 24, 24.5, 25, 25.5 (looks like a from-shoulder sleeve, method not stated there); Neck Circumference 7, 7.25, 7.5, 7.75, 8, 8. Brand numbers recorded. SanMar sheet matches the brand for Body Length at Back and Chest (no sleeve on the sheet)."
+ },
+ {
+  "id": "comfort-colors-1566",
+  "brand": "Comfort Colors",
+  "style": "1566",
+  "name": "Adult Crewneck Sweatshirt (garment-dyed)",
+  "aka": [
+   "CC1566",
+   "C1566"
+  ],
+  "garment": "crewneck",
+  "fit": "relaxed",
+  "fabric": {
+   "content": "80% ring spun US cotton / 20% polyester",
+   "weight_oz": 9.5,
+   "weight_gsm": null,
+   "knit": "3-end cotton face fleece made with 100% cotton threads",
+   "notes": "Garment dyed."
+  },
+  "construction": [
+   "garment dyed (almost no shrinkage at home)",
+   "1x1 rib collar, cuffs and waistband",
+   "rolled forward shoulder",
+   "back neck patch for easy customization",
+   "signature twill label and back neck twill tape",
+   "side seamed body",
+   "ShirtSpace adds: double-needle collar; double-needle neck, shoulder, armhole, cuffs and hems"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_width",
+    "label_on_source": "Width (in)",
+    "method": "Brand page does not say. SanMar spec sheet for this style: 'Measured across the chest one inch below armhole when laid flat.'",
+    "values": [
+     21,
+     23,
+     25,
+     26.5,
+     28,
+     29.5
+    ]
+   },
+   {
+    "key": "body_length",
+    "label_on_source": "Length (in)",
+    "method": "Brand page does not say. SanMar spec sheet for this style: 'Measured from high point shoulder to finished hem at back.'",
+    "values": [
+     27.5,
+     28.5,
+     29.5,
+     30.5,
+     31.5,
+     32.5
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "Sleeve center back (in)",
+    "method": "from center back",
+    "values": [
+     31.5,
+     33.5,
+     35.25,
+     36.75,
+     38.25,
+     39.25
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.comfortcolors.com/us/en/1566-adult-crewneck-sweatshirt-en_us",
+    "shows": "Product Features and Sizing tabs"
+   },
+   {
+    "url": "https://www.shirtspace.com/comfort-colors/sweatshirts/1735-comfort-colors-1566-ring-spun-crewneck-sweatshirt",
+    "shows": "distributor chart (different numbers, see notes)"
+   },
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_1566.pdf",
+    "shows": "SanMar spec sheet PDF: measuring method and distributor numbers"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "DISAGREEMENT: ShirtSpace S-2XL prints Body Width 22, 23.5, 25, 26.5, 28; Body Length 27.5, 28.5, 29.5, 30.5, 31.5; Sleeve Length 23, 23.5, 24, 24.5, 25; Neck Circumference S-XL 6.13, 6.38, 6.63, 6.88. Brand numbers recorded. SanMar sheet matches the brand for Body Length at Back and Chest (no sleeve on the sheet)."
+ },
+ {
+  "id": "jerzees-996mr",
+  "brand": "Jerzees",
+  "style": "996MR",
+  "name": "NuBlend Unisex Hooded Sweatshirt",
+  "aka": [
+   "996",
+   "996M"
+  ],
+  "garment": "hoodie",
+  "fit": null,
+  "fabric": {
+   "content": "50% cotton / 50% polyester",
+   "weight_oz": 8,
+   "weight_gsm": null,
+   "knit": "NuBlend pre-shrunk pill-resistant fleece",
+   "notes": "Weight (8 oz) is from the ShirtSpace page ('8-ounce, 50/50 cotton/poly NuBlend pill-resistant fleece'); the brand page opened lists content but not weight."
+  },
+  "construction": [
+   "high stitch density for a smooth printing canvas",
+   "tear-away label",
+   "2-ply hood with grommets",
+   "matching tipped and knotted drawcord",
+   "front pouch pocket",
+   "two-needle cover stitching on neck, armholes and waistband",
+   "1x1 rib cuffs and waistband"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL"
+  ],
+  "measurements": [
+   {
+    "key": "body_width",
+    "label_on_source": "Width",
+    "method": "Jerzees measuring guide (fleece shirts): 'measured approximately 1 inches below the armhole point across the garment from edge to edge'",
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28,
+     30,
+     32,
+     34
+    ]
+   },
+   {
+    "key": "body_length",
+    "label_on_source": "Length",
+    "method": "Jerzees measuring guide: 'measured in a straight line from the highest point of the shoulder at the join of the collar to the bottom opening'",
+    "values": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ]
+   },
+   {
+    "key": "sleeve_length",
+    "label_on_source": "Center Back Sleeve Length",
+    "method": "Jerzees measuring guide (fleece shirts): 'measured from the center back to the cuff opening'",
+    "values": [
+     34.5,
+     35.5,
+     36.5,
+     37.5,
+     38.5,
+     39,
+     39.5,
+     40
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.jerzees.com/p/nu-blend-unisex-hooded-sweatshirt/996MR",
+    "shows": "features, sizes"
+   },
+   {
+    "url": "https://www.jerzees.com/size-chart/996MR",
+    "shows": "size guide table"
+   },
+   {
+    "url": "https://www.jerzees.com/measuring-guide",
+    "shows": "how each measurement is taken"
+   },
+   {
+    "url": "https://www.shirtspace.com/jerzees/sweatshirts/2433-jerzees-996-nublend-pullover-hooded-sweatshirt",
+    "shows": "distributor chart S-4XL (matches) and fabric weight"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "ShirtSpace chart matches the brand for S-3XL. Fit is not stated on the brand page."
+ },
+ {
+  "id": "jerzees-973mr",
+  "brand": "Jerzees",
+  "style": "973MR",
+  "name": "NuBlend Sweatpants",
+  "aka": [
+   "973",
+   "973M"
+  ],
+  "garment": "pants",
+  "fit": null,
+  "fabric": {
+   "content": "50% cotton / 50% polyester",
+   "weight_oz": 8,
+   "weight_gsm": null,
+   "knit": "NuBlend pre-shrunk pill-resistant fleece",
+   "notes": "Weight is from the ShirtSpace page ('8 oz./yd2 (US), 13.3 oz/L yd (CA), 50/50 cotton/polyester; Oxford is 48/52 cotton/polyester')."
+  },
+  "construction": [
+   "high stitch density for a smooth printing canvas",
+   "tear-away label",
+   "two-needle covered elastic waistband with inside drawcord",
+   "elastic bottom leg openings with two-needle cover stitching",
+   "no side seams (ShirtSpace)"
+  ],
+  "units": "in",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "measurements": [
+   {
+    "key": "waist_relaxed",
+    "label_on_source": "Waist Width",
+    "method": "flat width as printed on the brand size guide (half measure, relaxed). The brand measuring guide describes the full Waist as 'measure inside to inside and double'.",
+    "values": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "key": "inseam",
+    "label_on_source": "Inseam Length",
+    "method": "Jerzees measuring guide (fleece pants): 'measured from the bottom edge of the leg opening to the intersection ...'",
+    "values": [
+     30.5,
+     31,
+     31.5,
+     32,
+     32.5,
+     33
+    ]
+   }
+  ],
+  "tolerance": null,
+  "sources": [
+   {
+    "url": "https://www.jerzees.com/p/nu-blend-sweatpants/973MR",
+    "shows": "features, sizes"
+   },
+   {
+    "url": "https://www.jerzees.com/size-chart/973MR",
+    "shows": "size guide table (opens from the product page SIZE GUIDE button)"
+   },
+   {
+    "url": "https://www.jerzees.com/measuring-guide",
+    "shows": "how each measurement is taken"
+   },
+   {
+    "url": "https://www.shirtspace.com/jerzees/pants/2361-jerzees-973-unisex-nublend-sweatpants",
+    "shows": "distributor chart"
+   },
+   {
+    "url": "https://docs.companycasuals.com/productspecifications/SpecSheetMeasurements_973M.pdf",
+    "shows": "SanMar spec sheet PDF: inseam and waist"
+   }
+  ],
+  "confidence": "brand",
+  "notes": "ShirtSpace prints the same inseams but Waist Width 26, 28, 30, 32, 34, 36 (exactly double the brand's flat widths, i.e. full waist). Fit is not stated on the brand page. SanMar sheet (973M) also prints Waist 26, 28, 30, 32, 34, 36 and describes it as 'measured point to point across the waistband when laid flat', which conflicts with the brand's 13-18 flat widths; DOUBT on which waist figure is the relaxed flat width, the brand's 13-18 is recorded."
+ }
+]

@@ -1,0 +1,1025 @@
+[
+  {
+    "id": "yupoong-6089m",
+    "brand": "Yupoong (YP Classics)",
+    "style": "6089M",
+    "name": "Premium Classic Snapback Cap",
+    "aka": ["YP Classics 6089M", "Yupoong 6089", "Sport-Tek STC19 (SanMar co-branded version)"],
+    "garment": "cap",
+    "fit": "high profile, structured",
+    "fabric": {
+      "content": "80% acrylic / 20% wool",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "wool blend twill (woven)",
+      "notes": "White is 100% acrylic. Camo is 65/35 polyester/cotton, Multicam is 98/2 cotton/PU spandex (S&S). Fabric weight is not published."
+    },
+    "construction": [
+      "6 panels, structured, hard buckram front",
+      "flat bill, 8-row stitching on bill",
+      "classic green underbill",
+      "sewn eyelets (Jiffy says six sewn eyelets)",
+      "matching plastic snapback closure (SanMar STC19: 7-position)"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "crown_height", "label_on_source": "Crown: 3 3/4 in High", "method": "not stated (brand and S&S list a vertical crown height; this is NOT the button-to-brim seam length)", "values": [3.75] },
+      { "key": "other", "label_on_source": "Crown Height (SanMar spec sheet for Sport-Tek STC19)", "method": "from middle of button at top, to brim seam along center front", "values": [6.75] },
+      { "key": "visor_length", "label_on_source": "Bill/Visor Length (SanMar spec sheet for Sport-Tek STC19)", "method": "from outside edge of bill to crown seam at center front", "values": [2.75] },
+      { "key": "other", "label_on_source": "Width of Front Panel(s) (SanMar spec sheet for Sport-Tek STC19)", "method": "from side seam to side seam along bottom of crown, where bill meets crown", "values": [7.5] },
+      { "key": "circumference_min", "label_on_source": "Head Size (hat size 6 5/8)", "method": "head circumference above the eyebrow at the widest part of the head; hat size = circumference / 3.14", "values": [20.75] },
+      { "key": "circumference_max", "label_on_source": "Head Size (hat size 7 5/8)", "method": "head circumference above the eyebrow at the widest part of the head", "values": [23.875] },
+      { "key": "other", "label_on_source": "Head size CM, low end (Flexfit Hat Sizing chart, YP Classics OSFA)", "method": "brand chart column for hat size 6 5/8", "units": "cm", "values": [53] },
+      { "key": "other", "label_on_source": "Head size CM, high end (Flexfit Hat Sizing chart, YP Classics OSFA)", "method": "brand chart column for hat size 7 5/8", "units": "cm", "values": [61] },
+      { "key": "panel_count", "label_on_source": "Panels", "method": "count", "values": [6] }
+    ],
+    "tolerance": null,
+    "details": {
+      "profile": "high",
+      "panels": 6,
+      "closure": "snapback (plastic snap)",
+      "visor_shape": "flat",
+      "structure": "structured, hard buckram",
+      "sweatband": "not stated",
+      "eyelets": "sewn eyelets (6 per Jiffy)",
+      "undervisor": "green",
+      "visor_stitching": "8 rows",
+      "button": "not stated",
+      "hat_size_range": "6 5/8 - 7 5/8",
+      "head_size_cm": "53 - 61"
+    },
+    "sources": [
+      { "url": "https://www.flexfit.com/hat/premium-classic-snapback", "shows": "brand page: fabric, 3 3/4 in crown, high profile, 6 panels, flat bill, green underbill, OSFA 6 5/8 - 7 5/8" },
+      { "url": "https://www.ssactivewear.com/p/yp_classics/6089m", "shows": "distributor: crown height 3 3/4, hat sizing 6 5/8 - 7 5/8, sewn eyelets" },
+      { "url": "https://www.sanmar.com/p/5404_BlkBlk/specSheetMeasurements", "shows": "Sport-Tek YP Classics Flat Bill Snapback STC19 spec sheet: bill length, button-to-brim crown height, front panel width, head size 20 3/4 - 23 7/8" },
+      { "url": "https://www.flexfit.com/sizing-chart", "shows": "brand Hat Sizing chart image: inch / cm / hat size table" },
+      { "url": "https://jiffy.com/yupoong-6089.html?ac=Black", "shows": "six sewn eyelets, hard buckram, green undervisor" }
+    ],
+    "confidence": "brand",
+    "notes": "Visor length, button-to-brim crown height and front panel width come from SanMar's sheet for STC19, the Sport-Tek co-branded version of this cap (same 80/20 acrylic/wool, high profile, flat bill). Yupoong itself does not publish a visor length. Jiffy's measurement table shows crown height 3 1/2 while its feature list and the brand say 3 3/4. Sweatband and button are not described on any page opened."
+  },
+  {
+    "id": "yupoong-6007",
+    "brand": "Yupoong (YP Classics)",
+    "style": "6007",
+    "name": "5-Panel Cotton Twill Snapback Cap",
+    "aka": ["YP Classics 6007", "Yupoong Five-Panel Cap"],
+    "garment": "cap",
+    "fit": "high profile, structured",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "cotton twill (woven)",
+      "notes": "Fabric weight is not published."
+    },
+    "construction": [
+      "5 panels, structured, hard buckram",
+      "flat bill, 8-row stitching on bill",
+      "green underbill",
+      "sewn eyelets",
+      "matching snapback closure"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "crown_height", "label_on_source": "Crown: 3 3/4 in High", "method": "not stated (vertical crown height as listed by the brand)", "values": [3.75] },
+      { "key": "circumference_min", "label_on_source": "Hat size 6 5/8 on the Flexfit Hat Sizing chart (IN row)", "method": "brand states OSFA 6 5/8 - 7 5/8; inch value read from the brand chart column for 6 5/8", "values": [20.75] },
+      { "key": "circumference_max", "label_on_source": "Hat size 7 5/8 on the Flexfit Hat Sizing chart (IN row)", "method": "inch value read from the brand chart column for 7 5/8", "values": [23.875] },
+      { "key": "other", "label_on_source": "Head size CM, low end (Flexfit Hat Sizing chart)", "method": "brand chart column for hat size 6 5/8", "units": "cm", "values": [53] },
+      { "key": "other", "label_on_source": "Head size CM, high end (Flexfit Hat Sizing chart)", "method": "brand chart column for hat size 7 5/8", "units": "cm", "values": [61] },
+      { "key": "panel_count", "label_on_source": "Panels", "method": "count", "values": [5] }
+    ],
+    "tolerance": null,
+    "details": {
+      "profile": "high",
+      "panels": 5,
+      "closure": "snapback",
+      "visor_shape": "flat",
+      "structure": "structured, hard buckram",
+      "sweatband": "not stated",
+      "eyelets": "sewn eyelets (count not stated)",
+      "undervisor": "green",
+      "visor_stitching": "8 rows",
+      "button": "not stated",
+      "hat_size_range": "6 5/8 - 7 5/8",
+      "head_size_cm": "53 - 61"
+    },
+    "sources": [
+      { "url": "https://www.flexfit.com/hat/5-panel-cotton-twill-snapback", "shows": "brand page: 100% cotton, 3 3/4 in crown, high profile, 5 panels, flat bill, green underbill, OSFA 6 5/8 - 7 5/8" },
+      { "url": "https://www.ssactivewear.com/p/yp_classics/6007", "shows": "distributor: crown height 3 3/4, hat sizing 6 5/8 - 7 5/8, sewn eyelets" },
+      { "url": "https://www.flexfit.com/sizing-chart", "shows": "brand Hat Sizing chart image: inch / cm / hat size table" }
+    ],
+    "confidence": "brand",
+    "notes": "No visor length or width is published for this style on any page opened; left out. Jiffy's 6007 page returned HTTP 410 (gone)."
+  },
+  {
+    "id": "yupoong-6245cm",
+    "brand": "Yupoong (YP Classics)",
+    "style": "6245CM",
+    "name": "Classic Dad Cap",
+    "aka": ["YP Classics 6245CM", "Yupoong Classic Dad Hat", "Low-Profile Cotton Twill Dad Cap"],
+    "garment": "cap",
+    "fit": "low profile, unstructured",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "chino twill (woven)",
+      "notes": "Green Camo is 65% polyester / 35% cotton; Multicam is 98/2 cotton/PU spandex (S&S). Fabric weight is not published."
+    },
+    "construction": [
+      "6 panels, unstructured",
+      "Permacurv (pre-curved) visor, 4-row stitching on bill",
+      "matching underbill",
+      "antique brass buckle closure with grommet"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "crown_height", "label_on_source": "Crown: 3 1/8 in High", "method": "not stated (vertical crown height as listed by the brand)", "values": [3.125] },
+      { "key": "circumference_min", "label_on_source": "Hat size 6 5/8 on the Flexfit Hat Sizing chart (IN row)", "method": "brand states OSFA 6 5/8 - 7 5/8; inch value read from the brand chart column for 6 5/8", "values": [20.75] },
+      { "key": "circumference_max", "label_on_source": "Hat size 7 5/8 on the Flexfit Hat Sizing chart (IN row)", "method": "inch value read from the brand chart column for 7 5/8", "values": [23.875] },
+      { "key": "other", "label_on_source": "Head size CM, low end (Flexfit Hat Sizing chart)", "method": "brand chart column for hat size 6 5/8", "units": "cm", "values": [53] },
+      { "key": "other", "label_on_source": "Head size CM, high end (Flexfit Hat Sizing chart)", "method": "brand chart column for hat size 7 5/8", "units": "cm", "values": [61] },
+      { "key": "panel_count", "label_on_source": "Panels", "method": "count", "values": [6] }
+    ],
+    "tolerance": null,
+    "details": {
+      "profile": "low",
+      "panels": 6,
+      "closure": "strapback, antique brass buckle with grommet",
+      "visor_shape": "pre-curved (Permacurv)",
+      "structure": "unstructured",
+      "sweatband": "not stated",
+      "eyelets": "not stated",
+      "undervisor": "matching",
+      "visor_stitching": "4 rows",
+      "button": "not stated",
+      "hat_size_range": "6 5/8 - 7 5/8",
+      "head_size_cm": "53 - 61"
+    },
+    "sources": [
+      { "url": "https://www.flexfit.com/hat/yp-classics-classic-dad-cap", "shows": "brand page: 100% cotton, 3 1/8 in crown, low profile, 6 panels, Permacurv, brass buckle, OSFA 6 5/8 - 7 5/8" },
+      { "url": "https://www.ssactivewear.com/p/yp_classics/6245cm", "shows": "distributor: crown height 3 1/8, hat sizing 6 5/8 - 7 5/8, unstructured, buckle closure with grommet" },
+      { "url": "https://jiffy.com/yupoong-6245CM.html", "shows": "crown 3 1/8, hat sizing 6 5/8 - 7 5/8" },
+      { "url": "https://www.flexfit.com/sizing-chart", "shows": "brand Hat Sizing chart image: inch / cm / hat size table" }
+    ],
+    "confidence": "brand",
+    "notes": "No visor length is published for this style. Jiffy's table shows a second row 'Hat Size 6 5/8 - 7 3/8' next to 'Hat Sizing 6 5/8 - 7 5/8'; the brand value (7 5/8) is recorded."
+  },
+  {
+    "id": "yupoong-6606",
+    "brand": "Yupoong (YP Classics)",
+    "style": "6606",
+    "name": "Retro Trucker Cap",
+    "aka": ["YP Classics 6606", "Yupoong Retro Trucker", "Sport-Tek STC39 (SanMar co-branded version)"],
+    "garment": "cap",
+    "fit": "mid profile, structured",
+    "fabric": {
+      "content": "74% polyester / 26% cotton front, polyester mesh back",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "twill front, mesh back",
+      "notes": "Flexfit page: 'Fabric content changed to 74% Polyester/26% Cotton, mixed stock may be shipped'; its Material field still lists 65% polyester / 35% cotton. Camo 85/15 polyester/cotton, Multicam 60/39/1 polyester/cotton/spandex, Kryptek and Veil 100% polyester (S&S). Weight not published."
+    },
+    "construction": [
+      "6 panels, structured, hard buckram front",
+      "mesh back",
+      "Permacurv (pre-curved) visor, 8-row stitching on bill",
+      "matching underbill (Heather colors grey, Camo and Multicam black)",
+      "matching snapback closure"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "crown_height", "label_on_source": "Crown: 3 1/2 in High", "method": "not stated (vertical crown height as listed by the brand)", "values": [3.5] },
+      { "key": "other", "label_on_source": "Crown Height (SanMar spec sheet for Sport-Tek STC39)", "method": "from middle of button at top, to brim seam along center front", "values": [6.625] },
+      { "key": "visor_length", "label_on_source": "Bill/Visor Length (SanMar spec sheet for Sport-Tek STC39)", "method": "from outside edge of bill to crown seam at center front", "values": [2.625] },
+      { "key": "other", "label_on_source": "Width of Front Panel(s) (SanMar spec sheet for Sport-Tek STC39)", "method": "from side seam to side seam along bottom of crown, where bill meets crown", "values": [7.375] },
+      { "key": "circumference_min", "label_on_source": "Head Size (hat size 6 5/8)", "method": "head circumference above the eyebrow at the widest part of the head", "values": [20.75] },
+      { "key": "circumference_max", "label_on_source": "Head Size (hat size 7 5/8)", "method": "head circumference above the eyebrow at the widest part of the head", "values": [23.875] },
+      { "key": "other", "label_on_source": "Head size CM, low end (Flexfit Hat Sizing chart, YP Classics OSFA)", "method": "brand chart column for hat size 6 5/8", "units": "cm", "values": [53] },
+      { "key": "other", "label_on_source": "Head size CM, high end (Flexfit Hat Sizing chart, YP Classics OSFA)", "method": "brand chart column for hat size 7 5/8", "units": "cm", "values": [61] },
+      { "key": "panel_count", "label_on_source": "Panels", "method": "count", "values": [6] }
+    ],
+    "tolerance": null,
+    "details": {
+      "profile": "mid",
+      "panels": 6,
+      "closure": "snapback (SanMar STC39: 7-position)",
+      "visor_shape": "pre-curved (Permacurv)",
+      "structure": "structured, hard buckram",
+      "sweatband": "not stated",
+      "eyelets": "not stated",
+      "undervisor": "matching",
+      "visor_stitching": "8 rows",
+      "button": "not stated",
+      "hat_size_range": "6 5/8 - 7 5/8",
+      "head_size_cm": "53 - 61"
+    },
+    "sources": [
+      { "url": "https://www.flexfit.com/hat/retro-trucker", "shows": "brand page: fabric, 3 1/2 in crown, mid profile, 6 panels, Permacurv, OSFA 6 5/8 - 7 5/8" },
+      { "url": "https://www.ssactivewear.com/p/yp_classics/6606", "shows": "distributor: crown height 3 1/2, hat sizing 6 5/8 - 7 5/8, fabric by colorway" },
+      { "url": "https://www.blankstyle.com/files/specs/16365/SpecSheetMeasurements_STC39.pdf", "shows": "SanMar spec sheet PDF for Sport-Tek YP Classics Retro Trucker STC39: bill 2 5/8, crown 6 5/8, front panels 7 3/8, head size 20 3/4 - 23 7/8" },
+      { "url": "https://www.flexfit.com/sizing-chart", "shows": "brand Hat Sizing chart image: inch / cm / hat size table" },
+      { "url": "https://jiffy.com/yupoong-6606.html", "shows": "crown 3 1/2, hat sizing 6 5/8 - 7 5/8, 'Hat Band 24'" }
+    ],
+    "confidence": "brand",
+    "notes": "Visor length, button-to-brim crown height and front panel width come from SanMar's sheet for STC39, the Sport-Tek co-branded Yupoong retro trucker. That sheet lists the front fabric as 60/40 cotton/poly, which differs from the 6606's 74/26 (formerly 65/35) polyester/cotton, so treat those three numbers as a close sibling, not a confirmed 6606 spec. Jiffy's table also shows 'Hat Band 24' (inches, meaning not explained)."
+  },
+  {
+    "id": "flexfit-6277",
+    "brand": "Flexfit",
+    "style": "6277",
+    "name": "Wooly Combed Cap",
+    "aka": ["FF6277", "Flexfit Wooly Combed", "6277XX (the XXL size)"],
+    "garment": "cap",
+    "fit": "mid profile, structured, stretch fitted",
+    "fabric": {
+      "content": "63% polyester / 34% cotton / 3% PU spandex",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "wool-like combed twill (woven)",
+      "notes": "100% polyester undervisor (SanMar). Multicam is 98/2 cotton/PU spandex; Kryptek and Veil are 100% polyester (S&S). Weight not published."
+    },
+    "construction": [
+      "6 panels, structured, hard buckram",
+      "Permacurv (pre-curved) bill, 8 rows of stitching on bill",
+      "silver underbill",
+      "sewn eyelets",
+      "closed back, Flexfit stretch fit with stretch sweatband"
+    ],
+    "units": "in",
+    "sizes": ["S/M", "L/XL", "XL/2XL"],
+    "measurements": [
+      { "key": "crown_height", "label_on_source": "Crown: 3 1/2 in High", "method": "not stated (vertical crown height as listed by the brand and S&S)", "values": [3.5, 3.5, 3.5] },
+      { "key": "other", "label_on_source": "Crown Height (SanMar spec sheet FF6277)", "method": "from middle of button at top, to brim seam along center front", "values": [6.875, 6.875, 7] },
+      { "key": "visor_length", "label_on_source": "Bill/Visor Length", "method": "from outside edge of bill to crown seam at center front", "values": [2.75, 2.75, 2.75] },
+      { "key": "other", "label_on_source": "Width of Front Panel(s)", "method": "from side seam to side seam along bottom of crown, where bill meets crown", "values": [7.5, 7.5, 7.875] },
+      { "key": "circumference_min", "label_on_source": "Head Size, low end", "method": "head circumference above the eyebrow at the widest part of the head; hat size = circumference / 3.14", "values": [21.25, 22.375, 23.125] },
+      { "key": "circumference_max", "label_on_source": "Head Size, high end", "method": "head circumference above the eyebrow at the widest part of the head", "values": [22.75, 23.875, 25] },
+      { "key": "other", "label_on_source": "Head size CM, low end (Flexfit Hat Sizing chart)", "method": "brand chart column for the low hat size of each range", "units": "cm", "values": [54, 57, 59] },
+      { "key": "other", "label_on_source": "Head size CM, high end (Flexfit Hat Sizing chart)", "method": "brand chart column for the high hat size of each range", "units": "cm", "values": [58, 61, 64] },
+      { "key": "panel_count", "label_on_source": "Panels", "method": "count", "values": [6, 6, 6] }
+    ],
+    "tolerance": null,
+    "details": {
+      "profile": "mid",
+      "panels": 6,
+      "closure": "fitted, stretch (Flexfit)",
+      "visor_shape": "pre-curved (Permacurv)",
+      "structure": "structured, hard buckram",
+      "sweatband": "stretch sweatband",
+      "eyelets": "sewn eyelets (count not stated)",
+      "undervisor": "silver",
+      "visor_stitching": "8 rows",
+      "button": "not stated",
+      "hat_size_range": "S/M 6 3/4 - 7 1/4; L/XL 7 1/8 - 7 5/8; XL/2XL (XXL) 7 3/8 - 8",
+      "head_size_cm": "S/M 54 - 58; L/XL 57 - 61; XXL 59 - 64"
+    },
+    "sources": [
+      { "url": "https://www.flexfit.com/hat/flexfit-wooly-combed-cap", "shows": "brand page: fabric, 3 1/2 in crown, mid profile, 6 panels, silver underbill, S/M 6 3/4 - 7 1/4, L/XL 7 1/8 - 7 5/8" },
+      { "url": "https://www.flexfit.com/hat/flexfit-wooly-combed-xxl", "shows": "brand page for 6277XX: XXL 7 3/8 - 8, 3 1/2 in crown" },
+      { "url": "https://www.blankstyle.com/files/specs/1600/SpecSheetMeasurements_FF6277.pdf", "shows": "SanMar spec sheet PDF: bill length, button-to-brim crown height, front panel width, hat size and head size per size" },
+      { "url": "https://www.ssactivewear.com/p/flexfit/6277", "shows": "distributor: crown height 3 1/2 for all sizes, hat sizing per size, sewn eyelets" },
+      { "url": "https://www.flexfit.com/sizing-chart", "shows": "brand Hat Sizing chart image: inch / cm / hat size table with the Flexfit S/M, L/XL, XXL ranges highlighted" }
+    ],
+    "confidence": "brand",
+    "notes": "S/M and L/XL head sizes agree between the brand chart and SanMar (21 1/4 - 22 3/4 and 22 3/8 - 23 7/8). For XL/2XL the sources disagree: the brand chart puts hat size 7 3/8 - 8 at 23 1/8 - 25 in (59 - 64 cm, recorded), while SanMar's sheet prints head size 24 3/8 - 25 5/8 for the same hat size range. The brand chart is marked 'for general use only'. Blankstyle's web table lists crown height 3.5 for all sizes."
+  },
+  {
+    "id": "richardson-112",
+    "brand": "Richardson",
+    "style": "112",
+    "name": "Trucker",
+    "aka": ["Richardson 112 Trucker Cap", "112 Snapback Trucker"],
+    "garment": "cap",
+    "fit": "Mid Pro shape, structured",
+    "fabric": {
+      "content": "front 60% cotton / 40% polyester; back 100% polyester mesh",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "cotton-polyester twill front, trucker mesh back",
+      "notes": "Weight not published."
+    },
+    "construction": [
+      "6 panels, structured",
+      "Mid Pro shape",
+      "precurved bill",
+      "adjustable snapback closure (brand page calls it Softsnap)",
+      "padded cotton sweatband"
+    ],
+    "units": "in",
+    "sizes": ["SM", "OSFA", "XL"],
+    "measurements": [
+      { "key": "visor_length", "label_on_source": "Bill/Visor Length", "method": "from outside edge of bill to crown seam at center front", "values": [2.625, 2.625, 2.625] },
+      { "key": "other", "label_on_source": "Crown Height (SanMar spec sheet)", "method": "from middle of button at top, to brim seam along center front", "values": [6.5, 6.75, 6.75] },
+      { "key": "other", "label_on_source": "Width of Front Panel(s)", "method": "from side seam to side seam along bottom of crown, where bill meets crown", "values": [7.375, 7.375, 7.625] },
+      { "key": "circumference_min", "label_on_source": "Head Size, low end", "method": "head circumference above the eyebrow at the widest part of the head; hat size = circumference / 3.14", "values": [20.375, 22, 22.75] },
+      { "key": "circumference_max", "label_on_source": "Head Size, high end", "method": "head circumference above the eyebrow at the widest part of the head", "values": [22, 24.25, 24.625] },
+      { "key": "other", "label_on_source": "Head size CM, low end (Richardson Headwear Sizing Chart, Adjustable row)", "method": "brand chart column", "units": "cm", "values": [52, 56, 58] },
+      { "key": "other", "label_on_source": "Head size CM, high end (Richardson Headwear Sizing Chart, Adjustable row)", "method": "brand chart column", "units": "cm", "values": [56, 62, 63] },
+      { "key": "panel_count", "label_on_source": "Style: 6 Panel", "method": "count", "values": [6, 6, 6] }
+    ],
+    "tolerance": null,
+    "details": {
+      "profile": "mid (Mid Pro)",
+      "panels": 6,
+      "closure": "snapback (Softsnap)",
+      "visor_shape": "pre-curved",
+      "structure": "structured",
+      "sweatband": "padded cotton sweatband",
+      "eyelets": "not stated",
+      "undervisor": "not stated",
+      "button": "not stated",
+      "hat_size_range": "SM 6 5/8 - 7; OSFA (label now MD-LG) 7 - 7 3/4; XL 7 1/4 - 7 7/8",
+      "head_size_cm": "SM 52 - 56; MD-LG 56 - 62; XL 58 - 63",
+      "size_note": "OSFA / OSFM is now labelled MD-LG; fit unchanged. Youth and Small also exist. SM and XL only in select colors."
+    },
+    "sources": [
+      { "url": "https://www.sanmar.com/p/72574/specSheetMeasurements", "shows": "spec sheet: bill length, crown height, front panel width, hat size and head size for SM, OSFA, XL; fabric and features" },
+      { "url": "https://richardsonsports.com/product/112-trucker-hat", "shows": "brand technical specs: Mid Pro, 6 panel, Softsnap, structured, precurved, composition, sizing options" },
+      { "url": "https://richardsonsports.com/wp-content/uploads/2025/06/headwear-sizing-chart-horizontal.svg", "shows": "brand Headwear Sizing Chart: inch / cm columns and the Adjustable SM, OSFM & MD-LG, XL ranges" },
+      { "url": "https://www.ssactivewear.com/p/richardson/112", "shows": "distributor: 'Bill to Button - approx 6 1/2 in', hat sizing M/L 7 - 7 3/4, XL 7 1/4 - 7 7/8" }
+    ],
+    "confidence": "distributor",
+    "notes": "Richardson's own page gives no crown height or visor length; the measured numbers are SanMar's. S&S lists the crown as 'Bill to Button - approx 6 1/2 in' for both M/L and XL, against SanMar's 6 3/4 for OSFA and XL. No vertical crown height (the 3.5 in style figure) is published for this cap, so crown_height is left out and only the button-to-brim seam length is recorded."
+  },
+  {
+    "id": "richardson-115",
+    "brand": "Richardson",
+    "style": "115",
+    "name": "Low Pro Trucker",
+    "aka": ["Richardson 115 Low Pro Trucker Cap"],
+    "garment": "cap",
+    "fit": "Low Pro shape, structured",
+    "fabric": {
+      "content": "front 60% cotton / 40% polyester twill; back 100% polyester mesh",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "twill front, mesh back",
+      "notes": "Weight not published."
+    },
+    "construction": [
+      "6 panels, structured",
+      "Low Pro shape",
+      "precurved bill",
+      "adjustable snapback closure",
+      "cotton sweatband"
+    ],
+    "units": "in",
+    "sizes": ["M/L"],
+    "measurements": [
+      { "key": "visor_length", "label_on_source": "Bill/Visor Length", "method": "from outside edge of bill to crown seam at center front", "values": [2.75] },
+      { "key": "other", "label_on_source": "Crown Height (SanMar spec sheet)", "method": "from middle of button at top, to brim seam along center front", "values": [6.625] },
+      { "key": "other", "label_on_source": "Width of Front Panel(s)", "method": "from side seam to side seam along bottom of crown, where bill meets crown", "values": [7.125] },
+      { "key": "circumference_min", "label_on_source": "Head Size, low end", "method": "head circumference above the eyebrow at the widest part of the head; hat size = circumference / 3.14", "values": [22] },
+      { "key": "circumference_max", "label_on_source": "Head Size, high end", "method": "head circumference above the eyebrow at the widest part of the head", "values": [24.25] },
+      { "key": "panel_count", "label_on_source": "six-panel", "method": "count", "values": [6] }
+    ],
+    "tolerance": null,
+    "details": {
+      "profile": "low (Low Pro)",
+      "panels": 6,
+      "closure": "snapback",
+      "visor_shape": "pre-curved",
+      "structure": "structured",
+      "sweatband": "cotton sweatband",
+      "eyelets": "not stated",
+      "undervisor": "not stated",
+      "button": "not stated",
+      "hat_size_range": "7 - 7 3/4 (SanMar); 6 7/8 - 7 5/8 (S&S)"
+    },
+    "sources": [
+      { "url": "https://www.sanmar.com/p/72584_Navy/specSheetMeasurements", "shows": "spec sheet: bill 2 3/4, crown 6 5/8, front panels 7 1/8, hat size 7 - 7 3/4, head size 22 - 24 1/4" },
+      { "url": "https://www.ssactivewear.com/p/richardson/115", "shows": "distributor: 'Bill to Button - approx 6 1/2 in', hat sizing 6 7/8 - 7 5/8, six-panel low pro" }
+    ],
+    "confidence": "distributor",
+    "notes": "The two distributors disagree on hat size: SanMar 7 - 7 3/4 (head 22 - 24 1/4, recorded), S&S 6 7/8 - 7 5/8. S&S gives the crown as 'Bill to Button - approx 6 1/2 in' against SanMar's 6 5/8. The richardsonsports.com page for the 115 was not opened. On Richardson's sizing chart 22 in = 56 cm and 24 1/4 in = 62 cm."
+  },
+  {
+    "id": "otto-125-978",
+    "brand": "Otto Cap",
+    "style": "125-978",
+    "name": "OTTO SNAP 6 Panel Pro Style Snapback Hat",
+    "aka": ["Otto 125-978", "Wool Blend Twill Flex Bill Snapback", "listed in places as 6 Panel Mid Profile Snapback"],
+    "garment": "cap",
+    "fit": "pro style, structured firm front panel",
+    "fabric": {
+      "content": "15% wool / 85% acrylic",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "wool blend twill (woven)",
+      "notes": "Weight not published."
+    },
+    "construction": [
+      "6 panels, structured firm front panel",
+      "pro stitch front and back",
+      "6 sewn eyelets",
+      "Flex Bill visor that can be worn flat or curved (running change from the regular flat visor)",
+      "plastic snap closure",
+      "standard cotton twill sweatband, matching cap fabric color",
+      "gray undervisor on the standard solids (other colorways: matching, green or black)"
+    ],
+    "units": "in",
+    "sizes": ["OSFM"],
+    "measurements": [
+      { "key": "crown_height", "label_on_source": "Crown Height: 3.9 in / 10 cm", "method": "from the bottom center of the crown (where the brim begins) to the highest point of the hat", "values": [3.9] },
+      { "key": "other", "label_on_source": "Crown Height CM", "method": "as printed on the product page", "units": "cm", "values": [10] },
+      { "key": "circumference_min", "label_on_source": "Head Size IN, OSFM Adult, low end (Otto Standard Cap Sizing Chart)", "method": "circumference of the head where the hat will rest, about 1 inch (2.5 cm) above the eyebrows", "values": [20.5] },
+      { "key": "circumference_max", "label_on_source": "Head Size IN, OSFM Adult, high end (Otto Standard Cap Sizing Chart)", "method": "circumference of the head where the hat will rest, about 1 inch (2.5 cm) above the eyebrows", "values": [24] },
+      { "key": "other", "label_on_source": "Head Size CM, OSFM Adult, low end", "method": "Otto Standard Cap Sizing Chart", "units": "cm", "values": [52] },
+      { "key": "other", "label_on_source": "Head Size CM, OSFM Adult, high end", "method": "Otto Standard Cap Sizing Chart", "units": "cm", "values": [61] },
+      { "key": "panel_count", "label_on_source": "Cap Style: 6 Panel Pro Style Snapback Hat", "method": "count", "values": [6] }
+    ],
+    "tolerance": null,
+    "details": {
+      "profile": "pro style (Otto's tallest adult crown class; the page's older text also calls it mid profile)",
+      "panels": 6,
+      "closure": "snapback (plastic snap)",
+      "visor_shape": "Flex Bill, wear flat or curved (older stock has a regular flat visor)",
+      "structure": "structured firm front panel",
+      "sweatband": "standard cotton twill, matching cap fabric color",
+      "eyelets": "6 sewn eyelets",
+      "undervisor": "gray on standard solids; matching, green and black versions exist",
+      "button": "not stated",
+      "hat_size_range": "6 1/2 - 7 5/8",
+      "head_size_cm": "52 - 61"
+    },
+    "sources": [
+      { "url": "https://ottocap.com/125-978-otto-snap-6-panel-mid-profile-snapback-hat.html", "shows": "brand product page: fabric, eyelets, visor, closure, undervisor, sweatband, cap size OSFM Adult 6 1/2 - 7 5/8, crown height 3.9 in / 10 cm" },
+      { "url": "https://ottocap.com/otto-standard-cap-sizing-chart", "shows": "brand sizing chart: OSFM Adult head size 20.5 - 24 in / 52 - 61 cm; crown height table by profile; how-to-measure wording" }
+    ],
+    "confidence": "brand",
+    "notes": "No visor length is published. Otto says a running change is under way: Flex Bill instead of the flat visor, a slightly higher front panel, and eyelets matching the crown color, so received stock can differ. Otto's general crown chart lists Adult Pro Style at 3.9 in / 9.9 cm (the product page says 10 cm)."
+  },
+  {
+    "id": "new-era-9fifty",
+    "brand": "New Era",
+    "style": "9FIFTY",
+    "name": "9FIFTY Snapback (Original, A-Frame, Split Panel, Low Profile, Retro Crown)",
+    "aka": ["950", "New Era snapback"],
+    "garment": "cap",
+    "fit": "adjustable; high, fully structured crown",
+    "fabric": {
+      "content": null,
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": null,
+      "notes": "Fabric varies by cap; not part of the size guide."
+    },
+    "construction": [
+      "high, fully structured crown",
+      "flat visor",
+      "snapback closure"
+    ],
+    "units": "in",
+    "sizes": ["One Size", "S/M", "M/L", "L/XL"],
+    "measurements": [
+      { "key": "circumference_min", "label_on_source": "IN (lowest row marked for the size)", "method": "tape at the middle of the forehead, around the head about half an inch above the eyebrows and ears, snug but not tight", "values": [22.375, 21.625, 22.375, 23.875] },
+      { "key": "circumference_max", "label_on_source": "IN (highest row marked for the size)", "method": "tape at the middle of the forehead, around the head about half an inch above the eyebrows and ears, snug but not tight", "values": [24.625, 23.5, 24.625, 25.75] },
+      { "key": "other", "label_on_source": "CM (lowest row marked for the size)", "method": "same chart", "units": "cm", "values": [56.8, 54.9, 56.8, 60.6] },
+      { "key": "other", "label_on_source": "CM (highest row marked for the size)", "method": "same chart", "units": "cm", "values": [62.5, 59.6, 62.5, 65.4] }
+    ],
+    "tolerance": null,
+    "details": {
+      "profile": "high",
+      "panels": "not stated",
+      "closure": "snapback",
+      "visor_shape": "flat",
+      "structure": "fully structured",
+      "sweatband": "not stated",
+      "eyelets": "not stated",
+      "undervisor": "not stated"
+    },
+    "sources": [
+      { "url": "https://www.neweracap.com/pages/sizing-chart", "shows": "brand size chart: Snapback 9FIFTY table (One Size, S/M, M/L, L/XL against IN and CM rows) and measuring instructions" },
+      { "url": "https://www.neweracap.com/blogs/stories/find-your-fit-which-new-era-cap-is-right-for-you", "shows": "brand: 9FIFTY = adjustable, flat visor, high fully structured crown, snapback" }
+    ],
+    "confidence": "brand",
+    "notes": "New Era does not publish crown height, visor length or panel count for the 9FIFTY; those are left out. For measured numbers on a New Era blank in the 9FIFTY fit see the separate entry new-era-ne400."
+  },
+  {
+    "id": "new-era-ne400",
+    "brand": "New Era",
+    "style": "NE400",
+    "name": "Flat Bill Snapback Cap (9FIFTY fit wholesale blank)",
+    "aka": ["New Era NE400", "9FIFTY fit blank"],
+    "garment": "cap",
+    "fit": "9FIFTY fit; high profile, structured",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "woven (type not stated)",
+      "notes": "Weight not published."
+    },
+    "construction": [
+      "structured",
+      "high profile",
+      "flat bill (9FIFTY fit: flat visor that can curve, full crown)",
+      "7-position adjustable snap closure"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "visor_length", "label_on_source": "Bill/Visor Length", "method": "from outside edge of bill to crown seam at center front", "values": [2.75] },
+      { "key": "other", "label_on_source": "Crown Height (SanMar spec sheet)", "method": "from middle of button at top, to brim seam along center front", "values": [6.625] },
+      { "key": "other", "label_on_source": "Width of Front Panel(s)", "method": "from side seam to side seam along bottom of crown, where bill meets crown", "values": [4] },
+      { "key": "circumference_min", "label_on_source": "Head Size, low end", "method": "head circumference above the eyebrow at the widest part of the head; hat size = circumference / 3.14", "values": [22] },
+      { "key": "circumference_max", "label_on_source": "Head Size, high end", "method": "head circumference above the eyebrow at the widest part of the head", "values": [24.25] }
+    ],
+    "tolerance": null,
+    "details": {
+      "profile": "high",
+      "panels": "not stated",
+      "closure": "snapback, 7-position",
+      "visor_shape": "flat",
+      "structure": "structured",
+      "sweatband": "not stated",
+      "eyelets": "not stated",
+      "undervisor": "not stated",
+      "hat_size_range": "7 - 7 3/4"
+    },
+    "sources": [
+      { "url": "https://www.sanmar.com/p/3474/specSheetMeasurements", "shows": "SanMar spec sheet for New Era NE400: bill 2 3/4, crown 6 5/8, front panel width 4, hat size 7 - 7 3/4, head size 22 - 24 1/4" }
+    ],
+    "confidence": "distributor",
+    "notes": "This is the New Era wholesale blank sold in the 9FIFTY fit, not a retail team 9FIFTY. The front panel width of 4 is as printed and is far narrower than the 7 to 7 3/4 shown on other SanMar cap sheets; it may be measured per panel or be an error on the sheet. A sister style, NE4030 Standard Fit Snapback Trucker (also 9FIFTY fit), lists bill 2 3/4, crown 7, front panel 4 at https://www.sanmar.com/p/31615/specSheetMeasurements."
+  },
+  {
+    "id": "new-era-59fifty",
+    "brand": "New Era",
+    "style": "59FIFTY",
+    "name": "59FIFTY Fitted (also Low Profile, Split Panel, A-Frame, Retro Crown 59FIFTY)",
+    "aka": ["5950", "New Era fitted"],
+    "garment": "cap",
+    "fit": "fitted, numeric sizing; high, fully structured crown",
+    "fabric": {
+      "content": null,
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": null,
+      "notes": "Fabric varies by cap; not part of the size guide."
+    },
+    "construction": [
+      "high, fully structured crown",
+      "flat visor",
+      "fitted, closed back, no adjuster"
+    ],
+    "units": "in",
+    "sizes": ["7", "7 1/8", "7 1/4", "7 3/8", "7 1/2", "7 5/8", "7 3/4", "7 7/8", "8"],
+    "measurements": [
+      { "key": "circumference_min", "label_on_source": "IN", "method": "tape at the middle of the forehead, around the head about half an inch above the eyebrows and ears, snug but not tight (one value per fitted size)", "values": [22, 22.375, 22.75, 23.125, 23.5, 23.875, 24.25, 24.625, 25] },
+      { "key": "circumference_max", "label_on_source": "IN", "method": "same single value per fitted size as circumference_min", "values": [22, 22.375, 22.75, 23.125, 23.5, 23.875, 24.25, 24.625, 25] },
+      { "key": "other", "label_on_source": "CM", "method": "same chart", "units": "cm", "values": [55.8, 56.8, 57.7, 58.7, 59.6, 60.6, 61.5, 62.5, 63.5] }
+    ],
+    "tolerance": null,
+    "details": {
+      "profile": "high",
+      "panels": "not stated",
+      "closure": "fitted",
+      "visor_shape": "flat",
+      "structure": "fully structured",
+      "sweatband": "not stated",
+      "eyelets": "not stated",
+      "undervisor": "not stated"
+    },
+    "sources": [
+      { "url": "https://www.neweracap.com/pages/sizing-chart", "shows": "brand size chart: Fitted Caps 59FIFTY table, cap size 7 to 8 against IN and CM; measuring instructions" },
+      { "url": "https://www.neweracap.com/blogs/stories/find-your-fit-which-new-era-cap-is-right-for-you", "shows": "brand: 59FIFTY = numeric sizing, flat visor, high fully structured crown, fitted" }
+    ],
+    "confidence": "brand",
+    "notes": "New Era does not publish crown height, visor length or panel count for the 59FIFTY; none recorded. The current brand chart starts at size 7 and ends at 8. New Era says to round up if between sizes."
+  },
+  {
+    "id": "valucap-vc300a",
+    "brand": "Valucap (Sportsman)",
+    "style": "VC300A",
+    "name": "Bio-Washed Classic Dad Hat",
+    "aka": ["Sportsman VC300A", "Valucap Adult Bio-Washed Classic Dad's Cap"],
+    "garment": "cap",
+    "fit": "low profile, unstructured",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "bio-washed chino twill (woven)",
+      "notes": "Weight not published."
+    },
+    "construction": [
+      "6 panels, unstructured",
+      "low profile",
+      "pre-curved visor",
+      "self-fabric tri-glide buckle closure, antique brass",
+      "tear away label"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "crown_height", "label_on_source": "Crown Height", "method": "not stated", "values": [3] },
+      { "key": "visor_length", "label_on_source": "Bill/ Brim Length", "method": "not stated", "values": [2.75] },
+      { "key": "other", "label_on_source": "Hat Sizing, low end (hat size, not inches of circumference)", "method": "not stated", "values": [6.625] },
+      { "key": "other", "label_on_source": "Hat Sizing, high end (hat size, not inches of circumference)", "method": "not stated", "values": [7.375] },
+      { "key": "panel_count", "label_on_source": "six-panel", "method": "count", "values": [6] }
+    ],
+    "tolerance": null,
+    "details": {
+      "profile": "low",
+      "panels": 6,
+      "closure": "strapback, self-fabric tri-glide buckle, antique brass",
+      "visor_shape": "pre-curved",
+      "structure": "unstructured",
+      "sweatband": "not stated",
+      "eyelets": "not stated",
+      "undervisor": "not stated",
+      "hat_size_range": "6 5/8 - 7 3/8",
+      "suggested_imprint_area": "2 1/4 x 4 1/2 in"
+    },
+    "sources": [
+      { "url": "https://www.ssactivewear.com/p/valucap/vc300a", "shows": "distributor (S&S owns the brand): fabric, construction, bill/brim length 2 3/4, crown height 3, hat sizing 6 5/8 - 7 3/8" },
+      { "url": "https://jiffy.com/valucap-VC300A.html", "shows": "same numbers: crown height 3, bill/brim length 2 3/4, hat sizing 6 5/8 to 7 3/8" }
+    ],
+    "confidence": "distributor",
+    "notes": "The source labels the size 'Adjustable'. Head circumference in inches or cm is not published, only the hat size range, so circumference_min and circumference_max are left out."
+  },
+  {
+    "id": "yupoong-1501kc",
+    "brand": "Yupoong (YP Classics)",
+    "style": "1501KC",
+    "name": "Cuffed Knit Beanie",
+    "aka": ["Yupoong 1501", "YP Classics 1501KC Cuffed Beanie"],
+    "garment": "beanie",
+    "fit": "one size, cuffed",
+    "fabric": {
+      "content": "100% hypoallergenic acrylic",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "acrylic knit (Jiffy: turbo spun acrylic, tight knit)",
+      "notes": "Weight and knit gauge not published."
+    },
+    "construction": [
+      "cuffed knit beanie",
+      "hand washable (Jiffy)"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "beanie_length", "label_on_source": "Length: approx. 12 in Uncuffed", "method": "uncuffed, approximate", "values": [12] },
+      { "key": "beanie_width", "label_on_source": "Width", "method": "not stated", "values": [7.5] }
+    ],
+    "tolerance": null,
+    "details": {
+      "cuff": "cuffed; cuff height not published",
+      "knit_gauge": "not stated"
+    },
+    "sources": [
+      { "url": "https://www.flexfit.com/hat/beanie-cuffed-knit-cap", "shows": "brand page: 100% hypoallergenic acrylic, 'Length is approx. 12 in Uncuffed', OSFA" },
+      { "url": "https://www.ssactivewear.com/p/yp_classics/1501kc", "shows": "distributor: length approx. 12 in uncuffed, width 7 1/2 in" },
+      { "url": "https://jiffy.com/yupoong-1501.html", "shows": "width 7 1/2, length 12, turbo spun acrylic" }
+    ],
+    "confidence": "brand",
+    "notes": "The length is the brand's; the 7 1/2 in width is from the distributors only. No cuff height, cuffed length or gauge is published."
+  },
+  {
+    "id": "sportsman-sp08",
+    "brand": "Sportsman",
+    "style": "SP08",
+    "name": "8 Inch Beanie",
+    "aka": ["Sportsman SP08 8 inch Knit Beanie"],
+    "garment": "beanie",
+    "fit": "one size, uncuffed",
+    "fabric": {
+      "content": "100% acrylic",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "acrylic knit",
+      "notes": "Grey Camo and Green Camo are 95/5 acrylic/elastane; Heather Grey is 62/38 acrylic/polyester; all other Heather colors are 50/50 acrylic/polyester. Weight not listed on the pages opened."
+    },
+    "construction": [
+      "8 inch knit beanie, no cuff",
+      "tear away tag (Blankstyle)"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "beanie_length", "label_on_source": "8 in Beanie (product name); '8-inch length'", "method": "not stated; nominal length from the product name", "values": [8] }
+    ],
+    "tolerance": "Length Tolerance +/- 1/2 in to 1 in",
+    "details": {
+      "cuff": "none",
+      "knit_gauge": "not stated"
+    },
+    "sources": [
+      { "url": "https://www.ssactivewear.com/p/sportsman/sp08", "shows": "distributor (S&S owns the brand): name '8 in Beanie', fabric by color, Length Tolerance +/- 1/2 - 1 in" },
+      { "url": "https://www.blankstyle.com/sp08-sportsman-8-inch-knit-beanie", "shows": "'8-inch length', fabric, tear away tag, length tolerance" }
+    ],
+    "confidence": "distributor",
+    "notes": "No width is published for the SP08 (the S&S spec table holds only the length tolerance). The 8 in length is the nominal figure from the product name."
+  },
+  {
+    "id": "sportsman-sp12",
+    "brand": "Sportsman",
+    "style": "SP12",
+    "name": "12 Inch Solid Cuffed Beanie",
+    "aka": ["Sportsman SP12 12 inch Knit Beanie"],
+    "garment": "beanie",
+    "fit": "one size, cuffed",
+    "fabric": {
+      "content": "100% acrylic",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "acrylic knit",
+      "notes": "Grey Camo and Green Camo are 95/5 acrylic/elastane; Heather Grey is 62/38 acrylic/polyester; all other Heather colors are 50/50 acrylic/polyester (S&S). Jiffy adds Heather Charcoal 80/20 polyester/acrylic. Weight not listed on the pages opened."
+    },
+    "construction": [
+      "12 inch knit",
+      "adjustable cuff, shown as 3 in"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "beanie_length", "label_on_source": "Length", "method": "not stated (12 in knit, uncuffed)", "values": [12] },
+      { "key": "beanie_width", "label_on_source": "Chest Width (Laid Flat)", "method": "laid flat", "values": [7.5] },
+      { "key": "cuff_height_beanie", "label_on_source": "Adjustable cuff, shown as 3 in", "method": "cuff as shown in photos; adjustable", "values": [3] }
+    ],
+    "tolerance": "Length Tolerance +/- 1/2 in to 1 in",
+    "details": {
+      "cuff": "adjustable, shown as 3 in",
+      "knit_gauge": "not stated"
+    },
+    "sources": [
+      { "url": "https://www.ssactivewear.com/p/sportsman/sp12", "shows": "distributor (S&S owns the brand): fabric, cuff shown as 3 in, width laid flat 7 1/2, length 12, length tolerance" },
+      { "url": "https://jiffy.com/sportsman-SP12.html?ac=Red", "shows": "same table: width 7 1/2, length 12, tolerance, 12 in knit" }
+    ],
+    "confidence": "distributor",
+    "notes": "S&S labels the width row 'Chest Width (Laid Flat)'; on a beanie that is the flat width."
+  },
+  {
+    "id": "carhartt-ct104597",
+    "brand": "Carhartt",
+    "style": "CT104597",
+    "name": "Watch Cap 2.0 (updated version of the A18 Watch Hat)",
+    "aka": ["Carhartt A18", "CTA18", "Carhartt Acrylic Watch Hat", "Knit Cuffed Beanie"],
+    "garment": "beanie",
+    "fit": "one size, cuffed, rib knit",
+    "fabric": {
+      "content": "100% acrylic",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "stretchable rib knit",
+      "notes": "Weight and gauge not published."
+    },
+    "construction": [
+      "stretchy rib knit",
+      "fold-up cuff",
+      "Carhartt label sewn on left side"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "beanie_length", "label_on_source": "Beanie Length", "method": "from top to bottom at center, uncuffed", "values": [13.25] },
+      { "key": "beanie_width", "label_on_source": "Beanie Width", "method": "side to side of hat opening, uncuffed", "values": [7.625] },
+      { "key": "cuff_height_beanie", "label_on_source": "Cuff Height", "method": "from top to bottom, at center of cuff", "values": [4] }
+    ],
+    "tolerance": null,
+    "details": {
+      "cuff": "4 in",
+      "knit_gauge": "not stated"
+    },
+    "sources": [
+      { "url": "https://www.sanmar.com/p/10596/specSheetMeasurements", "shows": "SanMar spec sheet: Carhartt Watch Cap 2.0 CT104597, 100% acrylic rib knit, beanie length 13 1/4, width 7 5/8, cuff height 4, with measuring definitions" }
+    ],
+    "confidence": "distributor",
+    "notes": "SanMar describes this as 'an updated version of the classic CTA18', offered in the same colors. The numbers are for the 2.0 version, not the original A18. carhartt.com blocked automated reading (HTTP 403), so the brand page was not checked."
+  },
+  {
+    "id": "bandana-4900-b22sol",
+    "brand": "Not named on the page (item number 4900-B22SOL)",
+    "style": "4900-B22SOL",
+    "name": "22 inch Bandanna, 100 Percent Cotton, Imported",
+    "aka": ["B22SOL solid bandanna", "22 x 22 imported cotton bandana"],
+    "garment": "bandana",
+    "fit": "square",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "woven, thread count 68 x 68",
+      "notes": "Imported. Weight not published."
+    },
+    "construction": [
+      "square",
+      "flat hemmed edge",
+      "thread count 68 x 68"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "other", "label_on_source": "Size 22 in x 22 in (width)", "method": "not stated", "values": [22] },
+      { "key": "other", "label_on_source": "Size 22 in x 22 in (length)", "method": "not stated", "values": [22] },
+      { "key": "other", "label_on_source": "Imprint area 18 in x 18 in (each side)", "method": "printer's stated imprint area", "values": [18] }
+    ],
+    "tolerance": null,
+    "details": {
+      "edge_finish": "flat hemmed",
+      "thread_count": "68 x 68",
+      "origin": "imported",
+      "shape": "square"
+    },
+    "sources": [
+      { "url": "https://www.imprintitems.com/clothing/bandanas/22-inch-sp", "shows": "item 4900-B22SOL: 22 x 22 in, 100% cotton, thread count 68 x 68, flat hemmed edge, imported, imprint area 18 x 18 in" }
+    ],
+    "confidence": "retailer",
+    "notes": "The page is a promotional printer's listing and does not name the maker. The B22SOL item numbering matches the Carolina Manufacturing / Hav-A-Hank solid bandanna line seen in search results, but that link was not confirmed on a page opened. A search result (page blocked, not opened) listed 'The Bandanna Co 4900' with a thread count of 128, which conflicts with 68 x 68 here."
+  },
+  {
+    "id": "bandana-4800-b22sol",
+    "brand": "Not named on the page (item number 4800-B22SOL)",
+    "style": "4800-B22SOL",
+    "name": "Blank USA Made Cotton 22 Inch Bandana",
+    "aka": ["760-4800-B22SOL-BLANK", "USA made solid bandanna"],
+    "garment": "bandana",
+    "fit": "square",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "woven (thread count not stated)",
+      "notes": "Made in the USA. Weight and thread count not published."
+    },
+    "construction": [
+      "square when laid flat",
+      "rolled hem edges"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "other", "label_on_source": "22 in wide", "method": "laid flat", "values": [22] },
+      { "key": "other", "label_on_source": "22 in high", "method": "laid flat", "values": [22] }
+    ],
+    "tolerance": null,
+    "details": {
+      "edge_finish": "rolled hem",
+      "thread_count": "not stated",
+      "origin": "made in the USA",
+      "shape": "square",
+      "care": "machine wash cold with like colors; line dry"
+    },
+    "sources": [
+      { "url": "https://www.4allpromos.com/product/blank-usa-made-cotton-22-inch-bandana", "shows": "SKU 760-4800-B22SOL-BLANK: 22 x 22 in, 100% cotton, rolled hem edges, made in the USA" }
+    ],
+    "confidence": "retailer",
+    "notes": "Maker not named on the page; the 4800-B22SOL number is the USA-made counterpart of the imported 4900-B22SOL."
+  },
+  {
+    "id": "wfe-bnss0100-solid-bandana",
+    "brand": "Wholesale For Everyone",
+    "style": "BNSS0100-V",
+    "name": "Solid Color Bandana, Imported, 100% Cotton",
+    "aka": ["22 x 22 standard bandana", "27 x 27 extra large bandana"],
+    "garment": "bandana",
+    "fit": "square",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "woven, TC 68x68",
+      "notes": "Imported. Weight not published."
+    },
+    "construction": [
+      "hemmed stitched edge finish",
+      "TC (thread count) 68x68"
+    ],
+    "units": "in",
+    "sizes": ["14 x 14", "18 x 18", "22 x 22", "27 x 27", "35 x 35"],
+    "measurements": [
+      { "key": "other", "label_on_source": "Size (width)", "method": "not stated; nominal size option", "values": [14, 18, 22, 27, 35] },
+      { "key": "other", "label_on_source": "Size (length)", "method": "not stated; nominal size option", "values": [14, 18, 22, 27, 35] }
+    ],
+    "tolerance": null,
+    "details": {
+      "edge_finish": "hemmed stitched",
+      "thread_count": "68 x 68",
+      "origin": "imported",
+      "size_labels": "14 in Handkerchief; 18 in Child Size; 22 in Standard; 27 in Extra Large (35 in is in the size selector but not in the size chart)"
+    },
+    "sources": [
+      { "url": "https://wholesaleforeveryone.com/product/solid-color-bandana-imported-cotton/22-x-22/12-pieces/red/", "shows": "22 x 22: 100% cotton, TC 68x68, hemmed stitched edge finish, imported, size options" },
+      { "url": "https://wholesaleforeveryone.com/product/solid-color-bandana-imported-cotton/27-x-27/12-pieces/light-grey/", "shows": "27 x 27: same spec, size chart labels" }
+    ],
+    "confidence": "distributor",
+    "notes": "One product covers both the standard 22 x 22 and the larger 27 x 27 kerchief. No tolerance or weight is given."
+  },
+  {
+    "id": "tansclub-122200",
+    "brand": "Tan's Club",
+    "style": "122200",
+    "name": "22 x 22 Cotton Light Weight Solid Color Bandanas",
+    "aka": ["Tan's Club standard solid bandana"],
+    "garment": "bandana",
+    "fit": "square",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "light weight cotton sheeting (woven)",
+      "notes": "Numeric weight and thread count not published."
+    },
+    "construction": [
+      "hemmed stitched 4 edges"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "other", "label_on_source": "Size 22 in x 22 in (width)", "method": "not stated", "values": [22] },
+      { "key": "other", "label_on_source": "Size 22 in x 22 in (length)", "method": "not stated", "values": [22] }
+    ],
+    "tolerance": "size tolerance +/- 1 in",
+    "details": {
+      "edge_finish": "hemmed stitched, all 4 edges",
+      "thread_count": "not stated",
+      "origin": "not stated",
+      "care": "hand wash cold"
+    },
+    "sources": [
+      { "url": "https://www.tansclub.com/socobapa6.html", "shows": "item 122200: 22 x 22 in, tolerance +/- 1 in, 100% cotton light weight sheeting, hemmed stitched 4 edges" }
+    ],
+    "confidence": "distributor",
+    "notes": ""
+  },
+  {
+    "id": "tansclub-122700",
+    "brand": "Tan's Club",
+    "style": "122700",
+    "name": "27 x 27 Oversized Cotton Solid Color Bandanas",
+    "aka": ["Tan's Club oversized solid bandana", "27 x 27 kerchief"],
+    "garment": "bandana",
+    "fit": "square, oversized",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "woven",
+      "notes": "Weight and thread count not published."
+    },
+    "construction": [
+      "hemmed stitched 4 edges"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "other", "label_on_source": "Size 27 in x 27 in (width)", "method": "not stated", "values": [27] },
+      { "key": "other", "label_on_source": "Size 27 in x 27 in (length)", "method": "not stated", "values": [27] }
+    ],
+    "tolerance": "size tolerance +/- 2 in",
+    "details": {
+      "edge_finish": "hemmed stitched, all 4 edges",
+      "thread_count": "not stated",
+      "origin": "not stated"
+    },
+    "sources": [
+      { "url": "https://www.tansclub.com/ov27x27soplr.html", "shows": "item 122700: 27 x 27 in, tolerance +/- 2 in, 100% cotton, hemmed stitched 4 edges" }
+    ],
+    "confidence": "distributor",
+    "notes": ""
+  },
+  {
+    "id": "tansclub-110700",
+    "brand": "Tan's Club",
+    "style": "110700",
+    "name": "27 x 27 Over Sized Cotton Premium Solid Color Bandanas",
+    "aka": ["Tan's Club premium oversized bandana", "27 x 27 premium kerchief"],
+    "garment": "bandana",
+    "fit": "square, oversized",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": null,
+      "weight_gsm": null,
+      "knit": "heavyweight, high-thread-count premium cotton (woven)",
+      "notes": "Imported. The page says heavyweight and high thread count but gives no numbers."
+    },
+    "construction": [
+      "all edges over-lock stitched (described as raveling-free and fraying-free when washed)"
+    ],
+    "units": "in",
+    "sizes": ["OSFA"],
+    "measurements": [
+      { "key": "other", "label_on_source": "Size 27 in x 27 in (width)", "method": "not stated", "values": [27] },
+      { "key": "other", "label_on_source": "Size 27 in x 27 in (length)", "method": "not stated", "values": [27] }
+    ],
+    "tolerance": "size tolerance +/- 2 in",
+    "details": {
+      "edge_finish": "over-lock stitched, all edges",
+      "thread_count": "described as high; no number given",
+      "origin": "imported"
+    },
+    "sources": [
+      { "url": "https://www.tansclub.com/27x27provsoc.html", "shows": "item 110700: 27 x 27 in, tolerance +/- 2 in, heavyweight high-thread-count 100% cotton, over-lock stitched edges, imported" }
+    ],
+    "confidence": "distributor",
+    "notes": ""
+  }
+]

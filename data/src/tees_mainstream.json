@@ -1,0 +1,1988 @@
+[
+  {
+    "id": "gildan-5000",
+    "brand": "Gildan",
+    "style": "5000",
+    "name": "Heavy Cotton Adult T-Shirt",
+    "aka": [
+      "G500",
+      "G5000",
+      "GIL5000"
+    ],
+    "garment": "tee",
+    "fit": "classic",
+    "fabric": {
+      "content": "100% US cotton",
+      "weight_oz": 5.3,
+      "weight_gsm": 180,
+      "knit": "jersey",
+      "notes": "Pre-shrunk, 20 singles (blankstyle). Ash 99/1 cotton/polyester; Sport Grey and Antique colors 90/10; heathers, neons, safety colors, Sunset, Tweed, Lilac, Midnight, Blackberry, Russet 50/50. gsm figure is from blankstyle ('5.3 oz. (180g)'); gildan.com states only 5.3 oz/yd2."
+    },
+    "construction": [
+      "classic width, rib collar (gildan.com); non-topstitched (SanMar); 7/8 inch collar (Jiffy)",
+      "taped neck and shoulders",
+      "classic fit, seamless (tubular) body",
+      "double-needle sleeve and bottom hems (Jiffy)",
+      "tear-away label, transitioning to black recycled tear-away label"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Width (in)",
+        "method": "not stated on gildan.com (column is 'Width (in)'); SanMar spec sheet for the same style: 'Measured across the chest one inch below armhole when laid flat.'",
+        "values": [
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Length (in)",
+        "method": "not stated on gildan.com (column is 'Length (in)'); SanMar spec sheet for the same style: 'Measured from high point shoulder to finished hem at back.'",
+        "values": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve center back (in)",
+        "method": "from center back (gildan.com column is 'Sleeve center back (in)'); SanMar spec sheet words it: 'Measure from Center Back neck to shoulder point to sleeve hem.'",
+        "values": [
+          15.125,
+          16.5,
+          18,
+          19.5,
+          21,
+          22.375,
+          23.675,
+          25
+        ]
+      },
+      {
+        "key": "collar_height",
+        "label_on_source": "7/8\" collar",
+        "method": "single value from the Jiffy features list, same for every size; not a per-size chart row and not stated on gildan.com",
+        "values": [
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875
+        ]
+      }
+    ],
+    "tolerance": "Jiffy: Body Length Tolerance -/+ 1, Chest Tolerance -/+ 1. blankstyle: Body Width Tolerance 0.75. gildan.com prints no tolerance.",
+    "sources": [
+      {
+        "url": "https://www.gildan.com/us/en/5000-adult-t-shirt-en_us/?color=263",
+        "shows": "brand size chart (width, length, sleeve center back), features, fit, weight"
+      },
+      {
+        "url": "https://www.sanmar.com/p/625/specSheetMeasurements",
+        "shows": "distributor spec sheet with measuring method words, fabric blends, construction"
+      },
+      {
+        "url": "https://www.jiffy.com/gildan-G500.html",
+        "shows": "distributor chart, tolerances, 7/8 inch collar, double-needle hems"
+      },
+      {
+        "url": "https://www.blankstyle.com/gildan-5000-g500-heavy-weight-cotton-t-shirt",
+        "shows": "gsm, 20 singles, tolerances"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Sleeve numbers disagree between sources. gildan.com (recorded): 15.125, 16.5, 18, 19.5, 21, 22.375, 23.675, 25. The 4XL value 23.675 is exactly as printed on gildan.com and is probably a typo for 23.625 (the 2000 page and SanMar show 23.625 / 23 5/8). SanMar 'Sleeve Length from Center Back': 15.625, 17, 18.5, 20, 21.5, 22.375, 23.625, 25. Jiffy and ShirtSpace (https://www.shirtspace.com/gildan-g500-heavy-cotton-t-shirt) 'Sleeve Length': 15.625, 17, 18.5, 20, 21.5, 22.875, 24.25, 25.375 (likely the older pre-'remastered' spec). Width and length agree on every source."
+  },
+  {
+    "id": "gildan-2000",
+    "brand": "Gildan",
+    "style": "2000",
+    "name": "Ultra Cotton Adult T-Shirt",
+    "aka": [
+      "G200",
+      "G2000",
+      "GIL2000"
+    ],
+    "garment": "tee",
+    "fit": "classic",
+    "fabric": {
+      "content": "100% US cotton",
+      "weight_oz": 6,
+      "weight_gsm": 203,
+      "knit": "jersey",
+      "notes": "Pre-shrunk, 18 singles (blankstyle). Ash 99/1 cotton/polyester; Sport Grey and Antique colors 90/10; heathers and safety colors 50/50. gsm figure is from blankstyle ('6 oz. (203g)')."
+    },
+    "construction": [
+      "classic width, rib collar (gildan.com); non-topstitched (SanMar); seamless double-needle 7/8 inch collar (Jiffy)",
+      "taped neck and shoulders",
+      "classic fit, seamless body; quarter-turned to eliminate center crease (blankstyle)",
+      "double-needle sleeve and bottom hems (Jiffy, blankstyle)",
+      "tear-away label, transitioning to black recycled tear-away label"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Width (in)",
+        "method": "not stated on gildan.com (column is 'Width (in)'); SanMar spec sheet for the same style: 'Measured across the chest one inch below armhole when laid flat.'",
+        "values": [
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Length (in)",
+        "method": "not stated on gildan.com (column is 'Length (in)'); SanMar spec sheet for the same style: 'Measured from high point shoulder to finished hem at back.'",
+        "values": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve center back (in)",
+        "method": "from center back (gildan.com column is 'Sleeve center back (in)'); SanMar words its own sleeve row: 'Start at center of neck and measure down shoulder, down sleeve to hem.'",
+        "values": [
+          15.125,
+          16.5,
+          18,
+          19.5,
+          21,
+          22.375,
+          23.625,
+          25
+        ]
+      },
+      {
+        "key": "collar_height",
+        "label_on_source": "Seamless double-needle 7/8\" collar",
+        "method": "single value from the Jiffy features list, same for every size; not a per-size chart row and not stated on gildan.com",
+        "values": [
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875
+        ]
+      }
+    ],
+    "tolerance": "Jiffy and blankstyle: Body Length Tolerance +/-1, Chest Tolerance +/-1; blankstyle: Body Width Tolerance 0.75. gildan.com prints no tolerance.",
+    "sources": [
+      {
+        "url": "https://www.gildan.com/us/en/2000-adult-t-shirt-en_us/?color=020",
+        "shows": "brand size chart, features, fit, weight"
+      },
+      {
+        "url": "https://www.sanmar.com/p/152/specSheetMeasurements",
+        "shows": "distributor spec sheet with measuring method words, fabric blends"
+      },
+      {
+        "url": "https://www.jiffy.com/gildan-G200.html",
+        "shows": "distributor chart, tolerances, 7/8 inch collar"
+      },
+      {
+        "url": "https://www.blankstyle.com/gildan-2000-ultra-cotton-t-shirt-g200",
+        "shows": "gsm, 18 singles, tolerances, construction"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Sleeve numbers disagree between sources. gildan.com (recorded): 15.125, 16.5, 18, 19.5, 21, 22.375, 23.625, 25. SanMar 'Sleeve Length' (from center of neck): 16.5, 18, 19.5, 21, 22.5, 24, 25.25, 26.5. Jiffy 'Sleeve Length From Center Back': 15.625, 17, 18.5, 20, 21.5, 22.875, 24.25, 23.375 (the 5XL value is as printed and looks like an error). Width and length agree on every source."
+  },
+  {
+    "id": "gildan-64000",
+    "brand": "Gildan",
+    "style": "64000",
+    "name": "Softstyle Adult T-Shirt",
+    "aka": [
+      "G640",
+      "G64000",
+      "GIL64000"
+    ],
+    "garment": "tee",
+    "fit": "modern classic",
+    "fabric": {
+      "content": "100% ring spun cotton",
+      "weight_oz": 4.5,
+      "weight_gsm": 153,
+      "knit": "jersey",
+      "notes": "Pre-shrunk, 30 singles (blankstyle). Heather Oatmeal 99/1 cotton/polyester; Antique colors and Sport Grey 90/10; Graphite Heather 50/50; other heathers 65/35 polyester/cotton. gsm figure is from blankstyle ('4.5 oz. (153g)')."
+    },
+    "construction": [
+      "narrow width, rib collar (gildan.com); non-topstitched 5/8 inch rib collar (SanMar)",
+      "taped neck and shoulders",
+      "modern classic fit, seamless body",
+      "double-needle sleeves and hem (SanMar)",
+      "recycled tear-away label"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Width (in)",
+        "method": "not stated on gildan.com (column is 'Width (in)'); SanMar spec sheet for the same style: 'Measured across the chest one inch below armhole when laid flat.'",
+        "values": [
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Length (in)",
+        "method": "not stated on gildan.com (column is 'Length (in)'); SanMar spec sheet for the same style: 'Measured from high point shoulder to finished hem at back.'",
+        "values": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve center back (in)",
+        "method": "from center back (gildan.com column is 'Sleeve center back (in)'); SanMar spec sheet words it: 'Measure from Center Back neck to shoulder point to sleeve hem.'",
+        "values": [
+          15.5,
+          16.625,
+          17.75,
+          19,
+          20.25,
+          21.5,
+          22.625,
+          23.75,
+          25
+        ]
+      },
+      {
+        "key": "collar_height",
+        "label_on_source": "Non-topstitched 5/8\" rib collar",
+        "method": "single value from the SanMar spec sheet bullet list (also '5/8\" rib collar' on Jiffy), same for every size; not a per-size chart row",
+        "values": [
+          0.625,
+          0.625,
+          0.625,
+          0.625,
+          0.625,
+          0.625,
+          0.625,
+          0.625,
+          0.625
+        ]
+      }
+    ],
+    "tolerance": "Jiffy and blankstyle: Body Length Tolerance +/-1, Chest Tolerance +/-1; blankstyle: Body Width Tolerance 0.75. gildan.com prints no tolerance.",
+    "sources": [
+      {
+        "url": "https://www.gildan.com/us/en/64000-adult-t-shirt-en_us/",
+        "shows": "brand size chart, features, fit, weight"
+      },
+      {
+        "url": "https://www.sanmar.com/p/3480/specSheetMeasurements",
+        "shows": "distributor spec sheet with measuring method words, 5/8 inch collar, fabric blends"
+      },
+      {
+        "url": "https://www.jiffy.com/gildan-G640.html",
+        "shows": "distributor chart, tolerances"
+      },
+      {
+        "url": "https://www.blankstyle.com/gildan-64000-g640-soft-style-30-singles-ring-spun-t-shirt",
+        "shows": "gsm, 30 singles, tolerances"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "gildan.com (recorded) sleeve center back: 15.5, 16.625, 17.75, 19, 20.25, 21.5, 22.625, 23.75, 25. SanMar 'Sleeve Length from Center Back' is 1/8 inch longer on most sizes: 15.5, 16.75, 17.875, 19.125, 20.375, 21.625, 22.75, 23.875, 25.125; SanMar width and length match gildan.com. Jiffy shows different numbers (Body Length 26.5, 28, 29.25, 30.25, 31.25, 32.5, 33.5, 34.5, 35; Sleeve Length 15, 15.75, 17, 18.25, 19.5, 20.75, 22, 23, 25.125), probably an older spec."
+  },
+  {
+    "id": "gildan-h000",
+    "brand": "Gildan",
+    "style": "H000",
+    "name": "Hammer Adult T-Shirt",
+    "aka": [
+      "GH000",
+      "Hammer",
+      "GILH000"
+    ],
+    "garment": "tee",
+    "fit": "modern classic",
+    "fabric": {
+      "content": "100% ring spun US cotton",
+      "weight_oz": 6,
+      "weight_gsm": 203,
+      "knit": "jersey",
+      "notes": "Pre-shrunk, 20 singles (blankstyle). Sport Grey 90/10 cotton/polyester; Graphite Heather 50/50. SanMar calls the cotton 'combed ring spun'. gsm figure is from blankstyle ('6 oz. (203g)')."
+    },
+    "construction": [
+      "classic width, rib collar (gildan.com); seamless non-topstitched 7/8 inch neck (SanMar)",
+      "taped neck and shoulders",
+      "modern classic fit, seamless body; quarter-turned to eliminate center crease (Jiffy)",
+      "double-needle sleeves and hem (SanMar); 7/8 inch double needle sleeve and bottom hems (Jiffy)",
+      "tear-away label, transitioning to recycled material"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Width (in)",
+        "method": "not stated on gildan.com (column is 'Width (in)'); SanMar spec sheet for the same style: 'Measured across the chest one inch below armhole when laid flat.'",
+        "values": [
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Length (in)",
+        "method": "not stated on gildan.com (column is 'Length (in)'); SanMar spec sheet for the same style: 'Measured from high point shoulder to finished hem at back.'",
+        "values": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve center back (in)",
+        "method": "from center back (gildan.com column is 'Sleeve center back (in)'); SanMar words its own sleeve row: 'Start at center of neck and measure down shoulder, down sleeve to hem.'",
+        "values": [
+          16.125,
+          17.75,
+          19,
+          20.5,
+          22,
+          23.25,
+          24.75
+        ]
+      },
+      {
+        "key": "collar_height",
+        "label_on_source": "Seamless non-topstitched 7/8\" neck",
+        "method": "single value from the SanMar spec sheet bullet list (same on Jiffy), same for every size; not a per-size chart row",
+        "values": [
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875
+        ]
+      }
+    ],
+    "tolerance": "Jiffy and blankstyle: Body Length Tolerance +/-1, Chest Tolerance +/-1; blankstyle: Body Width Tolerance 0.75. gildan.com prints no tolerance.",
+    "sources": [
+      {
+        "url": "https://www.gildan.com/us/en/h000-adult-t-shirt-en_us/",
+        "shows": "brand size chart S-4XL, features, fit, weight"
+      },
+      {
+        "url": "https://www.sanmar.com/p/9644/specSheetMeasurements",
+        "shows": "distributor spec sheet S-5XL with measuring method words, 7/8 inch neck"
+      },
+      {
+        "url": "https://www.jiffy.com/gildan-H000.html",
+        "shows": "distributor chart, tolerances, hem size"
+      },
+      {
+        "url": "https://www.blankstyle.com/gildan-h000-hammer-short-sleeve-t-shirt",
+        "shows": "gsm, 20 singles, tolerances"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Sources disagree a lot on this style; gildan.com is recorded. gildan.com lists S-4XL only. SanMar lists S-5XL with Body Length at Back 28.5, 29.5, 30.5, 31.5, 32.5, 33.5, 34.5, 35.5; Chest 18, 20, 22, 24, 26, 28, 30, 32; Sleeve Length (from center of neck) 15.625, 17.5, 18, 20, 21.5, 22.875, 24.25, 25.375. Jiffy lists S-5XL with Body Length 28, 29, 30, 31, 32, 33, 34, 35.5 and Sleeve Length 15.625, 17, 18.5, 20, 21.5, 22.875, 24.25, 25.375. blankstyle sleeve S-4XL: 15.625, 17, 18.5, 20, 21.5, 22.875, 24.25."
+  },
+  {
+    "id": "hanes-5180",
+    "brand": "Hanes",
+    "style": "5180",
+    "name": "Beefy-T 100% Cotton T-Shirt",
+    "aka": [
+      "Beefy-T",
+      "HAN5180"
+    ],
+    "garment": "tee",
+    "fit": "relaxed",
+    "fabric": {
+      "content": "100% ring-spun US-grown cotton",
+      "weight_oz": 6.1,
+      "weight_gsm": 207,
+      "knit": "jersey",
+      "notes": "Pre-shrunk, 20 singles. Ash 99/1 cotton/polyester; Light Steel (and Pepper Heather) 90/10; heathers, Charcoal Heather and Oxford Grey 60/40. gsm figure is from blankstyle ('6.1 oz. (207g)')."
+    },
+    "construction": [
+      "set-in 1x1 rib crewneck; lay-flat collar ('iconic Beefy wide rib collar'); coverseamed neck (Jiffy)",
+      "shoulder-to-shoulder taping",
+      "double-needle short sleeve and bottom hems",
+      "tear-away label (transitioning from tag-free labels)"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Chest Width",
+        "method": "Measured across the chest one inch below armhole when laid flat.",
+        "values": [
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30.5,
+          32.5
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length at Back",
+        "method": "Measured from high point shoulder to finished hem at back.",
+        "values": [
+          28,
+          29,
+          30,
+          31,
+          33,
+          34,
+          34,
+          35
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length",
+        "method": "Start at center of neck and measure down shoulder, down sleeve to hem.",
+        "values": [
+          16.75,
+          18,
+          19.25,
+          20.5,
+          22.25,
+          23.75,
+          24.25,
+          27.75
+        ]
+      },
+      {
+        "key": "shoulder_width",
+        "label_on_source": "Across Shoulders",
+        "method": "not stated (Jiffy chart row; blankstyle shows the same values for S-4XL)",
+        "values": [
+          17.25,
+          19.25,
+          21.25,
+          23.25,
+          25.25,
+          27.25,
+          29.25,
+          31.25
+        ]
+      },
+      {
+        "key": "other",
+        "label_on_source": "Sleeve Length (Jiffy chart row)",
+        "method": "not stated; a second, much shorter sleeve figure printed by Jiffy, separate from the center-of-neck sleeve length above",
+        "values": [
+          8.125,
+          8.375,
+          8.625,
+          8.875,
+          9.625,
+          10.125,
+          10.625,
+          11.125
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://www.blankstyle.com/files/measurements/233/5180_productmeasurement.pdf",
+        "shows": "Hanes-branded product measurements sheet S-5XL with measuring method words (SanMar-format sheet hosted by blankstyle)"
+      },
+      {
+        "url": "https://www.blankstyle.com/files/specs/233/5180_specsheet.pdf",
+        "shows": "spec sheet: fabric, blends, collar, label, fit, care"
+      },
+      {
+        "url": "https://www.jiffy.com/hanes-5180.html",
+        "shows": "distributor chart with across shoulders and short sleeve length, features"
+      },
+      {
+        "url": "https://www.blankstyle.com/5180-hanes-beefy-t",
+        "shows": "chart S-4XL with across shoulders, gsm, 20 singles, construction"
+      }
+    ],
+    "confidence": "distributor",
+    "notes": "No Hanes-owned page could be opened (brandwearunited.com returned 'This store is unavailable'). S-3XL agree on every source. 4XL and 5XL are doubtful: the measurement sheet (recorded) prints 4XL chest 30.5 / length 34 / sleeve 24.25 and 5XL chest 32.5 / length 35 / sleeve 27.75, which is irregular (4XL length equals 3XL). Jiffy prints 4XL chest 30 / length 35 and 5XL chest 32 / length 36; the blankstyle page prints 4XL width 30 / length 35. Check a real garment before using 4XL or 5XL."
+  },
+  {
+    "id": "hanes-5250",
+    "brand": "Hanes",
+    "style": "5250",
+    "name": "Authentic 100% Cotton T-Shirt",
+    "aka": [
+      "5250T",
+      "Authentic-T",
+      "Tagless",
+      "HAN5250"
+    ],
+    "garment": "tee",
+    "fit": "classic",
+    "fabric": {
+      "content": "100% US-grown cotton",
+      "weight_oz": 6,
+      "weight_gsm": 203,
+      "knit": "jersey",
+      "notes": "Pre-shrunk, 20 singles. Ash 99/1 cotton/polyester; Light Steel 90/10; Charcoal Heather, Oxford Grey, Safety Green, Safety Orange 60/40. gsm figure is from blankstyle ('6 oz. (203g)'). Jiffy calls it 6.1 oz ComfortSoft cotton."
+    },
+    "construction": [
+      "set-in 1x1 rib crewneck; coverseamed neck with lay flat collar (Jiffy)",
+      "self-fabric neck tape; shoulder-to-shoulder tape",
+      "double-needle sleeves and bottom hem",
+      "quarter-turned (tubular) body; side-seamed on sizes 3XL-6XL (blankstyle)",
+      "tear-away label (transitioning from tag-free labels)"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Chest Width",
+        "method": "Measured across the chest one inch below armhole when laid flat.",
+        "values": [
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length at Back",
+        "method": "Measured from high point shoulder to finished hem at back.",
+        "values": [
+          28,
+          29,
+          30,
+          31,
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length from Center Back",
+        "method": "Measure from Center Back neck to shoulder point to sleeve hem.",
+        "values": [
+          16.75,
+          18,
+          19.25,
+          20.5,
+          22.25,
+          23.75,
+          25.25
+        ]
+      },
+      {
+        "key": "shoulder_width",
+        "label_on_source": "Across Shoulders",
+        "method": "not stated (Jiffy chart row; blankstyle shows the same values for S-3XL)",
+        "values": [
+          17.25,
+          19.25,
+          21.25,
+          23.25,
+          25.25,
+          27.25,
+          29.25
+        ]
+      },
+      {
+        "key": "other",
+        "label_on_source": "Sleeve Length (Jiffy chart row)",
+        "method": "not stated; a second, much shorter sleeve figure printed by Jiffy, separate from the center-back sleeve length above",
+        "values": [
+          8.125,
+          8.375,
+          8.625,
+          8.875,
+          9.625,
+          10.125,
+          10.625
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://www.blankstyle.com/files/measurements/229/5250_productmeasurement.pdf",
+        "shows": "Hanes-branded product measurements sheet S-4XL with measuring method words (SanMar-format sheet hosted by blankstyle)"
+      },
+      {
+        "url": "https://www.blankstyle.com/files/specs/229/5250_specsheet.pdf",
+        "shows": "spec sheet: fabric, blends, collar, neck tape, quarter-turned body, label, fit"
+      },
+      {
+        "url": "https://www.blankstyle.com/5250-hanes-authentic-t-shirt",
+        "shows": "chart S-3XL with across shoulders, gsm, 20 singles, construction"
+      },
+      {
+        "url": "https://www.jiffy.com/hanes-5250T.html",
+        "shows": "distributor chart S-5XL (listed as 5250T) with across shoulders and short sleeve length"
+      }
+    ],
+    "confidence": "distributor",
+    "notes": "No Hanes-owned page could be opened. The style is sold up to 6XL (blankstyle text) but the measurement sheet stops at 4XL. Jiffy (style shown as 5250T) also lists 5XL: chest 32, body length 36, across shoulders 31.25, short sleeve length 11.125; its S-4XL width and length match the sheet. Hanes product measurement sheets were not available on sanmar.com itself (SanMar product pages for Hanes returned 404)."
+  },
+  {
+    "id": "fruit-of-the-loom-3931",
+    "brand": "Fruit of the Loom",
+    "style": "3931",
+    "name": "HD Cotton Unisex T-Shirt",
+    "aka": [
+      "3930R",
+      "3930",
+      "FRU3930R"
+    ],
+    "garment": "tee",
+    "fit": "classic",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": 5,
+      "weight_gsm": 170,
+      "knit": "jersey",
+      "notes": "Pre-shrunk, US-grown cotton. Ash 98/2 cotton/polyester; Athletic Heather 90/10; Graphite Heather 70/30 (Jiffy; one blankstyle line says 60/40); Black Heather, retro heathers, neons and safety colors 50/50. gsm figure is from blankstyle ('5 oz. (170g)')."
+    },
+    "construction": [
+      "seamless 1x1 rib collar with double-needle coverstitching on front neck",
+      "shoulder-to-shoulder taping",
+      "double-needle (two-needle) hemmed sleeves and bottom",
+      "quarter-turned to eliminate center crease (tubular body)",
+      "tear-away label",
+      "high-density fabric for print clarity"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Body Width",
+        "method": "not stated on Jiffy. The Fruit of the Loom wholesale site now redirects to jerzees.com, whose measuring guide says: 'The body width is measured approximately 1 inches below the armhole point across the garment from edge to edge.'",
+        "values": [
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length",
+        "method": "not stated on Jiffy. jerzees.com measuring guide says: 'The body length is measured in a straight line from the highest point of the shoulder at the join of the collar to the bottom opening.'",
+        "values": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length (From Center Back)",
+        "method": "from center back (row label on Jiffy). jerzees.com measuring guide says: 'The sleeve length is measured from the center back to the sleeve opening.'",
+        "values": [
+          16.625,
+          17.625,
+          19.125,
+          20.125,
+          21.125,
+          22.625,
+          23.625,
+          24.625,
+          25.625
+        ]
+      },
+      {
+        "key": "other",
+        "label_on_source": "Arm Hole",
+        "method": "not stated on the sheet (SanMar-format measurement sheet for the discontinued 3930, S-4XL only)",
+        "values": [
+          9.25,
+          10,
+          10.75,
+          11.5,
+          12.25,
+          13,
+          13.75,
+          null,
+          null
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://www.jiffy.com/fruitoftheloom-3931.html",
+        "shows": "distributor chart S-6XL (body width, body length, sleeve from center back), fabric and features"
+      },
+      {
+        "url": "https://www.blankstyle.com/3931-fruit-loom-56-oz-heavy-cotton-t-shirt",
+        "shows": "chart S-4XL, gsm, construction"
+      },
+      {
+        "url": "https://www.blankstyle.com/files/measurements/1245/3930_productmeasurement.pdf",
+        "shows": "SanMar-format measurement sheet for 3930 marked DISCONTINUED: body width, arm hole, sleeve, body length"
+      },
+      {
+        "url": "https://www.jerzees.com/measuring-guide",
+        "shows": "Fruit of the Loom / JERZEES garment measuring guide (method words)"
+      }
+    ],
+    "confidence": "distributor",
+    "notes": "Brand style number is 3930R; distributors sell it as 3931. No brand product page: fruitactivewear.com now redirects to jerzees.com and the 3930R page returned 404 on 2026-12-26, and the SanMar-format sheet is headed 'DISCONTINUED', so the style may be discontinued or being run out. Jiffy's numbers (recorded) are identical to the JERZEES 29MR brand chart for S-5XL. blankstyle sleeve from center back is 1/8 inch longer: 16.75, 17.75, 19.25, 20.25, 21.25, 22.75, 23.75 (S-4XL). The discontinued 3930 sheet also prints 'Sleeve 8.5' for every size S-4XL (not recorded as a measurement; a constant value across sizes looks unreliable)."
+  },
+  {
+    "id": "jerzees-29m",
+    "brand": "Jerzees",
+    "style": "29M",
+    "name": "Dri-Power 50/50 Unisex T-Shirt",
+    "aka": [
+      "29MR",
+      "JER29MR"
+    ],
+    "garment": "tee",
+    "fit": "classic",
+    "fabric": {
+      "content": "50/50 cotton/polyester",
+      "weight_oz": 5.4,
+      "weight_gsm": 183,
+      "knit": "jersey",
+      "notes": "Pre-shrunk, moisture-wicking. Oxford is 47/53 cotton/polyester. Weight 5.4 oz is from SanMar and blankstyle ('5.4 oz. (183g)'); the jerzees.com page text did not show a weight; Jiffy prints 5.6 oz."
+    },
+    "construction": [
+      "1x1 rib collar with clean neckline; seamless collar with double-needle coverstitching on front neck (SanMar, blankstyle)",
+      "shoulder-to-shoulder taping",
+      "two-needle (double-needle) hemmed sleeves and bottom",
+      "quarter-turned to eliminate center crease, seamless body (blankstyle, Jiffy)",
+      "tear-away label"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Width",
+        "method": "The body width is measured approximately 1 inches below the armhole point across the garment from edge to edge.",
+        "values": [
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Length",
+        "method": "The body length is measured in a straight line from the highest point of the shoulder at the join of the collar to the bottom opening.",
+        "values": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Center Back Sleeve Length",
+        "method": "The sleeve length is measured from the center back to the sleeve opening.",
+        "values": [
+          16.625,
+          17.625,
+          19.125,
+          20.125,
+          21.125,
+          22.625,
+          23.625,
+          24.625
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://www.jerzees.com/size-chart/29MR",
+        "shows": "brand size guide: width, length, center back sleeve length"
+      },
+      {
+        "url": "https://www.jerzees.com/p/dri-power-50-50-unisex-t-shirt/29MR",
+        "shows": "brand features list"
+      },
+      {
+        "url": "https://www.jerzees.com/measuring-guide",
+        "shows": "brand measuring method words"
+      },
+      {
+        "url": "https://www.sanmar.com/p/2870/specSheetMeasurements",
+        "shows": "distributor spec sheet: 5.4 oz, construction, chart"
+      },
+      {
+        "url": "https://www.blankstyle.com/29-jerzees-adult-5050-blend-t-shirt",
+        "shows": "gsm, construction"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Brand style number is 29MR; distributors list it as 29M. Width and length agree everywhere. Sleeve differs: SanMar 'Sleeve Length' (from center of neck) 16.75, 17.75, 18.75, 19.75, 20.75, 21.75, 22.75, 23.75; blankstyle 'Sleeve Length (from Center Back)' 16.75, 17.75, 19.25, 20.25, 21.25, 22.75 (S-3XL); Jiffy 16.75, N/A, N/A, 20.25, N/A, 22.75, 23.75, 24.75."
+  },
+  {
+    "id": "champion-t425",
+    "brand": "Champion",
+    "style": "T425",
+    "name": "Heritage 6-Oz. Jersey Tee",
+    "aka": [
+      "T525C",
+      "CT425"
+    ],
+    "garment": "tee",
+    "fit": "relaxed",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": 6,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "100% US cotton, 18 singles (blankstyle). Ash 99/1 cotton/polyester; Oxford Grey / Light Steel 90/10; Charcoal Heather 60/40. gsm not stated on the pages opened."
+    },
+    "construction": [
+      "set-on ribbed collar, double-needle stitched neckline (blankstyle)",
+      "shoulder-to-shoulder taping",
+      "double-needle sleeves and hem",
+      "Champion 'C' logo on left sleeve",
+      "tag-free (heat-transfer) label"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Chest",
+        "method": "Measured across the chest one inch below armhole when laid flat.",
+        "values": [
+          18,
+          20,
+          22,
+          24,
+          26,
+          28
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length at Back",
+        "method": "Measured from high point shoulder to finished hem at back.",
+        "values": [
+          28,
+          29,
+          30,
+          31,
+          33,
+          34
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length from Center Back",
+        "method": "Measure from Center Back neck to shoulder point to sleeve hem.",
+        "values": [
+          16.75,
+          18,
+          19.25,
+          20.5,
+          22.25,
+          23.75
+        ]
+      },
+      {
+        "key": "shoulder_width",
+        "label_on_source": "Across Shoulders",
+        "method": "not stated (blankstyle chart row)",
+        "values": [
+          17.25,
+          19.25,
+          21.25,
+          23.25,
+          25.25,
+          null
+        ]
+      }
+    ],
+    "tolerance": "blankstyle: Body Length Tolerance -/+ 1, Chest Tolerance -/+ 1. SanMar prints no tolerance.",
+    "sources": [
+      {
+        "url": "https://www.sanmar.com/p/10318/specSheetMeasurements",
+        "shows": "distributor spec sheet S-3XL with measuring method words, fabric, construction"
+      },
+      {
+        "url": "https://www.blankstyle.com/t425-champion-adult-short-sleeve-t-shirt-t525c",
+        "shows": "chart with across shoulders and tolerances, 18 singles, collar and label details"
+      }
+    ],
+    "confidence": "distributor",
+    "notes": "No Champion-owned page could be opened. blankstyle prints Across Shoulders 17.25 for 3XL, the same as size S, which is clearly a data error, so 3XL is left null. blankstyle's width, length and sleeve values match SanMar exactly. The fit word 'relaxed' is from blankstyle; SanMar states no fit. SanMar's body size chart mentions 4XL but its product measurements stop at 3XL."
+  },
+  {
+    "id": "bella-canvas-3001",
+    "brand": "Bella+Canvas",
+    "style": "3001",
+    "name": "Unisex Jersey Short Sleeve Tee",
+    "aka": [
+      "BC3001",
+      "3001C",
+      "CV3001"
+    ],
+    "garment": "tee",
+    "fit": "retail (classic tailored)",
+    "fabric": {
+      "content": "100% Airlume combed and ring-spun cotton",
+      "weight_oz": 4.2,
+      "weight_gsm": 142,
+      "knit": "jersey",
+      "notes": "32 singles, pre-shrunk. Ash is 99% Airlume combed and ring-spun cotton, 1% polyester. Heathers and blends are sold as 3001CVC. gsm figure is from blankstyle ('4.2 oz. (142g)')."
+    },
+    "construction": [
+      "crew neck; coverstitched collar and sleeves (blankstyle)",
+      "side-seamed",
+      "shoulder taping (shoulder-to-shoulder)",
+      "unisex sizing, retail fit",
+      "tear-away label"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Chest",
+        "method": "bellacanvas.com prints no method beside the chart; its Product Specifications page links to the SanMar-hosted spec sheets, which say: 'Measured across the chest one inch below armhole when laid flat.'",
+        "values": [
+          16.5,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length at Back",
+        "method": "bellacanvas.com prints no method beside the chart; its Product Specifications page links to the SanMar-hosted spec sheets, which say: 'Measured from high point shoulder to finished hem at back.'",
+        "values": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "key": "neck_width",
+        "label_on_source": "Neck Size",
+        "method": "not stated (Jiffy chart row; blankstyle shows the same values for XS-3XL)",
+        "values": [
+          6,
+          6.5,
+          6.75,
+          7,
+          7.5,
+          7.75,
+          7.75,
+          8,
+          null
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length (Jiffy chart row)",
+        "method": "not stated; Jiffy only, not on bellacanvas.com or SanMar. The short values suggest a set-in sleeve measure, not center back.",
+        "values": [
+          8,
+          8.25,
+          8.625,
+          9.125,
+          9.625,
+          10.25,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "tolerance": "Jiffy and blankstyle: Body Length Tolerance 1, Chest Tolerance 1 (blankstyle also Body Width Tolerance 1). bellacanvas.com prints no tolerance.",
+    "sources": [
+      {
+        "url": "https://www.bellacanvas.com/products/3001#size-chart",
+        "shows": "brand size chart XS-5XL (body length at back, chest), features, fabrication"
+      },
+      {
+        "url": "https://www.sanmar.com/p/9260/specSheetMeasurements",
+        "shows": "spec sheet with measuring method words, same chart, construction"
+      },
+      {
+        "url": "https://www.bellacanvas.com/pages/product-specs",
+        "shows": "brand page that links to the SanMar/companycasuals spec sheet PDFs"
+      },
+      {
+        "url": "https://www.jiffy.com/bellacanvas-3001C.html",
+        "shows": "distributor chart with neck size, sleeve length, tolerances"
+      },
+      {
+        "url": "https://www.blankstyle.com/bellacanvas-3001-soft-cotton-t-shirt",
+        "shows": "gsm, neck size XS-3XL, tolerances, construction"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Brand chart has only body length and chest. Neck size and sleeve length come from distributor Jiffy and are not confirmed by the brand."
+  },
+  {
+    "id": "bella-canvas-3010",
+    "brand": "Bella+Canvas",
+    "style": "3010",
+    "name": "Unisex 6 oz Heavyweight Tee",
+    "aka": [
+      "BC3010",
+      "Heavyweight Street Tee"
+    ],
+    "garment": "tee",
+    "fit": "boxy relaxed",
+    "fabric": {
+      "content": "100% Airlume combed and ring-spun cotton",
+      "weight_oz": 6,
+      "weight_gsm": 203,
+      "knit": "jersey",
+      "notes": "20 singles, pre-shrunk. Athletic Heather is 90% Airlume combed and ring-spun cotton, 10% polyester. gsm figure is from blankstyle ('6 oz. (203g)')."
+    },
+    "construction": [
+      "drop shoulder",
+      "side-seamed",
+      "double-needle stitched neck (blankstyle)",
+      "boxy relaxed fit, heavyweight",
+      "tear-away label"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Chest",
+        "method": "bellacanvas.com prints no method beside the chart; its Product Specifications page links to the SanMar-hosted spec sheets, which say: 'Measured across the chest one inch below armhole when laid flat.'",
+        "values": [
+          19.125,
+          20.125,
+          21.125,
+          23.125,
+          25.125,
+          27.125,
+          29.125
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length at Back",
+        "method": "bellacanvas.com prints no method beside the chart; its Product Specifications page links to the SanMar-hosted spec sheets, which say: 'Measured from high point shoulder to finished hem at back.'",
+        "values": [
+          26.5,
+          27.5,
+          28,
+          29,
+          30.25,
+          31.75,
+          32.75
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://www.bellacanvas.com/products/3010#size-chart",
+        "shows": "brand size chart XS-3XL, features, fabrication"
+      },
+      {
+        "url": "https://www.sanmar.com/p/64573/specSheetMeasurements",
+        "shows": "spec sheet XS-4XL with measuring method words, construction"
+      },
+      {
+        "url": "https://www.blankstyle.com/bella-canvas-3010-fast-fashion-heavyweight-street-tee",
+        "shows": "gsm, construction"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "This is the lighter of Bella+Canvas's two current heavyweight tees (the heavier is 4610, 7.5 oz). No sleeve length is published by the brand or SanMar (drop shoulder). bellacanvas.com lists XS-3XL; SanMar also lists 4XL: Body Length at Back 33.75, Chest 31.125. The blankstyle page chart is garbled (mixed 'Body Width' and 'Chest Width' columns) and was not used."
+  },
+  {
+    "id": "bella-canvas-4610",
+    "brand": "Bella+Canvas",
+    "style": "4610",
+    "name": "Unisex 7.5 oz Heavyweight Tee",
+    "aka": [
+      "BC4610"
+    ],
+    "garment": "tee",
+    "fit": "boxy relaxed",
+    "fabric": {
+      "content": "100% ring-spun cotton",
+      "weight_oz": 7.5,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "16 singles (bellacanvas.com). Athletic Heather is 90% ring-spun cotton, 10% polyester. SanMar describes it as '100% Airlume combed and ring spun cotton'. gsm not stated on the pages opened."
+    },
+    "construction": [
+      "double needle top stitched 7/8 inch neckband",
+      "drop shoulders",
+      "side-seamed",
+      "boxier, relaxed fit; unisex sizing",
+      "tear-away label (SanMar)"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Chest",
+        "method": "bellacanvas.com prints no method beside the chart; its Product Specifications page links to the SanMar-hosted spec sheets, which say: 'Measured across the chest one inch below armhole when laid flat.'",
+        "values": [
+          19.875,
+          20.875,
+          21.875,
+          23.875,
+          25.875,
+          27.875,
+          29.875,
+          31.875
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length at Back",
+        "method": "bellacanvas.com prints no method beside the chart; its Product Specifications page links to the SanMar-hosted spec sheets, which say: 'Measured from high point shoulder to finished hem at back.'",
+        "values": [
+          27,
+          28,
+          28.5,
+          29.5,
+          30.75,
+          32.25,
+          33.25,
+          34.25
+        ]
+      },
+      {
+        "key": "collar_height",
+        "label_on_source": "Double Needle Top Stitched 7/8 Neckband",
+        "method": "single value from the bellacanvas.com features line, same for every size; not a per-size chart row",
+        "values": [
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://www.bellacanvas.com/products/4610#size-chart",
+        "shows": "brand size chart XS-4XL, features (7/8 neckband), fabrication"
+      },
+      {
+        "url": "https://www.sanmar.com/p/64575/specSheetMeasurements",
+        "shows": "spec sheet with measuring method words, same chart, construction"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "This is Bella+Canvas's heavier streetwear tee. No sleeve length is published by the brand or SanMar (drop shoulder). SanMar's chart matches bellacanvas.com exactly."
+  },
+  {
+    "id": "next-level-3600",
+    "brand": "Next Level Apparel",
+    "style": "3600",
+    "name": "Cotton T-Shirt (Unisex Cotton Crew)",
+    "aka": [
+      "NL3600",
+      "N3600"
+    ],
+    "garment": "tee",
+    "fit": "regular (retail)",
+    "fabric": {
+      "content": "100% combed ring-spun cotton",
+      "weight_oz": 4.3,
+      "weight_gsm": 145,
+      "knit": "jersey",
+      "notes": "32 singles. Heather Gray 90% cotton / 10% polyester; Oatmeal 99% cotton / 1% polyester (30 singles). Fabric laundered for reduced shrinkage (Jiffy)."
+    },
+    "construction": [
+      "3/4 inch neckband with 1x1 rib (set-in crew collar)",
+      "self 3/8 inch shoulder to shoulder binding",
+      "side seamed",
+      "tear-away label",
+      "regular fit"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "CHEST",
+        "method": "'All measurements are measured flat.' (Next Level spec sheet); SanMar adds: 'Measured across the chest one inch below armhole when laid flat.'",
+        "values": [
+          17.5,
+          19,
+          20.5,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "BODY LENGTH FROM HPS",
+        "method": "from high point shoulder (HPS), measured flat",
+        "values": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Set in Sleeve Length",
+        "method": "set-in sleeve; row label on SanMar is 'Set in Sleeve Length'. SanMar's method line reads 'Measure from Center Back neck to shoulder point to sleeve hem.' but values this short cannot be from center back, so treat the method as not reliably stated. Not on the Next Level spec sheet.",
+        "values": [
+          7,
+          7.5,
+          8,
+          8.5,
+          9,
+          9.5,
+          10,
+          10.5,
+          11,
+          11.5
+        ]
+      },
+      {
+        "key": "collar_height",
+        "label_on_source": "3/4\" Neckband with 1x1 rib",
+        "method": "single value from the Next Level sell sheet, same for every size; not a per-size chart row",
+        "values": [
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75
+        ]
+      }
+    ],
+    "tolerance": "Jiffy and blankstyle: Body Length Tolerance 0.5, Chest Tolerance 0.5 (blankstyle also Body Width Tolerance 0.5). Next Level's sheet says only 'sizing chart is subject to change'.",
+    "sources": [
+      {
+        "url": "https://www.nextlevelapparel.com/cdn/shop/files/3600-WEBSITE-SPEC_e289f037-f085-4819-b229-eb662191ea49.pdf?v=9763116909218305737",
+        "shows": "brand measurement specification: chest and body length from HPS, XS-6XL, fabric, gsm"
+      },
+      {
+        "url": "https://www.nextlevelapparel.com/products/unisex-cotton-t-shirt-white",
+        "shows": "brand product page: fabric, fit, size range"
+      },
+      {
+        "url": "https://www.nextlevelapparel.com/cdn/shop/files/Sell_Sheet_-_3600_Cotton_T-Shirt_-_100_Cotton_Jersey.pdf?v=10838305896193274500",
+        "shows": "brand sell sheet: neckband, shoulder binding, side seams, label"
+      },
+      {
+        "url": "https://www.sanmar.com/p/11018/specSheetMeasurements",
+        "shows": "distributor spec sheet with set-in sleeve length and method words"
+      },
+      {
+        "url": "https://www.jiffy.com/nextlevel-3600.html",
+        "shows": "distributor chart, tolerances"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Chest and body length are the brand's; sleeve length is from distributor SanMar (Jiffy and blankstyle print the same sleeve numbers). 4XL-6XL are offered in select colors only."
+  },
+  {
+    "id": "next-level-6210",
+    "brand": "Next Level Apparel",
+    "style": "6210",
+    "name": "CVC T-Shirt (Unisex CVC Crew)",
+    "aka": [
+      "NL6210",
+      "N6210"
+    ],
+    "garment": "tee",
+    "fit": "regular (retail)",
+    "fabric": {
+      "content": "60% combed ring-spun cotton / 40% polyester",
+      "weight_oz": 4.3,
+      "weight_gsm": 145,
+      "knit": "CVC jersey",
+      "notes": "32 singles. SanMar describes it as 60/40 combed ring spun US cotton / recycled polyester."
+    },
+    "construction": [
+      "3/4 inch neckband with 1x1 rib (set-in crew collar)",
+      "self 3/8 inch shoulder to shoulder binding",
+      "side seamed",
+      "tear-away label",
+      "regular fit"
+    ],
+    "units": "in",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "CHEST",
+        "method": "'All measurements are measured flat.' (Next Level spec sheet); SanMar adds: 'Measured across the chest one inch below armhole when laid flat.'",
+        "values": [
+          17.5,
+          19,
+          20.5,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "BODY LENGTH FROM HPS",
+        "method": "from high point shoulder (HPS), measured flat",
+        "values": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Set in Sleeve Length",
+        "method": "set-in sleeve; row label on SanMar is 'Set in Sleeve Length'. SanMar's method line reads 'Measure from Center Back neck to shoulder point to sleeve hem.' but values this short cannot be from center back, so treat the method as not reliably stated. Not on the Next Level spec sheet.",
+        "values": [
+          7.125,
+          7.625,
+          8.125,
+          8.625,
+          9.125,
+          9.625,
+          10.125,
+          10.625,
+          11.125,
+          11.625
+        ]
+      },
+      {
+        "key": "collar_height",
+        "label_on_source": "3/4\" neckband with 1x1 rib",
+        "method": "single value from the Next Level sell sheet, same for every size; not a per-size chart row",
+        "values": [
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75
+        ]
+      }
+    ],
+    "tolerance": "blankstyle: Body Length Tolerance 0.5, Body Width Tolerance 0.5, Chest Tolerance 0.5. Next Level's sheet says only 'sizing chart is subject to change'.",
+    "sources": [
+      {
+        "url": "https://www.nextlevelapparel.com/cdn/shop/files/6210-WEBSITE-SPEC.pdf?v=4771795944700515648",
+        "shows": "brand measurement specification: chest and body length from HPS, XS-6XL, fabric, gsm"
+      },
+      {
+        "url": "https://www.nextlevelapparel.com/products/cvc-t-shirt",
+        "shows": "brand product page: fabric, fit, size range"
+      },
+      {
+        "url": "https://www.nextlevelapparel.com/cdn/shop/files/Sell_Sheet_-_6210_CVC_T-Shirt_-_CVC_Jersey.pdf?v=1866777977847427793",
+        "shows": "brand sell sheet: neckband, shoulder binding, side seams, label"
+      },
+      {
+        "url": "https://www.sanmar.com/p/11021/specSheetMeasurements",
+        "shows": "distributor spec sheet with set-in sleeve length and method words"
+      },
+      {
+        "url": "https://www.blankstyle.com/next-level-6210-mens-crew-cvc",
+        "shows": "tolerances, construction"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Chest and body length are the brand's; sleeve length is from distributor SanMar only. 4XL-6XL are offered in select colors only."
+  },
+  {
+    "id": "comfort-colors-1717",
+    "brand": "Comfort Colors",
+    "style": "1717",
+    "name": "Heavyweight Adult Tee (Garment-Dyed)",
+    "aka": [
+      "C1717",
+      "CC1717",
+      "COM1717"
+    ],
+    "garment": "tee",
+    "fit": "relaxed",
+    "fabric": {
+      "content": "100% ring spun US cotton",
+      "weight_oz": 6.1,
+      "weight_gsm": 207,
+      "knit": "jersey",
+      "notes": "Garment dyed, soft-washed, 20 singles, cotton threads; 'almost no shrinkage at home'. gsm figure is from blankstyle ('6.1 oz. (207g)')."
+    },
+    "construction": [
+      "topstitched, classic width, rib collar",
+      "shoulder to shoulder twill tape (twill-taped neck and shoulders)",
+      "relaxed fit, seamless (tubular) body",
+      "double-needle collar and bottom hems (SanMar)",
+      "signature twill label"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Width (in)",
+        "method": "not stated on comfortcolors.com; SanMar spec sheet (identical numbers): 'Measured across the chest one inch below armhole when laid flat.'",
+        "values": [
+          18.25,
+          20.25,
+          22,
+          24,
+          26,
+          27.75,
+          29.75
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Length (in)",
+        "method": "not stated on comfortcolors.com; SanMar spec sheet (identical numbers): 'Measured from high point shoulder to finished hem at back.'",
+        "values": [
+          26.625,
+          28,
+          29.375,
+          30.75,
+          31.625,
+          32.5,
+          33.5
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve center back (in)",
+        "method": "from center back; SanMar words it: 'Measure from Center Back neck to shoulder point to sleeve hem.'",
+        "values": [
+          16.25,
+          17.75,
+          19,
+          20.5,
+          21.75,
+          23.25,
+          24.625
+        ]
+      },
+      {
+        "key": "other",
+        "label_on_source": "Sleeve Length (blankstyle chart row)",
+        "method": "not stated; a second, short sleeve figure printed by blankstyle only, separate from the center-back sleeve length above; no 4XL value printed",
+        "values": [
+          8,
+          8.25,
+          9,
+          9.5,
+          9.75,
+          9.75,
+          null
+        ]
+      }
+    ],
+    "tolerance": "blankstyle: Body Length Tolerance +/- 1.25, Body Width Tolerance -/+ .75, Chest Tolerance +/- 1. comfortcolors.com prints no tolerance.",
+    "sources": [
+      {
+        "url": "https://www.comfortcolors.com/us/en/1717-heavyweight-adult-tee-en_us/",
+        "shows": "brand size chart S-4XL (width, length, sleeve center back), features, fit, weight"
+      },
+      {
+        "url": "https://www.sanmar.com/p/9671/specSheetMeasurements",
+        "shows": "distributor spec sheet with measuring method words; numbers match the brand exactly"
+      },
+      {
+        "url": "https://www.blankstyle.com/1717-comfort-colors-garment-dyed-heavyweight-t-shirt",
+        "shows": "gsm, 20 singles, tolerances, short sleeve length"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Brand and SanMar agree on every number. blankstyle also prints a separate 'Body Width' column (17 12 [garbled], 19.5, 21.25, 23, 25, 27, 29) that is narrower than its 'Chest Width (laid Flat)' column; it was not recorded because the first value is garbled and the measuring point is not stated."
+  },
+  {
+    "id": "port-company-pc54",
+    "brand": "Port & Company",
+    "style": "PC54",
+    "name": "Core Cotton Tee",
+    "aka": [
+      "PC54"
+    ],
+    "garment": "tee",
+    "fit": "classic",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": 5.4,
+      "weight_gsm": null,
+      "knit": null,
+      "notes": "Ash 98/2 cotton/polyester; Athletic Heather 90/10; other heathers, neons, S. Green, S. Orange 50/50. Natural is minimally processed undyed cotton. gsm and knit type are not stated on the page, so both are left null."
+    },
+    "construction": [
+      "tear-away label (transitioning from white to black tear-away labels)",
+      "classic fit (classic silhouette)"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Chest",
+        "method": "Measured across the chest one inch below armhole when laid flat.",
+        "values": [
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          31,
+          33
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length at Back",
+        "method": "Measured from high point shoulder to finished hem at back.",
+        "values": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          34.5,
+          35
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length from Center Back",
+        "method": "Measure from Center Back neck to shoulder point to sleeve hem.",
+        "values": [
+          16.75,
+          17.75,
+          18.75,
+          19.75,
+          20.75,
+          21.75,
+          22.75,
+          22.75,
+          22.75
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://www.sanmar.com/p/3985/specSheetMeasurements",
+        "shows": "spec sheet S-6XL: measurements with method words, fabric, label, fit"
+      }
+    ],
+    "confidence": "brand",
+    "notes": "Port & Company is SanMar's own house brand, so the SanMar spec sheet is the brand source. The page states no collar, taping, hem or side-seam details, so none are recorded. Sleeve length is printed as 22.75 for 4XL, 5XL and 6XL alike (as printed). The page lists no XS."
+  },
+  {
+    "id": "carhartt-k87",
+    "brand": "Carhartt",
+    "style": "K87",
+    "name": "Workwear Pocket Short Sleeve T-Shirt",
+    "aka": [
+      "CTK87",
+      "Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt"
+    ],
+    "garment": "tee",
+    "fit": "loose",
+    "fabric": {
+      "content": "100% cotton",
+      "weight_oz": 6.75,
+      "weight_gsm": null,
+      "knit": "jersey",
+      "notes": "Heather Grey 90/10 cotton/polyester; other heathers, Brite Lime, Brite Orange 60/40. gsm not stated on the page."
+    },
+    "construction": [
+      "rib knit crewneck",
+      "side-seamed construction minimizes twisting",
+      "left chest pocket with Carhartt label sewn on",
+      "tagless neck label",
+      "loose fit"
+    ],
+    "units": "in",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "measurements": [
+      {
+        "key": "body_width",
+        "label_on_source": "Chest",
+        "method": "Measured across the chest one inch below armhole when laid flat.",
+        "values": [
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          33
+        ]
+      },
+      {
+        "key": "body_length",
+        "label_on_source": "Body Length at Back",
+        "method": "Measured from high point shoulder to finished hem at back.",
+        "values": [
+          29.25,
+          29.75,
+          30.25,
+          31.25,
+          32.25,
+          33.25,
+          34.25
+        ]
+      },
+      {
+        "key": "sleeve_length",
+        "label_on_source": "Sleeve Length from Center Back",
+        "method": "Measure from Center Back neck to shoulder point to sleeve hem.",
+        "values": [
+          18.5,
+          20.5,
+          21.5,
+          22.5,
+          23.5,
+          24.5,
+          25.5
+        ]
+      },
+      {
+        "key": "other",
+        "label_on_source": "Pocket Height",
+        "method": "Measure from top to bottom at center.",
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "key": "other",
+        "label_on_source": "Pocket Width",
+        "method": "Measure from side to side at top edge.",
+        "values": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "tolerance": null,
+    "sources": [
+      {
+        "url": "https://www.sanmar.com/p/9550/specSheetMeasurements",
+        "shows": "distributor spec sheet (CTK87) S-4XL: measurements with method words, pocket size, fabric, construction"
+      }
+    ],
+    "confidence": "distributor",
+    "notes": "carhartt.com blocked automated access (HTTP 403), so no brand page was read. SanMar's chart covers regular sizes S-4XL only; tall sizes are a separate SanMar style and were not collected."
+  }
+]
