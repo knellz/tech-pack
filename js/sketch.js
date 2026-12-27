@@ -102,7 +102,7 @@
   function top(c, v, o, view) {
     var C = pos(v.chest, 22), L = pos(v.body_length, C * 1.34), SH = Math.min(pos(v.shoulder, C * 0.91), C + 4),
       SD = pos(v.shoulder_drop, 1.75), AH = pos(v.armhole, C * 0.48), NW = pos(v.neck_width, o.hood ? 8.5 : 7.5),
-      FD = pos(v.front_drop, 4), BD = pos(v.back_drop, 0.875), CH = o.hood ? 0 : pos(v.collar_h, 0.875),
+      FD = pos(v.front_drop, o.stand ? 3 : 4), BD = pos(v.back_drop, 0.875), CH = o.hood ? 0 : pos(v.collar_h, o.stand ? 2.75 : 0.875),
       RH = o.rib ? pos(v.hem_rib_h, 2.75) : 0, B = pos(v.bottom, o.rib ? C * 0.86 : C);
     var SL = pos(v.sleeve, v.sleeve_cb ? Math.max(v.sleeve_cb - SH / 2, 3) : (o.long ? 25 : 8.75));
     var SO = pos(v.sleeve_open, C * 0.35), BI = pos(v.bicep, C * 0.39), CW = pos(v.cuff_w, 3.75),
@@ -152,7 +152,7 @@
     d += 'L' + f(-B1[0]) + ' ' + f(B1[1]);
     if (CUH > 0) d += 'L' + f(-c1b[0]) + ' ' + f(c1b[1]) + 'L' + f(-c2b[0]) + ' ' + f(c2b[1]) + 'L' + f(-c2t[0]) + ' ' + f(c2t[1]) + 'L' + f(-c1t[0]) + ' ' + f(c1t[1]);
     d += 'L' + f(-T[0]) + ' ' + f(T[1]) + 'L' + f(-sp[0]) + ' ' + f(sp[1]) + 'L' + f(-hps[0]) + ' ' + f(hps[1]);
-    if (o.hood) {
+    if (o.hood || o.stand) {
       d += 'Q0 ' + f(BD * 1.2) + ' ' + f(hps[0]) + ' ' + f(hps[1]) + 'Z';
     } else {
       var yb = BD - CH, cy = 2 * yb - iR[1];
@@ -182,7 +182,17 @@
     }
 
     var front = view === 0;
-    if (!o.hood) {
+    /* standing collar (track jacket): a band that stands up from the neck seam and closes at center front */
+    var ts = P(Math.max(NW / 2 - 0.35, 0.5), -CH), ctY = Math.max(FD - CH, -CH + 0.8), ZL = pos(v.zip_len, 10);
+    if (o.stand && front) {
+      c.shape('M' + f(hps[0]) + ' 0L' + f(ts[0]) + ' ' + f(ts[1]) + 'Q' + f(ts[0]) + ' ' + f(ctY) + ' 0 ' + f(ctY) + 'Q' + f(-ts[0]) + ' ' + f(ctY) + ' ' + f(-ts[0]) + ' ' + f(ts[1]) +
+        'L' + f(-hps[0]) + ' 0Q' + f(-hps[0]) + ' ' + f(FD) + ' 0 ' + f(FD) + 'Q' + f(hps[0]) + ' ' + f(FD) + ' ' + f(hps[0]) + ' 0Z', 'gf', [ts, mir(ts), P(0, FD)]);
+      c.shape('M' + f(-ts[0]) + ' ' + f(ts[1]) + 'Q0 ' + f(-CH + 1.1) + ' ' + f(ts[0]) + ' ' + f(ts[1]) + 'Q' + f(ts[0]) + ' ' + f(ctY) + ' 0 ' + f(ctY) + 'Q' + f(-ts[0]) + ' ' + f(ctY) + ' ' + f(-ts[0]) + ' ' + f(ts[1]) + 'Z', 'gi');
+    }
+    if (o.stand && !front) {
+      c.shape('M' + f(-hps[0]) + ' 0L' + f(-ts[0]) + ' ' + f(ts[1]) + 'Q0 ' + f(-CH - 0.5) + ' ' + f(ts[0]) + ' ' + f(ts[1]) + 'L' + f(hps[0]) + ' 0Q0 ' + f(2 * BD) + ' ' + f(-hps[0]) + ' 0Z', 'gf', [ts, mir(ts), P(0, -CH - 0.25)]);
+    }
+    if (!o.hood && !o.stand) {
       if (front) {
         var fcy = ((FD - CH) - iR[1] * 0.25) / 0.75;
         c.shape('M' + f(-hps[0]) + ' 0C' + f(-hps[0]) + ' ' + f(FD * 4 / 3) + ' ' + f(hps[0]) + ' ' + f(FD * 4 / 3) + ' ' + f(hps[0]) + ' 0', 'gl', [P(0, FD)]);
@@ -216,8 +226,16 @@
       var pb = bodyBot;
       c.poly([P(-tw / 2, pb - ph), P(tw / 2, pb - ph), P(pw / 2, pb - ph * 0.45), P(pw / 2, pb), P(-pw / 2, pb), P(-pw / 2, pb - ph * 0.45)], 'gl', true);
     }
-    if (o.zip && front) {
-      c.line(P(-0.25, FD + 0.6), P(-0.25, L), 'gl'); c.line(P(0.25, FD + 0.6), P(0.25, L), 'gl');
+    var zTop = o.stand ? ctY : FD + 0.6, zEnd = o.qzip ? Math.min(zTop + ZL, bodyBot - 1) : L;
+    if ((o.zip || o.qzip) && front) {
+      c.line(P(-0.25, zTop), P(-0.25, zEnd), 'gl'); c.line(P(0.25, zTop), P(0.25, zEnd), 'gl');
+      if (o.qzip) c.line(P(-0.25, zEnd), P(0.25, zEnd), 'gl');
+      c.poly([P(-0.22, zTop + 0.5), P(0.22, zTop + 0.5), P(0.22, zTop + 1.5), P(-0.22, zTop + 1.5)], 'gi', true);
+    }
+    if (o.welt && front) {
+      var wy = bodyBot - 2.5;
+      c.line(P(C * 0.2, wy - 6), P(C * 0.29, wy), 'gl'); c.line(P(-C * 0.2, wy - 6), P(-C * 0.29, wy), 'gl');
+      c.line(P(C * 0.2 + 0.45, wy - 6), P(C * 0.29 + 0.45, wy), 'gs', true); c.line(P(-C * 0.2 - 0.45, wy - 6), P(-C * 0.29 - 0.45, wy), 'gs', true);
     }
 
     c.artOrigin = [0, front ? (o.hood ? FD + 1.2 : FD) : (o.hood ? hh * 0.8 : BD)];
@@ -235,13 +253,15 @@
         else { c.dim('sleeve_open', T, B1, -u * 1.4); c.dim('sleeve_hem', mir(T), mir(add(T, U, -SHM)), -u * 1.3, -1); }
         if (o.long) { var tb = Math.min(SL * 0.3, dy * 0.55 + 1.5), ba = add(sp, U, tb); c.dim('bicep', mir(ba), mir(add(ba, N, BI)), 0); }
         c.dim('armhole', mir(sp), mir(ua), 0);
-        c.dim('front_drop', P(0, 0), P(0, FD), 0, 1);
+        if (o.stand) { c.dim('front_drop', P(-NW * 0.28, 0), P(-NW * 0.28, FD), 0, -1); c.dim('zip_len', P(0.25, zTop), P(0.25, zEnd), -u * 2.4); }
+        else c.dim('front_drop', P(0, 0), P(0, FD), 0, 1);
         if (o.pocket) { c.dim('pocket_w', P(-pw / 2, bodyBot - u * 1.2), P(pw / 2, bodyBot - u * 1.2), 0); c.dim('pocket_h', P(0, bodyBot - ph), P(0, bodyBot), 0); }
         if (o.hood) { c.dim('hood_h', P(hw * 0.86, 0), P(hw * 0.86, -hh * 0.98), u * 1.6); c.dim('hood_w', P(-hw * 0.8, -hh * 0.5), P(hw * 0.8, -hh * 0.5), 0); }
       } else {
         c.dim('shoulder', mir(sp), sp, 0);
         c.dim('neck_width', mir(hps), hps, -u * 2.2);
-        if (!o.hood) { c.dim('back_drop', P(0, 0), P(0, BD), 0, 1); c.dim('collar_h', P(NW * 0.2, BD - CH), P(NW * 0.2, BD), 0, -1); }
+        if (o.stand) { c.dim('back_drop', P(0, 0), P(0, BD), 0, 1); c.dim('collar_h', P(NW * 0.2, -CH), P(NW * 0.2, 0), 0, -1); }
+        else if (!o.hood) { c.dim('back_drop', P(0, 0), P(0, BD), 0, 1); c.dim('collar_h', P(NW * 0.2, BD - CH), P(NW * 0.2, BD), 0, -1); }
         c.dim('shoulder_drop', P(sp[0], 0), sp, -u * 1.6, -1);
         if (c.codes.sleeve_cb) {
           var end = CUH > 0 ? add(T, U, CUH) : T;
@@ -281,6 +301,10 @@
     c.line(P(-W / 2 - 0.2, WB), P(W / 2 + 0.2, WB), 'gl');
     c.line(P(-W / 2, WB / 3), P(W / 2, WB / 3), 'gs', true); c.line(P(-W / 2, WB * 2 / 3), P(W / 2, WB * 2 / 3), 'gs', true);
     c.line(P(0, WB), P(0, cy), 'gl');
+    if (o.stripe) { /* side stripe: follows the outside of the leg, a little way in */
+      var sw = Math.min(1.3, LOw * 0.3), st = outer.slice(1).map(function (q) { return P(q[0] - sw, q[1]); }), stm = st.map(mir);
+      c.shape('M' + f(st[0][0]) + ' ' + f(st[0][1]) + spline(st), 'gl'); c.shape('M' + f(stm[0][0]) + ' ' + f(stm[0][1]) + spline(stm), 'gl');
+    }
     if (CU > 0) { c.line(P(cl, legBot), P(cr, legBot), 'gl'); c.line(P(-cl, legBot), P(-cr, legBot), 'gl'); }
     else { c.line(P(g + 0.05, yb - HM), P(g + LOw - 0.05, yb - HM), 'gs', true); c.line(P(-g - 0.05, yb - HM), P(-g - LOw + 0.05, yb - HM), 'gs', true); }
     if (view === 0) {
@@ -383,7 +407,8 @@
     tee: { long: false }, longsleeve: { long: true },
     hoodie: { long: true, rib: true, hood: true, pocket: true },
     ziphoodie: { long: true, rib: true, hood: true, pocket: true, zip: true },
-    crewneck: { long: true, rib: true }
+    crewneck: { long: true, rib: true },
+    trackjacket: { long: true, rib: true, stand: true }
   };
 
   /* codes: which letter each measurement carries (only rows switched on) */
@@ -397,8 +422,12 @@
   TP.sketch = function (pack, size, view, opt) {
     opt = opt || {};
     var g = pack.garment, v = TP.valsFor(pack, size), c = new Ctx(opt.dims === false ? {} : TP.codesFor(pack), opt.hi), o, k;
-    if (TOPS[g]) { o = {}; for (k in TOPS[g]) o[k] = TOPS[g][k]; top(c, v, o, view); }
-    else if (g === 'pants') bottoms(c, v, { openLeg: !!(pack.opts && pack.opts.openLeg) }, view);
+    if (TOPS[g]) {
+      o = {}; for (k in TOPS[g]) o[k] = TOPS[g][k];
+      if (g === 'trackjacket') { if (pack.opts && pack.opts.quarterZip) o.qzip = true; else { o.zip = true; o.welt = true; } }
+      top(c, v, o, view);
+    }
+    else if (g === 'pants' || g === 'trackpants') bottoms(c, v, { openLeg: !!(pack.opts && pack.opts.openLeg), stripe: g === 'trackpants' && !!(pack.opts && pack.opts.stripe) }, view);
     else if (g === 'shorts') bottoms(c, v, { shorts: true }, view);
     else if (g === 'cap') cap(c, v, pack.opts || {}, view);
     else if (g === 'beanie') beanie(c, v);

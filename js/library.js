@@ -17,7 +17,7 @@
     cuff_height_beanie: 'cuff_h', beanie_length: 'beanie_length', beanie_width: 'beanie_width',
     width: 'width', height: 'height'
   };
-  var ANCHOR = { tee: 'chest', longsleeve: 'chest', hoodie: 'chest', ziphoodie: 'chest', crewneck: 'chest', pants: 'waist', shorts: 'waist' };
+  var ANCHOR = { tee: 'chest', longsleeve: 'chest', hoodie: 'chest', ziphoodie: 'chest', crewneck: 'chest', trackjacket: 'chest', pants: 'waist', trackpants: 'waist', shorts: 'waist' };
 
   function firstNum(a) { for (var i = 0; i < a.length; i++) if (typeof a[i] === 'number') return a[i]; return null; }
   function midNum(a) { var b = a.filter(function (x) { return typeof x === 'number'; }); return b.length ? b[Math.floor(b.length / 2)] : null; }

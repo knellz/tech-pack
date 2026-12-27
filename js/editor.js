@@ -248,7 +248,7 @@
         }, function () { return { name: 'New color', code: '', note: '' }; }, '+ Color'));
     }
     function artPane() {
-      var isTop = ['tee', 'longsleeve', 'hoodie', 'ziphoodie', 'crewneck'].indexOf(pack.garment) >= 0;
+      var isTop = ['tee', 'longsleeve', 'hoodie', 'ziphoodie', 'crewneck', 'trackjacket'].indexOf(pack.garment) >= 0;
       var downLabel = isTop ? 'Down from the collar seam, ' : 'Down from the top, ';
       var views = G.views.length ? G.views.map(function (n, i) { return ['v' + i, n.charAt(0) + n.slice(1).toLowerCase()]; }) : [['v0', 'Front']];
       return [h('p', { class: 'note', style: 'margin:0 0 12px', text: 'Each print, patch or embroidery. The box shows on the drawing at its real size, so you can see how it sits on each size.' })].concat(
@@ -331,6 +331,8 @@
       }
       if (pack.garment === 'cap') out.push(h('div', { class: 'sec-head', style: 'margin-top:24px' }, h('h2', { text: 'Cap build' })), h('div', { style: 'height:12px' }), check('structured', 'Structured front (stands up by itself)'), check('flatVisor', 'Flat visor (not curved)'), check('mesh', 'Mesh back (trucker)'), check('fitted', 'Fitted or stretch back (no strap opening)'));
       if (pack.garment === 'pants') out.push(h('div', { class: 'sec-head', style: 'margin-top:24px' }, h('h2', { text: 'Leg' })), h('div', { style: 'height:12px' }), check('openLeg', 'Open leg with a hem (no ankle cuff)'));
+      if (pack.garment === 'trackpants') out.push(h('div', { class: 'sec-head', style: 'margin-top:24px' }, h('h2', { text: 'Leg' })), h('div', { style: 'height:12px' }), check('openLeg', 'Open leg with a hem (no ankle cuff)'), check('stripe', 'Stripe down the outside of each leg'));
+      if (pack.garment === 'trackjacket') out.push(h('div', { class: 'sec-head', style: 'margin-top:24px' }, h('h2', { text: 'Front' })), h('div', { style: 'height:12px' }), check('quarterZip', 'Quarter zip: the zipper stops at the chest. Off means a full zipper with side pockets.'));
       if (pack.source && pack.source.label) {
         out.push(h('div', { class: 'sec-head', style: 'margin-top:24px' }, h('h2', { text: 'Where the numbers came from' })),
           h('p', { class: 'note', text: 'Started from ' + pack.source.label + '. Rows marked BRAND NUMBER are the published size chart. Rows marked ESTIMATE are filled from a standard pattern because the brand does not publish them.' }),
@@ -340,6 +342,19 @@
     }
     function sendPane() {
       var linkBox = h('textarea', { class: 'in hide', readonly: true, style: 'min-height:90px;font-size:12px' });
+      var styleName = h('input', { class: 'in', maxlength: 80, 'aria-label': 'Name for this style', placeholder: 'ZARA HEAVY TEE' });
+      var styleMsg = h('p', { class: 'note', text: 'Everything in this pack is kept: sizes, stitching, materials, art and pictures. Saving again under the same name replaces the old one.' });
+      var styleBox = h('div', { class: 'detail hide', style: 'margin-top:16px' },
+        h('label', { class: 'fld' }, h('span', { text: 'Name it the way you will look for it' }), styleName),
+        h('div', { class: 'row-btns' }, h('button', { class: 'btn red', text: 'Save the style', onclick: function () {
+          var nm = styleName.value.replace(/\s+/g, ' ').trim();
+          if (!nm) { TP.toast('Give it a name first.', true); return; }
+          var res = TP.styles.save(pack, nm);
+          if (res === 'fail') { TP.toast('This phone would not store the style. Storage is full or blocked.', true); return; }
+          styleMsg.textContent = res === 'nopics' ? 'Saved as "' + nm.toUpperCase() + '", but without the pictures: this phone ran out of room for them.' : 'Saved as "' + nm.toUpperCase() + '". Find it under My styles on the home screen and when you start a pack.';
+          TP.toast(res === 'nopics' ? 'Style saved without its pictures.' : 'Style saved.', res === 'nopics');
+        } }), h('a', { class: 'btn', href: '#/mine', text: 'See my styles' })),
+        styleMsg);
       return [
         h('ul', { class: 'index' },
           h('li', null, h('a', { href: '#/sheet/' + pack.id }, h('span', { class: 'no', text: '01' }), h('span', { class: 't', text: 'Factory sheet' }), h('span', { class: 'd', text: 'The white printable pack. Print it or save it as a PDF to send to a factory.' }), h('span', { class: 'go', text: '>' }))),
@@ -358,9 +373,12 @@
             var c = TP.copy(pack); c.id = TP.uid(); c.name = (pack.name + ' COPY').slice(0, 80); c.created = new Date().toISOString();
             TP.store.save(c); TP.toast('Copy made.'); window.location.hash = '#/pack/' + c.id;
           } }, h('span', { class: 'no', text: '05' }), h('span', { class: 't', text: 'Duplicate' }), h('span', { class: 'd', text: 'Make a second pack from this one, to change without losing the original.' }), h('span', { class: 'go', text: '>' }))),
+          h('li', null, h('button', { onclick: function () { styleBox.className = 'detail'; styleName.value = pack.name; try { styleName.focus(); } catch (e) { } } },
+            h('span', { class: 'no', text: '06' }), h('span', { class: 't', text: 'Save as my style' }), h('span', { class: 'd', text: 'Keep this piece as a starting point you can always come back to. It shows up under My styles when you start a pack.' }), h('span', { class: 'go', text: '>' }))),
           h('li', null, h('button', { onclick: function () {
             if (window.confirm('Delete "' + pack.name + '" from this phone? This cannot be undone.')) { clearTimeout(saveT); TP.store.remove(pack.id); window.location.hash = '#/'; }
-          } }, h('span', { class: 'no', text: '06' }), h('span', { class: 't', text: 'Delete' }), h('span', { class: 'd', text: 'Remove this pack from this phone.' }), h('span', { class: 'go', text: '>' })))),
+          } }, h('span', { class: 'no', text: '07' }), h('span', { class: 't', text: 'Delete' }), h('span', { class: 'd', text: 'Remove this pack from this phone.' }), h('span', { class: 'go', text: '>' })))),
+        styleBox,
         linkBox
       ];
     }

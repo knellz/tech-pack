@@ -143,6 +143,49 @@
     }
   };
 
+  /* ---------- my styles: pieces saved to start new packs from, on this device only ---------- */
+  var SIDX = 'tp.styles.v1', SPRE = 'tp.style.';
+  TP.styles = {
+    list: function () {
+      var raw = lsGet(SIDX), a;
+      try { a = raw ? JSON.parse(raw) : []; } catch (e) { a = []; }
+      return Array.isArray(a) ? a : [];
+    },
+    get: function (id) {
+      var raw = lsGet(SPRE + id);
+      if (!raw) return null;
+      try { return JSON.parse(raw); } catch (e) { return null; }
+    },
+    /* Returns 'ok', 'nopics' (kept, but the pictures did not fit) or 'fail'. A style with the same name is replaced. */
+    save: function (pack, name) {
+      name = String(name || pack.name || 'My style').replace(/\s+/g, ' ').trim().slice(0, 80) || 'MY STYLE';
+      var list = TP.styles.list(), same = list.filter(function (x) { return String(x.name).toLowerCase() === name.toLowerCase(); })[0];
+      var id = same ? same.id : TP.uid(), c = TP.copy(pack), res = 'ok';
+      c.name = name;
+      if (!lsSet(SPRE + id, JSON.stringify(c))) {
+        delete mem[SPRE + id];
+        if (c.images && c.images.length) { c.images = []; res = lsSet(SPRE + id, JSON.stringify(c)) ? 'nopics' : 'fail'; } else res = 'fail';
+        if (res === 'fail') { delete mem[SPRE + id]; return res; }
+      }
+      list = list.filter(function (x) { return x.id !== id; });
+      list.unshift({ id: id, name: name, garment: c.garment, fit: c.fit || '', styleNo: c.styleNo || '', saved: new Date().toISOString() });
+      lsSet(SIDX, JSON.stringify(list));
+      return res;
+    },
+    remove: function (id) {
+      lsDel(SPRE + id);
+      lsSet(SIDX, JSON.stringify(TP.styles.list().filter(function (x) { return x.id !== id; })));
+    },
+    /* A fresh pack that starts as a copy of the saved style. */
+    toPack: function (id) {
+      var c = TP.styles.get(id);
+      if (!c || !Array.isArray(c.poms)) return null;
+      c.id = TP.uid(); c.created = new Date().toISOString(); c.updated = c.created;
+      c.status = 'Draft'; c.rev = '1'; c.date = TP.today();
+      return c;
+    }
+  };
+
   /* ---------- share: a pack packed into a link or a file ---------- */
   function b64urlEncode(str) {
     var utf8 = unescape(encodeURIComponent(str));

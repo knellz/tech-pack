@@ -138,6 +138,25 @@
     P('back_drop', 'Back neck drop', 0.125, 0, TOP_HOW.back_drop),
     P('collar_h', 'Collar height', 0.125, 0, TOP_HOW.collar_h)
   ];
+  var JACKET_POMS = [
+    P('body_length', 'Body length, with rib', 0.5, 1, TOP_HOW.body_length),
+    P('chest', 'Chest width', 0.5, 2, TOP_HOW.chest),
+    P('bottom', 'Bottom rib width', 0.5, 2, TOP_HOW.bottom),
+    P('shoulder', 'Shoulder width', 0.375, 1, TOP_HOW.shoulder),
+    P('shoulder_drop', 'Shoulder drop', 0.25, 0, TOP_HOW.shoulder_drop),
+    P('sleeve', 'Sleeve length, with cuff', 0.5, 0.5, TOP_HOW.sleeve),
+    P('sleeve_cb', 'Sleeve length from center back', 0.5, 1, TOP_HOW.sleeve_cb, true),
+    P('bicep', 'Sleeve width at bicep', 0.25, 0.375, TOP_HOW.bicep),
+    P('armhole', 'Armhole, straight', 0.375, 0.5, TOP_HOW.armhole),
+    P('cuff_w', 'Cuff width', 0.25, 0.125, TOP_HOW.cuff_w),
+    P('cuff_h', 'Cuff height', 0.125, 0, TOP_HOW.cuff_h),
+    P('hem_rib_h', 'Bottom rib height', 0.125, 0, TOP_HOW.hem_rib_h),
+    P('neck_width', 'Neck width', 0.25, 0.25, TOP_HOW.neck_width),
+    P('front_drop', 'Front neck drop', 0.25, 0.125, TOP_HOW.front_drop),
+    P('back_drop', 'Back neck drop', 0.125, 0, TOP_HOW.back_drop),
+    P('collar_h', 'Stand collar height', 0.125, 0, 'Height of the standing collar at center back, from its seam to its top edge.'),
+    P('zip_len', 'Zipper length', 0.25, 1, 'Along the zipper, from the top of the collar to where the zipper ends.')
+  ];
   var PANT_POMS = [
     P('waist', 'Waist, relaxed', 0.5, 1, BOT_HOW.waist),
     P('waist_ext', 'Waist, stretched', 0.5, 1, BOT_HOW.waist_ext),
@@ -152,6 +171,7 @@
     P('waistband_h', 'Waistband height', 0.125, 0, BOT_HOW.waistband_h),
     P('cuff_h', 'Ankle cuff height', 0.125, 0, BOT_HOW.cuff_h)
   ];
+  var TRACK_PANT_POMS = PANT_POMS.concat([P('hem_h', 'Leg hem', 0.125, 0, BOT_HOW.hem_h)]);
   var SHORT_POMS = [
     P('waist', 'Waist, relaxed', 0.5, 1, BOT_HOW.waist),
     P('waist_ext', 'Waist, stretched', 0.5, 1, BOT_HOW.waist_ext),
@@ -219,6 +239,20 @@
     seam('Ankle cuff or hem', '514', 10, 0.375, 'Rib cuff, or 406 coverstitch hem on open leg'),
     seam('Label attach', '301', 10, null, 'Center back waistband')
   ];
+  var JACKET_SEAMS = [
+    seam('Shoulder seams', '514', 10, 0.375, 'Tape shoulder to shoulder'),
+    seam('Sleeve set (armhole)', '514', 10, 0.375, ''),
+    seam('Side and sleeve seams', '514', 10, 0.375, ''),
+    seam('Cuff attach', '514', 10, 0.375, 'Rib or elastic cuff'),
+    seam('Bottom rib attach', '514', 10, 0.375, 'Rib or elastic hem'),
+    seam('Collar attach', '514', 10, 0.375, 'Standing collar, two layers'),
+    seam('Zipper set', '301', 10, 0.375, 'Topstitched both sides, with a facing'),
+    seam('Pocket welts', '301', 10, null, 'Bartack both ends of each pocket opening'),
+    seam('Stripe or piping', '301', 10, null, 'Only if the style has one. Stitched down both edges'),
+    seam('Label attach', '301', 10, null, 'Center back neck')
+  ];
+  var TRACK_PANT_SEAMS = PANT_SEAMS.concat([seam('Side stripe or piping', '301', 10, null, 'Only if the style has one. Stitched down both edges'),
+    seam('Ankle zipper', '301', 10, 0.375, 'Only on the zip ankle cut')]);
   var CAP_SEAMS = [
     seam('Panel joins', '301', 9, 0.25, 'Seams taped inside'),
     seam('Visor attach', '301', 9, 0.375, ''),
@@ -248,6 +282,12 @@
     bom('Waist elastic', '', '1.5 in'), bom('Drawcord', 'Flat or round cord, with tips', ''), bom('Eyelets', 'Metal or sewn', ''),
     bom('Pocket bag fabric', 'Self fabric or jersey', ''), bom('Sewing thread', 'Polyester, matched to the body', 'Tex 40'),
     bom('Waist label', '', ''), bom('Care label', '', ''), bom('Hang tag', '', ''), bom('Polybag', 'Clear, with size sticker', '')];
+  var JACKET_BOM = [bom('Body fabric', 'Polyester tricot (track fabric)', ''), bom('Rib (collar, cuffs, bottom)', '1x1 rib with spandex', ''),
+    bom('Zipper', 'Coil or molded plastic', ''), bom('Pocket bag fabric', 'Mesh or self fabric', ''), bom('Stripe tape or piping', 'Only if the style has one', ''),
+    bom('Sewing thread', 'Polyester, matched to the body', 'Tex 27'), bom('Neck label', '', ''), bom('Care label', '', ''), bom('Hang tag', '', ''), bom('Polybag', 'Clear, with size sticker', '')];
+  var TRACK_PANT_BOM = [bom('Body fabric', 'Polyester tricot (track fabric)', ''), bom('Waist elastic', '', '1.5 in'), bom('Drawcord', 'Flat or round cord, with tips', ''),
+    bom('Pocket bag fabric', 'Mesh or self fabric', ''), bom('Stripe tape or piping', 'Only if the style has one', ''), bom('Ankle zippers', 'Only on the zip ankle cut', ''),
+    bom('Sewing thread', 'Polyester, matched to the body', 'Tex 27'), bom('Waist label', '', ''), bom('Care label', '', ''), bom('Hang tag', '', ''), bom('Polybag', 'Clear, with size sticker', '')];
   var CAP_BOM = [bom('Crown fabric', '', ''), bom('Front panel backing', 'Buckram, for a structured front', ''),
     bom('Visor board', 'Plastic insert', ''), bom('Undervisor fabric', '', ''), bom('Sweatband', 'Cotton twill', ''),
     bom('Seam tape', '', ''), bom('Top button', 'Covered in self fabric', ''), bom('Closure', 'Plastic snap, strap or fitted', ''),
@@ -262,21 +302,27 @@
       fits: {
         'Classic': { body_length: 30, chest: 22, bottom: 22, shoulder: 20, shoulder_drop: 1.75, sleeve: 8.75, sleeve_open: 7.75, armhole: 10.5, neck_width: 7.5, front_drop: 4, back_drop: 0.875, collar_h: 0.875, sleeve_hem: 1, bottom_hem: 1 },
         'Boxy oversized': { body_length: 28.5, chest: 25, bottom: 25, shoulder: 23, shoulder_drop: 1.5, sleeve: 9.5, sleeve_open: 9, armhole: 11, neck_width: 7.5, front_drop: 3.5, back_drop: 0.75, collar_h: 1, sleeve_hem: 1, bottom_hem: 1 },
-        'Slim': { body_length: 29.5, chest: 20.5, bottom: 20, shoulder: 18.5, shoulder_drop: 1.75, sleeve: 8, sleeve_open: 7, armhole: 9.75, neck_width: 7.25, front_drop: 4.25, back_drop: 0.875, collar_h: 0.75, sleeve_hem: 0.75, bottom_hem: 0.875 }
+        'Slim': { body_length: 29.5, chest: 20.5, bottom: 20, shoulder: 18.5, shoulder_drop: 1.75, sleeve: 8, sleeve_open: 7, armhole: 9.75, neck_width: 7.25, front_drop: 4.25, back_drop: 0.875, collar_h: 0.75, sleeve_hem: 0.75, bottom_hem: 0.875 },
+        'Drop shoulder': { body_length: 30, chest: 23.5, bottom: 23.5, shoulder: 22.5, shoulder_drop: 2.25, sleeve: 8.5, sleeve_open: 8.5, armhole: 10.75, neck_width: 7.5, front_drop: 3.75, back_drop: 0.875, collar_h: 1, sleeve_hem: 1, bottom_hem: 1 },
+        'Heavy drop shoulder, cropped': { body_length: 26, chest: 26, bottom: 26, shoulder: 26.5, shoulder_drop: 3, sleeve: 7.5, sleeve_open: 9.5, armhole: 11.5, neck_width: 7.75, front_drop: 3.5, back_drop: 0.75, collar_h: 1.125, sleeve_hem: 1, bottom_hem: 1 },
+        'Streetwear long, elbow sleeve': { body_length: 32, chest: 25, bottom: 25, shoulder: 24, shoulder_drop: 2.5, sleeve: 12, sleeve_open: 9.5, armhole: 11.5, neck_width: 7.75, front_drop: 3.5, back_drop: 0.75, collar_h: 1.125, sleeve_hem: 1, bottom_hem: 1 }
       } },
     longsleeve: { name: 'Long sleeve tee', plural: 'Long sleeves', views: ['FRONT', 'BACK'], poms: LS_POMS, seams: TEE_SEAMS, bom: TEE_BOM, sizes: STD_SIZES, base: 'L',
       fits: {
         'Classic': { body_length: 30, chest: 22, bottom: 22, shoulder: 20, shoulder_drop: 1.75, sleeve: 25.5, bicep: 8.25, armhole: 10.5, cuff_w: 3.75, cuff_h: 2.5, neck_width: 7.5, front_drop: 4, back_drop: 0.875, collar_h: 0.875, bottom_hem: 1 },
-        'Boxy oversized': { body_length: 28.5, chest: 25, bottom: 25, shoulder: 23, shoulder_drop: 1.5, sleeve: 24.5, bicep: 9.5, armhole: 11, cuff_w: 4, cuff_h: 2.5, neck_width: 7.5, front_drop: 3.5, back_drop: 0.75, collar_h: 1, bottom_hem: 1 }
+        'Boxy oversized': { body_length: 28.5, chest: 25, bottom: 25, shoulder: 23, shoulder_drop: 1.5, sleeve: 24.5, bicep: 9.5, armhole: 11, cuff_w: 4, cuff_h: 2.5, neck_width: 7.5, front_drop: 3.5, back_drop: 0.75, collar_h: 1, bottom_hem: 1 },
+        'Drop shoulder': { body_length: 30, chest: 24, bottom: 24, shoulder: 23.5, shoulder_drop: 2.25, sleeve: 23.5, bicep: 9, armhole: 11, cuff_w: 3.75, cuff_h: 2.5, neck_width: 7.5, front_drop: 3.75, back_drop: 0.875, collar_h: 1, bottom_hem: 1 }
       } },
     hoodie: { name: 'Hoodie', plural: 'Hoodies', views: ['FRONT', 'BACK'], poms: HOOD_POMS, seams: FLEECE_SEAMS, bom: FLEECE_BOM, sizes: STD_SIZES, base: 'L',
       fits: {
         'Classic': { body_length: 28, chest: 24, bottom: 20.5, shoulder: 22, shoulder_drop: 1.75, sleeve: 25, bicep: 9.5, armhole: 11.5, cuff_w: 3.75, cuff_h: 2.75, hem_rib_h: 2.75, neck_width: 8.5, front_drop: 4, hood_h: 14, hood_w: 10.5, pocket_w: 14, pocket_h: 8.5 },
-        'Boxy oversized': { body_length: 27, chest: 27, bottom: 23, shoulder: 25.5, shoulder_drop: 1.5, sleeve: 23.5, bicep: 10.5, armhole: 12.5, cuff_w: 4.25, cuff_h: 3, hem_rib_h: 3, neck_width: 9, front_drop: 4, hood_h: 14.5, hood_w: 11, pocket_w: 15, pocket_h: 8.5 }
+        'Boxy oversized': { body_length: 27, chest: 27, bottom: 23, shoulder: 25.5, shoulder_drop: 1.5, sleeve: 23.5, bicep: 10.5, armhole: 12.5, cuff_w: 4.25, cuff_h: 3, hem_rib_h: 3, neck_width: 9, front_drop: 4, hood_h: 14.5, hood_w: 11, pocket_w: 15, pocket_h: 8.5 },
+        'Cropped boxy': { body_length: 24.5, chest: 27, bottom: 24, shoulder: 26, shoulder_drop: 1.5, sleeve: 23, bicep: 10.5, armhole: 12.5, cuff_w: 4.25, cuff_h: 3, hem_rib_h: 3, neck_width: 9, front_drop: 4, hood_h: 14.5, hood_w: 11, pocket_w: 14, pocket_h: 7.5 }
       } },
     ziphoodie: { name: 'Zip hoodie', plural: 'Zip hoodies', views: ['FRONT', 'BACK'], poms: HOOD_POMS, seams: FLEECE_SEAMS.concat([seam('Zipper set', '301', 10, 0.375, 'Full length, with a facing')]), bom: FLEECE_BOM.concat([bom('Zipper', 'Metal or coil, separating', '')]), sizes: STD_SIZES, base: 'L',
       fits: {
-        'Classic': { body_length: 28, chest: 24, bottom: 20.5, shoulder: 22, shoulder_drop: 1.75, sleeve: 25, bicep: 9.5, armhole: 11.5, cuff_w: 3.75, cuff_h: 2.75, hem_rib_h: 2.75, neck_width: 8.5, front_drop: 4, hood_h: 14, hood_w: 10.5, pocket_w: 14, pocket_h: 8.5 }
+        'Classic': { body_length: 28, chest: 24, bottom: 20.5, shoulder: 22, shoulder_drop: 1.75, sleeve: 25, bicep: 9.5, armhole: 11.5, cuff_w: 3.75, cuff_h: 2.75, hem_rib_h: 2.75, neck_width: 8.5, front_drop: 4, hood_h: 14, hood_w: 10.5, pocket_w: 14, pocket_h: 8.5 },
+        'Boxy oversized': { body_length: 27, chest: 27, bottom: 23, shoulder: 25.5, shoulder_drop: 1.5, sleeve: 23.5, bicep: 10.5, armhole: 12.5, cuff_w: 4.25, cuff_h: 3, hem_rib_h: 3, neck_width: 9, front_drop: 4, hood_h: 14.5, hood_w: 11, pocket_w: 15, pocket_h: 8.5 }
       } },
     crewneck: { name: 'Crewneck sweatshirt', plural: 'Crewnecks', views: ['FRONT', 'BACK'], poms: CREW_POMS, seams: FLEECE_SEAMS, bom: FLEECE_BOM, sizes: STD_SIZES, base: 'L',
       fits: {
@@ -286,7 +332,20 @@
     pants: { name: 'Sweatpants', plural: 'Pants', views: ['FRONT', 'BACK'], poms: PANT_POMS, seams: PANT_SEAMS, bom: PANT_BOM, sizes: STD_SIZES, base: 'L',
       fits: {
         'Jogger, cuffed': { waist: 16, waist_ext: 21, hip: 22.5, front_rise: 12.5, back_rise: 16, thigh: 13, knee: 9.5, leg_open: 4.75, inseam: 29, outseam: 40.5, waistband_h: 2, cuff_h: 2.5 },
-        'Straight, open leg': { waist: 16, waist_ext: 21, hip: 23, front_rise: 12.75, back_rise: 16.25, thigh: 13.5, knee: 10.5, leg_open: 8.5, inseam: 31, outseam: 42.75, waistband_h: 2, cuff_h: 0 }
+        'Straight, open leg': { waist: 16, waist_ext: 21, hip: 23, front_rise: 12.75, back_rise: 16.25, thigh: 13.5, knee: 10.5, leg_open: 8.5, inseam: 31, outseam: 42.75, waistband_h: 2, cuff_h: 0 },
+        'Baggy, wide leg': { waist: 16.5, waist_ext: 22, hip: 24.5, front_rise: 13.5, back_rise: 17, thigh: 15, knee: 12.5, leg_open: 11, inseam: 31, outseam: 43.5, waistband_h: 2, cuff_h: 0 },
+        'Stacked flare': { waist: 16, waist_ext: 21, hip: 22.5, front_rise: 12.5, back_rise: 16, thigh: 12.5, knee: 9, leg_open: 10.5, inseam: 35, outseam: 46.5, waistband_h: 2, cuff_h: 0 }
+      } },
+    trackjacket: { name: 'Track jacket', plural: 'Track jackets', views: ['FRONT', 'BACK'], poms: JACKET_POMS, seams: JACKET_SEAMS, bom: JACKET_BOM, sizes: STD_SIZES, base: 'L',
+      fits: {
+        'Full zip': { body_length: 27.5, chest: 23.5, bottom: 21, shoulder: 20.5, shoulder_drop: 1.75, sleeve: 26, bicep: 9, armhole: 11, cuff_w: 3.75, cuff_h: 2.5, hem_rib_h: 2.5, neck_width: 8, front_drop: 3, back_drop: 0.75, collar_h: 2.75, zip_len: 27.25 },
+        'Quarter zip': { body_length: 27.5, chest: 24, bottom: 21.5, shoulder: 21, shoulder_drop: 1.75, sleeve: 26, bicep: 9.25, armhole: 11.25, cuff_w: 3.75, cuff_h: 2.5, hem_rib_h: 2.5, neck_width: 8, front_drop: 3, back_drop: 0.75, collar_h: 3, zip_len: 10 }
+      } },
+    trackpants: { name: 'Track pants', plural: 'Track pants', views: ['FRONT', 'BACK'], poms: TRACK_PANT_POMS, seams: TRACK_PANT_SEAMS, bom: TRACK_PANT_BOM, sizes: STD_SIZES, base: 'L',
+      fits: {
+        'Straight, open hem': { waist: 16, waist_ext: 21, hip: 22.5, front_rise: 12.5, back_rise: 16, thigh: 13, knee: 10, leg_open: 8, inseam: 31, outseam: 42.5, waistband_h: 1.75, cuff_h: 0, hem_h: 1 },
+        'Tapered, zip ankle': { waist: 16, waist_ext: 21, hip: 22.5, front_rise: 12.5, back_rise: 16, thigh: 12.75, knee: 9.25, leg_open: 6, inseam: 30, outseam: 41.5, waistband_h: 1.75, cuff_h: 0, hem_h: 0.75 },
+        'Baggy, wide leg': { waist: 16.5, waist_ext: 22, hip: 24, front_rise: 13.25, back_rise: 16.75, thigh: 14.5, knee: 12, leg_open: 10.5, inseam: 31.5, outseam: 43.75, waistband_h: 1.75, cuff_h: 0, hem_h: 1 }
       } },
     shorts: { name: 'Shorts', plural: 'Shorts', views: ['FRONT', 'BACK'], poms: SHORT_POMS, seams: PANT_SEAMS, bom: PANT_BOM, sizes: STD_SIZES, base: 'L',
       fits: {
@@ -310,7 +369,56 @@
       } },
     custom: { name: 'Something else', plural: 'Other', views: [], poms: [], seams: [seam('Main seams', '514', 10, 0.375, '')], bom: [bom('Main fabric', '', ''), bom('Sewing thread', '', ''), bom('Label', '', '')], sizes: ['S', 'M', 'L', 'XL'], base: 'L', fits: { 'Blank': {} } }
   };
-  TP.GARMENT_ORDER = ['tee', 'longsleeve', 'hoodie', 'ziphoodie', 'crewneck', 'pants', 'shorts', 'cap', 'beanie', 'bandana', 'custom'];
+  TP.GARMENT_ORDER = ['tee', 'longsleeve', 'hoodie', 'ziphoodie', 'crewneck', 'trackjacket', 'pants', 'trackpants', 'shorts', 'cap', 'beanie', 'bandana', 'custom'];
+
+  /* The menu a new pack starts from: kind of clothing first, then the style inside it.
+     g = which garment it builds, fit = which starter cut, d = one line on what makes it different. */
+  function S(n, g, fit, d) { return { n: n, g: g, fit: fit, d: d || '' }; }
+  TP.TYPES = [
+    { id: 'tee', name: 'T-shirt', styles: [
+      S('Classic tee', 'tee', 'Classic', 'Seam sits on the shoulder. Sleeve ends mid bicep.'),
+      S('Drop shoulder tee', 'tee', 'Drop shoulder', 'Seam sits just past the shoulder. Roomier body.'),
+      S('Heavy drop shoulder, cropped', 'tee', 'Heavy drop shoulder, cropped', 'Seam falls well down the arm. Wide, short, boxy body.'),
+      S('Streetwear long, elbow sleeve', 'tee', 'Streetwear long, elbow sleeve', 'Long body. Sleeves run down toward the elbow.'),
+      S('Boxy oversized tee', 'tee', 'Boxy oversized', 'Wide and a little short. Regular sleeve.'),
+      S('Slim tee', 'tee', 'Slim', 'Closer to the body all round.')] },
+    { id: 'longsleeve', name: 'Long sleeve shirt', styles: [
+      S('Classic long sleeve', 'longsleeve', 'Classic', 'Seam on the shoulder, rib cuff.'),
+      S('Drop shoulder long sleeve', 'longsleeve', 'Drop shoulder', 'Seam past the shoulder. Roomier body.'),
+      S('Boxy oversized long sleeve', 'longsleeve', 'Boxy oversized', 'Wide and a little short.')] },
+    { id: 'hoodie', name: 'Hoodie', styles: [
+      S('Pullover hoodie', 'hoodie', 'Classic', 'No zipper. Pouch pocket.'),
+      S('Pullover, boxy oversized', 'hoodie', 'Boxy oversized', 'Wide body, dropped shoulder.'),
+      S('Pullover, cropped boxy', 'hoodie', 'Cropped boxy', 'Wide body that stops at the waist.'),
+      S('Zip hoodie', 'ziphoodie', 'Classic', 'Zipper down the whole front.'),
+      S('Zip hoodie, boxy oversized', 'ziphoodie', 'Boxy oversized', 'Full zipper, wide body.')] },
+    { id: 'crewneck', name: 'Crewneck', styles: [
+      S('Classic crewneck', 'crewneck', 'Classic', 'Fleece sweatshirt, rib collar.'),
+      S('Boxy oversized crewneck', 'crewneck', 'Boxy oversized', 'Wide body, dropped shoulder.')] },
+    { id: 'trackjacket', name: 'Track jacket', styles: [
+      S('Full zip track jacket', 'trackjacket', 'Full zip', 'Stand collar. Zipper from collar to hem.'),
+      S('Quarter zip track jacket', 'trackjacket', 'Quarter zip', 'Stand collar. Zipper stops at the chest. Pulls on.')] },
+    { id: 'sweatpants', name: 'Sweatpants', styles: [
+      S('Jogger, cuffed', 'pants', 'Jogger, cuffed', 'Tapered leg, rib cuff at the ankle.'),
+      S('Straight, open leg', 'pants', 'Straight, open leg', 'Straight leg with a hem. No cuff.'),
+      S('Baggy, wide leg', 'pants', 'Baggy, wide leg', 'Loose through the thigh, wide at the bottom.'),
+      S('Stacked flare', 'pants', 'Stacked flare', 'Slim thigh, extra long leg that opens out and stacks on the shoe.')] },
+    { id: 'trackpants', name: 'Track pants', styles: [
+      S('Straight, open hem', 'trackpants', 'Straight, open hem', 'Straight leg, side stripe, hemmed bottom.'),
+      S('Tapered, zip ankle', 'trackpants', 'Tapered, zip ankle', 'Narrow at the ankle, with a zipper to get over the shoe.'),
+      S('Baggy, wide leg', 'trackpants', 'Baggy, wide leg', 'Loose all the way down.')] },
+    { id: 'shorts', name: 'Shorts', styles: [S('Fleece shorts', 'shorts', 'Classic', 'Elastic waist, hemmed leg.')] },
+    { id: 'hat', name: 'Hat', styles: [
+      S('Snapback, high crown', 'cap', 'Snapback, high crown', 'Flat visor, stiff front.'),
+      S('Dad hat, low crown', 'cap', 'Dad hat, low crown', 'Curved visor, soft front.'),
+      S('Trucker, mid crown', 'cap', 'Trucker, mid crown', 'Mesh back.'),
+      S('Beanie, cuffed', 'beanie', 'Cuffed', 'Knit, folded cuff.'),
+      S('Beanie, short', 'beanie', 'Short, no cuff', 'Knit, no cuff.')] },
+    { id: 'bandana', name: 'Bandana', styles: [
+      S('Bandana, 22 inch', 'bandana', 'Standard 22 inch', 'The usual square.'),
+      S('Bandana, 27 inch', 'bandana', 'Large 27 inch', 'Oversized square.')] },
+    { id: 'custom', name: 'Something else', styles: [S('Something else', 'custom', 'Blank', 'No drawing. You add your own rows and pictures.')] }
+  ];
 
   TP.pomDefs = function (garment) {
     var g = TP.GARMENTS[garment] || TP.GARMENTS.custom, o = {}, i;
@@ -355,7 +463,15 @@
       } else if (fit && d.opt) { row.on = false; }
       pack.poms.push(row);
     }
-    if (garment === 'pants' && fit && fit.cuff_h === 0) pack.opts.openLeg = true;
+    if ((garment === 'pants' || garment === 'trackpants') && fit && fit.cuff_h === 0) pack.opts.openLeg = true;
+    if (garment === 'trackpants') pack.opts.stripe = true;
+    if (garment === 'trackjacket') {
+      pack.opts.quarterZip = fitName === 'Quarter zip';
+      if (pack.opts.quarterZip) for (i = 0; i < pack.poms.length; i++) if (pack.poms[i].k === 'zip_len') { /* a short zipper barely grows with size */
+        pack.poms[i].g = 0.25;
+        for (j = 0; j < sizes.length; j++) pack.poms[i].vals[sizes[j]] = Math.round((fit.zip_len + 0.25 * (j - bi)) * 1000) / 1000;
+      }
+    }
     if (garment === 'cap') { pack.opts.structured = fitName !== 'Dad hat, low crown'; pack.opts.flatVisor = fitName === 'Snapback, high crown'; pack.opts.mesh = fitName === 'Trucker, mid crown'; }
     return pack;
   };
