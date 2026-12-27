@@ -246,6 +246,9 @@ svg.flat .dx { opacity: 0.55; }
 svg.flat .db { fill: var(--red); stroke: none; }
 svg.flat .dt { fill: #fff; font-family: var(--mono); font-weight: 700; stroke: none; }
 svg.flat .dim { cursor: pointer; }
+/* on screen the outline keeps one weight however small the drawing gets */
+.board-art svg.flat .gm * { vector-effect: non-scaling-stroke; stroke-width: 1.5px; }
+.board-art svg.flat .gd .dl { vector-effect: non-scaling-stroke; stroke-width: 1px; }
 svg.flat .dim.on .db { fill: var(--ink); }
 svg.flat .dim.on .dt { fill: var(--bg); }
 svg.flat .dim.on .dl { stroke: var(--ink); }
