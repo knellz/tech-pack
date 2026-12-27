@@ -31,12 +31,12 @@
       h('div', { class: 'sec', style: 'margin-top:0' },
         h('div', { class: 'sec-head' }, h('h2', { text: 'Start a pack' })),
         h('ul', { class: 'index' },
-          indexRow('01', 'Pull a blank', 'Pick a brand and style number. Its published size chart loads in, ready to change.', '#/library'),
-          indexRow('02', 'Read a neck tag', 'Take a picture of the tag. The app reads it and finds the shirt.', '#/library/tag'),
-          indexRow('03', 'Pick a garment', 'T-shirt, hoodie, track jacket, sweatpants, track pants and more. Pick the kind, then the style. Starter sizes load in.', '#/new/template'),
-          indexRow('04', 'From scratch', 'Same picker, empty sheet. You name every size yourself.', '#/new/scratch'),
+          indexRow('01', 'Pull a blank', 'Pick the garment, then the brand and style number. Its published size chart loads in, ready to change.', '#/library'),
+          indexRow('02', 'Read a neck tag', 'Pick the garment, then take a picture of its tag. The app reads it and finds the blank.', '#/tag'),
+          indexRow('03', 'Starter style', 'Pick the garment, then the style. A standard cut with starter sizes loads in.', '#/new/template'),
+          indexRow('04', 'From scratch', 'Pick the garment, then the style. An empty sheet: you name every size yourself.', '#/new/scratch'),
           indexRow('05', 'My styles', styles.length ? styles.length + (styles.length === 1 ? ' piece' : ' pieces') + ' you saved. Start a new pack from one.' : 'Pieces you build and keep, to start from again. Save one from SEND inside any pack.', '#/mine'),
-          indexRow('06', 'Upload a size chart', 'Paste a table or load a spreadsheet file. Also loads a saved pack file.', '#/import'),
+          indexRow('06', 'Upload a size chart', 'Pick the garment, then paste a table or load a spreadsheet file. Also loads a saved pack file.', '#/import'),
           indexRow('07', 'Photo guide', 'Which pictures to take, and how, so measuring from photos comes out right.', '#/guide'))),
       h('div', { class: 'sec' },
         h('div', { class: 'sec-head' }, h('h2', { text: 'Your packs' }), h('span', { class: 'count', text: packs.length + ' on this phone' })),
@@ -50,12 +50,45 @@
     barMid.textContent = '';
   }
 
+  /* ---------- the garment page: every way of starting opens this first ---------- */
+  function typeGars(t) { var a = []; t.styles.forEach(function (st) { if (a.indexOf(st.g) < 0) a.push(st.g); }); return a; }
+  function blankCount(gars) { var n = 0, i; for (i = 0; i < TP.BLANKS.length; i++) if (!gars || gars.indexOf(TP.BLANKS[i].garment) >= 0) n++; return n; }
+  /* o: bar, crumbs, title, lede, sub(type), href(type), skip(type), first [li], last [li], after [nodes] */
+  function pickType(o) {
+    var tiles = (o.first || []).slice(), n = 0;
+    TP.TYPES.forEach(function (t) {
+      if (o.skip && o.skip(t)) return;
+      var p = TP.newPack(t.styles[0].g, t.styles[0].fit), r = TP.sketch(p, p.baseSize, 0, { dims: false });
+      n++;
+      tiles.push(h('li', null, tile(two(n), t.name, o.sub ? o.sub(t) : '', r ? r.svg : '', o.href(t))));
+    });
+    (o.last || []).forEach(function (li) { tiles.push(li); });
+    barMid.textContent = o.bar || '';
+    TP.clear(root);
+    TP.add(root, page(crumbs(o.crumbs), h('h1', { class: 'h-lg', text: o.title }), h('p', { class: 'lede', text: o.lede }), h('ul', { class: 'tiles' }, tiles), o.after || null));
+  }
+
   /* ---------- library ---------- */
-  function library(mode) {
-    var q = '', gar = '', open = '', tagMsg = '';
+  function library(mode, typeId) {
+    var tagMode = mode === 'tag', base0 = tagMode ? '#/tag' : '#/library';
+    var type = typeId && typeId !== 'all' ? typeById(typeId) : null;
+    if (!type && typeId !== 'all') {
+      pickType({
+        bar: tagMode ? 'Neck tag' : 'Library',
+        crumbs: [['Home', '#/'], [tagMode ? 'Read a neck tag' : 'Pull a blank']],
+        title: tagMode ? 'What is the tag on' : 'What are you pulling',
+        lede: tagMode ? 'Pick the garment you are about to take a picture of. The tag reader comes next.' : 'Pick the garment first. Every brand blank of that kind comes next.',
+        skip: function (t) { return t.id === 'custom'; },
+        sub: function (t) { var c = blankCount(typeGars(t)); return c ? c + (c === 1 ? ' blank' : ' blanks') : 'No brand blanks yet'; },
+        href: function (t) { return base0 + '/' + t.id; },
+        last: [h('li', null, tile('', 'All of them', 'Every blank in one list (' + TP.BLANKS.length + '). For when you only know the style number.', '', base0 + '/all', String(TP.BLANKS.length)))]
+      });
+      return;
+    }
+    var gars = type ? typeGars(type) : null;
+    function inType(g) { return !gars || gars.indexOf(g) >= 0; }
+    var q = '', open = '', tagMsg = '';
     var list = h('div'), search = h('input', { class: 'in', type: 'search', placeholder: 'Gildan 5000, 1801, Beefy, hoodie', 'aria-label': 'Search brand or style number', oninput: function () { q = search.value; open = ''; render(); } });
-    var gSel = h('select', { class: 'in', 'aria-label': 'Kind of garment', onchange: function () { gar = gSel.value; render(); } },
-      h('option', { value: '', text: 'Everything' }), TP.GARMENT_ORDER.filter(function (k) { return k !== 'custom' && TP.BLANKS.some(function (b) { return b.garment === k; }); }).map(function (k) { return h('option', { value: k, text: TP.GARMENTS[k].plural }); }));
     var tagIn = h('input', { type: 'file', accept: 'image/*', capture: 'environment', class: 'hide', onchange: function () { if (tagIn.files && tagIn.files[0]) readTag(tagIn.files[0]); } });
     var tagBox = h('div');
 
@@ -84,10 +117,10 @@
     }
     function render() {
       TP.clear(list);
-      var hits = TP.findBlanks(q, gar), last = '';
+      var hits = TP.findBlanks(q, '').filter(function (b) { return inType(b.garment); }), last = '';
       var words = String(q || '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
       var own = TP.styles.list().filter(function (s) {
-        if (gar && s.garment !== gar) return false;
+        if (!inType(s.garment)) return false;
         var hay = (s.name + ' ' + s.styleNo + ' ' + s.fit + ' ' + (TP.GARMENTS[s.garment] || {}).name + ' my style').toLowerCase();
         return words.every(function (w) { return hay.indexOf(w) >= 0; });
       });
@@ -103,7 +136,12 @@
       if (!TP.BLANKS.length) { TP.add(list, h('p', { class: 'empty', text: 'The library has not loaded. Check the connection and reload.' })); return; }
       if (!hits.length && own.length) return;
       if (!hits.length) {
-        TP.add(list, h('p', { class: 'empty', text: 'Nothing in the library matches "' + q + '". Ask for that brand and style number to be added. Until then, start from a basic template and type the brand\'s numbers in.' }));
+        var kind = type ? type.name.toLowerCase() : 'blank';
+        TP.add(list, h('p', { class: 'empty', text: q ? 'No ' + kind + ' in the library matches "' + q + '". Ask for that brand and style number to be added. Until then, start from a starter style and type the brand\'s numbers in.'
+          : 'No brand blanks for a ' + kind + ' are in the library yet. Start from a starter style instead and change the numbers.' }));
+        TP.add(list, h('div', { class: 'row-btns' },
+          type ? h('a', { class: 'btn red', href: '#/new/template/' + type.id, text: 'Starter ' + type.name.toLowerCase() + ' styles' }) : null,
+          type ? h('a', { class: 'btn', href: base0 + '/all', text: 'Look in all blanks' }) : null));
         return;
       }
       var ul = h('ul', { class: 'lib' });
@@ -129,6 +167,8 @@
       TP.add(tagBox, h('div', { class: 'detail' }, h('img', { src: url, alt: 'Your tag photo', style: 'max-width:100%;max-height:260px;display:block;margin-bottom:10px' }), msg, typed));
       TP.readText(file).then(function (text) {
         var m = TP.matchTag(text), words = String(text || '').replace(/\s+/g, ' ').trim().slice(0, 140);
+        var found = m.exact ? [m.exact] : (m.best || []);
+        if (gars && found.length && !found.some(function (b) { return inType(b.garment); })) gars = null; /* the tag is from another kind of garment: do not hide it */
         if (m.exact) { msg.textContent = 'The tag reads: "' + words + '". That matches ' + m.exact.brand + ' ' + m.exact.style + '.'; search.value = q = m.exact.brand + ' ' + m.exact.style; open = m.exact.id; }
         else if (m.best && m.best.length) { msg.textContent = 'The tag reads: "' + words + '". Closest match: ' + m.best.map(function (b) { return b.brand + ' ' + b.style; }).join(' or ') + '. Check it against the list below.'; search.value = q = m.best.length === 1 ? m.best[0].brand + ' ' + m.best[0].style : m.best[0].brand; open = m.best.length === 1 ? m.best[0].id : ''; }
         else if (m.brands.length) { msg.textContent = 'The tag reads: "' + words + '". Brand found: ' + m.brands.join(', ') + '. Tags rarely print the style number, so pick the style from the list below.'; search.value = q = m.brands[0]; open = ''; }
@@ -139,18 +179,19 @@
       });
     }
 
+    var nBl = blankCount(gars), tName = type ? type.name : 'All blanks';
     TP.clear(root);
     TP.add(root, page(
-      h('div', { class: 'kicker', text: 'Brand blanks' }),
-      h('h1', { class: 'h-lg', text: 'Pull a blank' }),
-      h('p', { class: 'lede', text: TP.BLANKS.length + ' blank styles with the size charts their brands publish. Search a brand, a style number or a kind of garment, open it, and load it into a pack you can change.' }),
-      h('div', { class: 'row-btns' }, tagIn, h('button', { class: 'btn', text: 'Read a neck tag', onclick: function () { tagIn.click(); } })),
+      crumbs([['Home', '#/'], [tagMode ? 'Read a neck tag' : 'Pull a blank', base0], [tName]]),
+      h('h1', { class: 'h-lg', text: tagMode ? (type ? type.name + ' tag' : 'Neck tag') : (type ? type.name + ' blanks' : 'All blanks') }),
+      h('p', { class: 'lede', text: tagMode ? 'Take a sharp, straight-on picture of the tag in good light. The app reads it on this phone and finds the blank. The picture is not uploaded.'
+        : nBl + (nBl === 1 ? ' blank' : ' blanks') + ' with the size charts their brands publish. Search a brand or a style number, open one, and load it into a pack you can change.' }),
+      h('div', { class: 'row-btns' }, tagIn, h('button', { class: tagMode ? 'btn red' : 'btn', text: tagMode ? 'Take the picture of the tag' : 'Read a neck tag instead', onclick: function () { tagIn.click(); } })),
       tagBox,
-      h('div', { class: 'lib-tools' }, search, gSel),
+      h('div', { class: 'lib-tools' }, search),
       list));
-    barMid.textContent = 'Library';
+    barMid.textContent = tagMode ? 'Neck tag' : 'Library';
     render();
-    if (mode === 'tag') TP.add(tagBox, h('p', { class: 'warn', text: 'Tap READ A NECK TAG, then take a sharp, straight-on picture of the tag in good light. The picture stays on this phone.' }));
   }
 
   /* On-device text reading. The reader is loaded only when someone asks for it. */
@@ -188,8 +229,8 @@
     });
     return packs.map(function (p, i) { var r = rs[i] ? TP.sketch(p, p.baseSize, 0, { dims: false, box: box, u: u }) : null; return r ? r.svg : ''; });
   }
-  function tile(no, title, desc, svg, action) {
-    var inner = [svg ? h('span', { class: 'th board-art', svg: svg }) : h('span', { class: 'th none', text: '+' }),
+  function tile(no, title, desc, svg, action, mark) {
+    var inner = [svg ? h('span', { class: 'th board-art', svg: svg }) : h('span', { class: 'th none', text: mark || '+' }),
       h('span', { class: 'tx' }, h('span', { class: 'no', text: no }), h('span', { class: 't', text: title }), desc ? h('span', { class: 'd', text: desc }) : null)];
     return typeof action === 'string' ? h('a', { class: 'tile', href: action }, inner) : h('button', { class: 'tile', onclick: action }, inner);
   }
@@ -208,18 +249,17 @@
 
     /* step 1: what kind of clothing */
     if (!type) {
-      var mine = TP.styles.list(), tiles = [], firstMine = mine.length ? TP.styles.get(mine[0].id) : null, mr = null;
+      var mine = TP.styles.list(), firstMine = mine.length ? TP.styles.get(mine[0].id) : null, mr = null;
       if (firstMine) { try { mr = TP.sketch(firstMine, firstMine.baseSize, 0, { dims: false }); } catch (e) { mr = null; } }
-      if (mine.length) tiles.push(h('li', null, tile('00', 'My styles', mine.length + (mine.length === 1 ? ' piece you saved' : ' pieces you saved'), mr ? mr.svg : '', '#/mine')));
-      TP.TYPES.forEach(function (t, i) {
-        var p = TP.newPack(t.styles[0].g, t.styles[0].fit), r = TP.sketch(p, p.baseSize, 0, { dims: false });
-        tiles.push(h('li', null, tile(two(i + 1), t.name, t.styles.length > 1 ? t.styles.length + ' styles' : '', r ? r.svg : '', base0 + '/' + t.id)));
+      pickType({
+        bar: scratch ? 'New' : 'New pack',
+        crumbs: [['Home', '#/'], [scratch ? 'From scratch' : 'Starter style']],
+        title: 'What are you making',
+        lede: scratch ? 'Pick the garment, then the style. You get an empty sheet and fill in every number yourself.' : 'Pick the garment first. The styles inside it come next.',
+        sub: function (t) { return t.styles.length > 1 ? t.styles.length + ' styles' : ''; },
+        href: function (t) { return base0 + '/' + t.id; },
+        first: mine.length ? [h('li', null, tile('', 'My styles', mine.length + (mine.length === 1 ? ' piece you saved' : ' pieces you saved'), mr ? mr.svg : '', '#/mine'))] : []
       });
-      TP.add(root, page(
-        crumbs([['Home', '#/'], [scratch ? 'From scratch' : 'New pack']]),
-        h('h1', { class: 'h-lg', text: 'What are you making' }),
-        h('p', { class: 'lede', text: scratch ? 'Pick the kind of clothing, then the style. You get an empty sheet and fill in every number yourself.' : 'Pick the kind of clothing first. The styles inside it come next.' }),
-        h('ul', { class: 'tiles' }, tiles)));
       return;
     }
 
@@ -228,7 +268,7 @@
     if (!(si >= 0 && si < type.styles.length)) {
       var svgs = thumbs(type.styles);
       TP.add(root, page(
-        crumbs([['Home', '#/'], [scratch ? 'From scratch' : 'New pack', base0], [type.name]]),
+        crumbs([['Home', '#/'], [scratch ? 'From scratch' : 'Starter style', base0], [type.name]]),
         h('h1', { class: 'h-lg', text: 'Which ' + type.name.toLowerCase() }),
         h('p', { class: 'lede', text: 'The drawings share one scale, so what looks wider or longer here really is.' + (scratch ? ' Your sheet starts empty: the style only sets the drawing and the list of measuring points.' : '') }),
         h('ul', { class: 'tiles' }, type.styles.map(function (st, i) { return h('li', null, tile(two(i + 1), st.n, st.d, svgs[i], base0 + '/' + type.id + '/' + i)); })),
@@ -270,7 +310,7 @@
       ]);
     }
     TP.add(root, page(
-      crumbs([['Home', '#/'], [scratch ? 'From scratch' : 'New pack', base0]].concat(type.styles.length > 1 ? [[type.name, base0 + '/' + type.id]] : []).concat([[st.n]])),
+      crumbs([['Home', '#/'], [scratch ? 'From scratch' : 'Starter style', base0]].concat(type.styles.length > 1 ? [[type.name, base0 + '/' + type.id]] : []).concat([[st.n]])),
       h('h1', { class: 'h-lg', text: st.n }),
       h('p', { class: 'lede', text: st.d }),
       box));
@@ -303,8 +343,8 @@
   }
 
   /* ---------- import ---------- */
-  function importView() {
-    var gar = 'tee', table = null, maps = [];
+  function importView(typeId) {
+    var type = typeId ? typeById(typeId) : null, gars = type ? typeGars(type) : [], gar = gars[0] || 'tee', table = null, maps = [];
     var ta = h('textarea', { class: 'in', style: 'min-height:170px', placeholder: 'Size, S, M, L, XL\nChest, 20, 22, 24, 26\nBody length, 28, 29, 30, 31\nSleeve, 8, 8.5, 9, 9.5' });
     var fileIn = h('input', { type: 'file', accept: '.csv,.tsv,.txt,.json,text/csv,text/plain,application/json', class: 'hide', onchange: function () {
       var f = fileIn.files && fileIn.files[0]; if (!f) return;
@@ -319,6 +359,7 @@
           if (raw && Array.isArray(raw.images)) p.images = raw.images.filter(function (im) { return im && typeof im.data === 'string' && /^data:image\/(jpeg|png);base64,[A-Za-z0-9+\/=]+$/.test(im.data) && im.data.length < 600000; }).slice(0, 4).map(function (im) { return { name: String(im.name || 'Picture').slice(0, 60), data: im.data }; });
           TP.store.save(p); TP.toast('Pack loaded.'); go('#/pack/' + p.id); return;
         }
+        if (!type) { TP.toast('That is a size chart, not a saved pack. Pick the garment first, then load it.', true); return; }
         ta.value = text; read();
       };
       rd.readAsText(f);
@@ -340,7 +381,9 @@
       TP.add(out, [
         h('div', { class: 'sec-head', style: 'margin-top:24px' }, h('h2', { text: 'Check what each line is' }), h('span', { class: 'count', text: table.sizes.join(' ') })),
         h('div', { class: 'cols', style: 'margin-top:12px' },
-          h('label', { class: 'fld' }, h('span', { text: 'Kind of garment' }), (function () { var s = h('select', { class: 'in', onchange: function () { gar = s.value; maps = table.rows.map(function (r) { return TP.guessPom(r.label, gar) || '+'; }); render(); } }, TP.GARMENT_ORDER.map(function (k) { return h('option', { value: k, text: TP.GARMENTS[k].name }); })); s.value = gar; return s; })()),
+          gars.length > 1 ? h('div', { class: 'fld' }, h('span', { text: 'Which one' }), h('div', { class: 'chips', style: 'margin:6px -3px 0' }, gars.map(function (k) {
+            return h('button', { class: 'chip' + (gar === k ? ' on' : ''), text: TP.GARMENTS[k].name, onclick: function () { gar = k; maps = table.rows.map(function (r) { return TP.guessPom(r.label, gar) || '+'; }); render(); } });
+          }))) : null,
           h('label', { class: 'fld' }, h('span', { text: 'The numbers are in' }), uSel)),
         table.rows.map(function (r, i) {
           var s = h('select', { class: 'in', onchange: function () { maps[i] = s.value; } },
@@ -369,10 +412,20 @@
         } }))
       ]);
     }
+    if (!type) {
+      pickType({
+        bar: 'Upload', crumbs: [['Home', '#/'], ['Upload a size chart']], title: 'What is the chart for',
+        lede: 'Pick the garment the size chart belongs to. Pasting or loading the chart comes next.',
+        href: function (t) { return '#/import/' + t.id; },
+        after: [fileIn, h('div', { class: 'row-btns', style: 'margin-top:16px' }, h('button', { class: 'btn', text: 'Load a saved pack file', onclick: function () { fileIn.click(); } })),
+          h('p', { class: 'note', text: 'A saved pack file (from SEND, Save a file) already knows what it is, so it loads straight from here.' })]
+      });
+      return;
+    }
     TP.clear(root);
     TP.add(root, page(
-      h('div', { class: 'kicker', text: 'Upload' }),
-      h('h1', { class: 'h-lg', text: 'Load a size chart' }),
+      crumbs([['Home', '#/'], ['Upload a size chart', '#/import'], [type.name]]),
+      h('h1', { class: 'h-lg', text: type.name + ' size chart' }),
       h('p', { class: 'lede', text: 'Paste a table copied from a spreadsheet, a website or an email, or load a file. Sizes across the top, one measurement on each line. A saved pack file loads here too.' }),
       ta, fileIn,
       h('div', { class: 'row-btns', style: 'margin-top:8px' },
@@ -432,10 +485,11 @@
   function route() {
     var hsh = window.location.hash.replace(/^#\/?/, ''), parts = hsh.split('/'), p;
     window.scrollTo(0, 0);
-    if (parts[0] === 'library') return library(parts[1]);
+    if (parts[0] === 'library') return parts[1] === 'tag' ? library('tag', parts[2]) : library('', parts[1]);
+    if (parts[0] === 'tag') return library('tag', parts[1]);
     if (parts[0] === 'new') return newPack(parts[1] === 'scratch' ? 'scratch' : 'template', parts[2], parts[3]);
     if (parts[0] === 'mine') return mine();
-    if (parts[0] === 'import') return importView();
+    if (parts[0] === 'import') return importView(parts[1]);
     if (parts[0] === 'guide') { barMid.textContent = 'Photo guide'; return TP.guideView(root); }
     if (parts[0] === 'open' && parts[1]) {
       p = TP.linkToPack(parts.slice(1).join('/'));
